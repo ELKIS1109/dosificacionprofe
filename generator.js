@@ -1,0 +1,161 @@
+// Generador local basado en plantillas pedagógicas. No usa internet ni APIs.
+// Cada momento tiene 5 pasos en orden, del primero al último día. {c} es el contenido que toca ese día.
+const METODOS = {
+  "Aprendizaje basado en proyectos": {
+    inicio: ["Presentar un reto real sobre {c} y recoger ideas previas.", "Retomar el reto y definir qué falta saber de {c}.", "Revisar el plan del equipo y relacionarlo con {c}.", "Mostrar un producto de ejemplo que use {c} y comentarlo.", "Repasar {c} y la lista de cotejo antes de presentar."],
+    desarrollo: ["Formar equipos, repartir roles e investigar.", "Diseñar el producto del equipo.", "Construir el producto.", "Probar el producto y mejorarlo con sugerencias.", "Presentar el producto al grupo."],
+    cierre: ["Anotar qué sabemos y qué falta averiguar.", "Compartir el diseño con otro equipo.", "Registrar en la bitácora un avance y una dificultad.", "Acordar los ajustes finales.", "Autoevaluación y coevaluación del producto."],
+    formativa: "Bitácora del proyecto y lista de cotejo."
+  },
+  "Aula invertida": {
+    inicio: ["Resolver dudas del material visto en casa sobre {c}.", "Cuestionario corto sobre lo estudiado de {c}.", "Comparar en parejas los apuntes de {c}.", "Un estudiante explica {c} y el grupo completa.", "Repasar {c} con preguntas preparadas por los estudiantes."],
+    desarrollo: ["Resolver en parejas problemas de aplicación.", "Rotar por estaciones: practicar, explicar y crear.", "Analizar un caso en grupo.", "Crear un recurso para explicar el contenido a otros.", "Exponer la solución y defenderla."],
+    cierre: ["Ticket de salida: lo que entendí y lo que me cuesta.", "Asignar el material de la próxima clase.", "Corregir los apuntes con lo aprendido.", "Formular una pregunta para el siguiente material.", "Autoevaluar la preparación en casa y el trabajo en clase."],
+    formativa: "Cuestionarios cortos y tickets de salida."
+  },
+  "Indagación": {
+    inicio: ["Mostrar una situación sobre {c} y formular preguntas.", "Elegir la pregunta de investigación sobre {c}.", "Revisar qué fuentes o datos hacen falta sobre {c}.", "Comentar los primeros hallazgos sobre {c}.", "Volver a la pregunta inicial y contrastarla con {c}."],
+    desarrollo: ["Plantear hipótesis y planear cómo comprobarlas.", "Buscar fuentes confiables y recoger datos.", "Organizar los datos en una tabla o esquema.", "Contrastar los resultados con las hipótesis.", "Comunicar las conclusiones con evidencias."],
+    cierre: ["Escribir la hipótesis en el cuaderno.", "Valorar qué fuente fue más confiable y por qué.", "Identificar un dato que falta.", "Debate breve: ¿qué evidencia apoya la conclusión?", "Anotar nuevas preguntas para investigar."],
+    formativa: "Registro de indagación y preguntas orales."
+  },
+  "Instrucción directa": {
+    inicio: ["Explicar el objetivo y activar saberes previos sobre {c}.", "Repasar la clase anterior y presentar {c}.", "Tres preguntas orales para introducir {c}.", "Corregir errores frecuentes y conectar con {c}.", "Resumir lo visto y completar con {c}."],
+    desarrollo: ["Modelar paso a paso un ejemplo.", "Práctica guiada con verificación frecuente.", "Práctica en parejas con apoyo del docente.", "Práctica independiente y corrección entre pares.", "Ejercicio integrador de todo el tema."],
+    cierre: ["Síntesis colectiva en un organizador gráfico.", "Ejercicio de salida para verificar la comprensión.", "Aclarar dudas y anotar los pasos clave.", "Corregir el ejercicio y registrar los errores.", "Repaso final con preguntas de todo el tema."],
+    formativa: "Ejercicios de práctica con lista de cotejo."
+  }
+};
+// Pasos adicionales cuando hay más de 5 días de clase, para que ninguno se repita.
+const PASOS_EXTRA = {
+  inicio: ["Lluvia de ideas: ¿qué recordamos de {c}?", "Comentar un caso cercano sobre {c}.", "Responder en parejas dos preguntas sobre {c}.", "Corregir el trabajo anterior y enlazarlo con {c}.", "Observar una imagen o video corto sobre {c}."],
+  desarrollo: ["Elaborar un organizador con las ideas principales.", "Trabajar por turnos en tareas distintas.", "Resolver una guía con apoyo del docente.", "Aplicar lo aprendido a un caso del entorno.", "Revisar y mejorar el trabajo con la lista de cotejo."],
+  cierre: ["Escribir en una frase lo más importante de la clase.", "Responder una pregunta de salida.", "Compartir un ejemplo propio con el grupo.", "Intercambiar trabajos y dar una sugerencia.", "Anotar las dudas para la próxima clase."]
+};
+
+// Cada función devuelve un BORRADOR con los campos del formato oficial.
+const actitud = "Participa con respeto, colabora con sus compañeros y cuida los materiales.";
+const temasDe = s => s.split("\n").map(x => x.trim()).filter(Boolean);
+
+const sinPunto = s => s.trim().replace(/[.:]+$/, "");
+// Horas de la materia por día de clase: 5 -> [2, 2, 1]. Bloques de 2 horas y, si sobra, un día de 1.
+function horasPorDia(horas) {
+  const h = Math.min(40, Math.max(1, parseInt(horas) || 3)), n = Math.min(5, Math.ceil(h / 2));
+  return Array.from({ length: n }, (_, i) => Math.floor(h / n) + (i < h % n ? 1 : 0));
+}
+// Lo que escribe el docente ("2, 2, 1", "2-2-1" o "221"). Máximo 5 días por semana.
+const leerDias = (texto, horas) => { const l = (String(texto ?? "").match(/[1-9]/g) || []).slice(0, 5).map(Number); return l.length ? l : horasPorDia(horas); };
+// Reparte una lista, en orden, entre los días: los de más horas reciben más. Si hay menos elementos que días, uno abarca varios.
+const repartir = (lista, dias) => {
+  const total = dias.reduce((a, b) => a + b, 0);
+  let antes = 0;
+  return dias.map(h => {
+    const a = Math.floor(antes * lista.length / total);
+    antes += h;
+    return lista.slice(a, Math.max(a + 1, Math.floor(antes * lista.length / total)));
+  });
+};
+// n pasos distintos y en orden: siempre incluye el primero y, si hay más de un día, el último.
+function pasos(metodo, momento, n) {
+  const m = METODOS[metodo][momento], x = PASOS_EXTRA[momento];
+  const lista = n <= 5 ? m : [m[0], x[0], m[1], x[1], m[2], x[2], m[3], x[3], x[4], m[4]];
+  return Array.from({ length: n }, (_, i) => lista[n === 1 ? 0 : Math.round(i * (lista.length - 1) / (n - 1))]);
+}
+
+// "fila" trae los contenidos del programa o del trimestral; sin ella se usan textos generales del tema.
+// "dias" son las horas de cada día de clase de una semana; en la quincena se repite el mismo horario.
+function generarSemanal({ tema, metodo, dias = [2, 2, 1], fila = {}, quincenal = false }) {
+  const horario = quincenal ? [...dias, ...dias] : dias, n = horario.length;
+  const rotulo = i => (quincenal ? `Semana ${i < dias.length ? 1 : 2}, día ${i % dias.length + 1}` : `Día ${i + 1}`) + ` (${horario[i]} ${horario[i] === 1 ? "hora" : "horas"})`;
+  const t = tema.trim(), o = (k, texto) => (fila[k] || "").trim() || texto;
+  const conceptual = o("conceptual", `Conceptos principales de ${t}.`);
+  const procedimental = o("procedimental", `Aplicación de ${t} en ejercicios y situaciones concretas.`);
+  const indicadores = o("indicadores", `Explica ${t} con sus palabras.\nAplica ${t} en una situación concreta.`);
+  const actividades = o("actividades", `Producto o ejercicio aplicado sobre ${t}.`);
+  // Contenidos sin la línea que solo repite el nombre del tema.
+  const puntos = temasDe(conceptual).filter((x, i, l) => l.length === 1 || sinPunto(x) !== t).map(sinPunto);
+  // "Tipos" o "Definición" solos no dicen nada: se acompañan del tema.
+  const citar = x => `«${x}»` + (/^(definici[oó]n|conceptos?|caracter[ií]sticas|tipos|topolog[ií]as|aplicaciones|importancia|novedades|introducci[oó]n|clasificaci[oó]n)( \S+)?$|^definici[oó]n de conceptos$/i.test(x) && x !== t ? ` (${t})` : "");
+  const contenido = repartir(puntos, horario).map(l => l.length > 3 ? `«${t}»` : l.map(citar).join(", ").replace(/, ([^,]*)$/, " y $1"));
+  const practica = repartir(temasDe(procedimental), horario), logros = repartir(temasDe(indicadores), horario), act = repartir(temasDe(actividades), horario);
+  const nuevo = (l, i) => !i || l[i].join() !== l[i - 1].join();   // no repite lo del día anterior
+  const sigue = i => i < n - 1 && !nuevo(act, i + 1);
+  const etiqueta = i => nuevo(act, i) ? (sigue(i) ? "Iniciar" : "Actividad") : (sigue(i) ? "Continuar" : "Terminar");
+  const momento = (k, extra) => pasos(metodo, k, n).map((p, i) => `${rotulo(i)}: ${p.replaceAll("{c}", () => contenido[i])}${extra ? extra(i) : ""}`).join("\n");
+  const productos = temasDe(actividades);
+  return {
+    del: "", al: "", mes: "", area: "", competencias: "",
+    objetivos: `Aplica ${t} en situaciones de su contexto para resolver problemas, explicando el procedimiento.`,
+    conceptual, procedimental, actitudinal: o("actitudinal", actitud), indicadores,
+    inicio: momento("inicio"),
+    desarrollo: momento("desarrollo", i => (nuevo(practica, i) ? " " + practica[i].join(" ") : "") + ` ${etiqueta(i)}: ${act[i].join(" ")}`),
+    cierre: momento("cierre", i => nuevo(logros, i) ? ` Verificar: ${logros[i].join(" ")}` : ""),
+    entregables: actividades,
+    actuaciones: "Participación en clase y explicación oral del procedimiento.",
+    criterios: `Dominio de los contenidos de ${t}.\nAplicación correcta de los procedimientos practicados.\nProductos completos, ordenados y entregados a tiempo.\nClaridad al explicar y uso de vocabulario adecuado.\nParticipación respetuosa y trabajo colaborativo.`,
+    diagnostica: `Preguntas orales de saberes previos sobre ${t}.`,
+    formativa: METODOS[metodo].formativa,
+    sumativa: `Rúbrica del producto ${quincenal ? "quincenal" : "semanal"}: ${productos[productos.length - 1]}`,
+    observaciones: ""
+  };
+}
+
+function generarTrimestral({ tema, area = "", competencias = "" }) {
+  return {
+    area, competencias,
+    objetivos: temasDe(tema).map(t => `Aplica ${t} en situaciones de su contexto para resolver problemas.`).join("\n"),
+    filas: temasDe(tema).map(t => ({
+      conceptual: t,
+      procedimental: `Aplicación de ${t} en situaciones concretas.`,
+      actitudinal: actitud,
+      indicadores: `Explica y aplica ${t} correctamente.`,
+      actividades: `Taller práctico sobre ${t} (lista de cotejo).\nProducto final (rúbrica).`
+    }))
+  };
+}
+
+function generarProyecto({ tema, asig2 }, plan) {
+  const t = tema.trim(), pasos = ["Planificación", "Investigación y diseño", "Construcción del producto", "Socialización"];
+  return {
+    titulo: t,
+    justificacion: `El proyecto permite comprender ${t} integrando ${plan.asignatura} y ${asig2} a partir de una situación real del entorno.`,
+    duracion: "4 semanas",
+    asig1: plan.asignatura, grado1: plan.grado, asig2, grado2: "", otras: "",
+    objetivo: `Desarrollar un producto sobre ${t} que integre aprendizajes de ${plan.asignatura} y ${asig2}.`,
+    competencias1: "", competencias2: "", objetivos1: "", objetivos2: "", indicadores1: "", indicadores2: "",
+    temas1: "", temas2: "",
+    herramientas: "Procesador de texto y presentaciones colaborativas, buscador y cámara de celular.",
+    fases: [
+      ["Formar equipos, presentar el reto y repartir roles.", "", "", ""],
+      ["", `Investigar sobre ${t} y diseñar el producto.`, "Construir el producto.", ""],
+      ["Acordar criterios de evaluación.", "Revisar avances.", "Probar y ajustar el producto.", "Autoevaluación y coevaluación."],
+      ["", "", "", "Presentar el producto a la comunidad educativa."]
+    ],
+    meses: ["", "", ""],
+    crono: pasos.map((nombre, i) => ({ nombre, x: Array.from({ length: 12 }, (_, s) => s === i) })),
+    instrumentos: "Rúbrica del producto y lista de cotejo de trabajo en equipo.",
+    referencias: "", observaciones: "", coordinador: "", director: ""
+  };
+}
+
+// Agrupa las actividades por día de clase: [{ rotulo, inicio, desarrollo, cierre }]. También sirve para los documentos
+// anteriores ("Sesión 1: …"). Devuelve null si el docente escribió los textos sin separarlos por día.
+const MOMENTOS = [["inicio", "Actividad(es) de inicio"], ["desarrollo", "Actividad(es) de desarrollo"], ["cierre", "Actividad(es) de cierre"]];
+const ROTULO_DIA = /^\s*((?:Semana \d+, día \d+|Día \d+|Sesión \d+)(?: \([^)]*\))?)\s*:\s*/i;
+function porDia(d) {
+  const partes = MOMENTOS.map(([k]) => {
+    const l = [];
+    for (const linea of String(d[k] ?? "").split("\n")) {
+      const m = linea.match(ROTULO_DIA);
+      if (m) l.push({ rotulo: m[1], x: linea.slice(m[0].length) });
+      else if (l.length) l[l.length - 1].x += "\n" + linea;
+      else if (linea.trim()) return [];
+    }
+    return l;
+  });
+  const [a, b, c] = partes;
+  if (!a.length || b.length !== a.length || c.length !== a.length || a.some((p, i) => p.rotulo !== b[i].rotulo || p.rotulo !== c[i].rotulo)) return null;
+  return a.map((p, i) => ({ rotulo: p.rotulo, inicio: p.x, desarrollo: b[i].x, cierre: c[i].x }));
+}
+const deDias = (dias, k) => dias.map(x => `${x.rotulo}: ${x[k]}`).join("\n");
+if (typeof module !== "undefined") module.exports = { METODOS, generarSemanal, generarTrimestral, generarProyecto };

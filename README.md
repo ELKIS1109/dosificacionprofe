@@ -1,0 +1,33 @@
+# >_ Aula Core
+
+Planeación anual y secuencias didácticas para docentes. Gratis, sin servidor y sin registro.
+
+## Funciones
+- Planes por asignatura y grado, con programa cargado o con "Otra" materia escrita por el docente
+- Dosificación anual agrupada por trimestre y área (solo PDF)
+- Secuencia didáctica semanal o quincenal, planificación trimestral y proyecto interdisciplinario (formatos MEDUCA Panamá)
+- Borradores generados con plantillas locales (no IA)
+- PDF desde el navegador (Imprimir → Guardar como PDF) y descarga en Word
+- Respaldo e importación en JSON
+
+- Carga de programas de estudio en PDF (`subir.html`)
+
+## Uso
+Abre `index.html` en el navegador.
+
+## Cargar programas (administrador)
+1. Abre `subir.html` y elige uno o varios PDF de MEDUCA (con texto, no escaneados).
+2. Revisa materia, grado, horas, competencias y temas.
+3. Pulsa **Publicar para los docentes** (web en GitHub, con una clave de permiso *Contents: Read and write*) o **Descargar catalogo.js** y reemplázalo en tu hosting.
+
+La clave no se guarda. Sin ella nadie puede publicar, aunque abra la página.
+
+## Publicar en GitHub Pages
+1. Crea un repositorio y sube todos los archivos a la raíz.
+2. Ve a **Settings → Pages**.
+3. En **Source** elige *Deploy from a branch*, rama `main`, carpeta `/ (root)`.
+
+Los datos se guardan en el `localStorage` de cada navegador. Haz respaldos periódicos.
+
+## Licencia
+Código: MIT. Los formatos incluidos en `plantillas.js` pertenecen al Ministerio de Educación de Panamá. JSZip (MIT) y PDF.js (Apache 2.0): ver `jszip-LICENSE.md` y `pdfjs-LICENSE.txt`.

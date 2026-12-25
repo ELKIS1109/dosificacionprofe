@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Aula Core · Cargar programas</title>
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+<header class="top">
+  <a href="index.html" class="logo"><span class="marca" aria-hidden="true">&gt;_</span><span>Aula <b>Core</b></span></a>
+  <span class="status">● Cargar programas</span>
+</header>
+<main id="app">
+  <h1>Cargar programas de estudio</h1>
+  <p class="mute">Sube el programa en PDF, revísalo y publícalo. Los docentes lo verán en la lista de su grado.</p>
+  <h2>// 1. Elegir PDF</h2>
+  <div class="panel"><input type="file" id="pdfs" accept="application/pdf,.pdf" multiple><p id="estadoPdf" class="mute" role="status"></p></div>
+  <h2>// 2. Revisar</h2>
+  <div id="borradores"></div>
+  <h2>// 3. Publicar</h2>
+  <div class="panel" id="publicar"></div>
+  <h2>// Programas publicados</h2>
+  <div class="grid" id="publicados"></div>
+</main>
+<script src="comun.js"></script>
+<script>document.write('<script src="catalogo.js?v=' + Date.now() + '"><\/script>');</script>
+<script src="pdf.min.js"></script>
+<script src="pdf.worker.min.js"></script>
+<script src="lector-pdf.js?v=12"></script>
+<script src="subir.js?v=5"></script>
+</body>
+</html>

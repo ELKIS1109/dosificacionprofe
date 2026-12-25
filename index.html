@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula Core · Planificación docente</title>
+<meta name="description" content="Planeación anual y secuencias didácticas. Gratis y sin registro.">
+<link rel="stylesheet" href="styles.css?v=7">
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="logo"><span class="marca" aria-hidden="true">&gt;_</span><span>Aula <b>Core</b></span></a>
+  <div class="tools">
+    <button id="btnExport">Respaldar</button>
+    <label class="btn">Importar<input id="fileImport" type="file" accept=".json" hidden></label>
+  </div>
+</header>
+<main id="app"></main>
+<script src="comun.js?v=7"></script>
+<script src="jszip.min.js"></script>
+<script src="plantillas.js?v=7"></script>
+<script src="logos.js?v=7"></script>
+<script src="pdf.js?v=7"></script>
+<script src="word.js?v=7"></script>
+<script src="generator.js?v=7"></script>
+<script>document.write('<script src="catalogo.js?v=' + Date.now() + '"><\/script>'); /* siempre el catálogo más reciente */</script>
+<script src="catalogo-app.js?v=8"></script>
+<script src="app.js?v=7"></script>
+<script>
+// Aviso si algún archivo no cargó (zip sin extraer o subida incompleta).
+const faltan = [["esc", "comun.js"], ["JSZip", "jszip.min.js"], ["PLANTILLAS", "plantillas.js"], ["LOGOS", "logos.js"], ["imprimirPDF", "pdf.js"], ["generarWord", "word.js"], ["generarSemanal", "generator.js"], ["CATALOGO", "catalogo.js"], ["semanalDe", "catalogo-app.js"]]
+  .filter(([n]) => eval("typeof " + n) === "undefined").map(f => f[1]);
+if (faltan.length || !document.getElementById("app").innerHTML)
+  document.getElementById("app").insertAdjacentHTML("afterbegin", "<p class='panel'>⚠ La app no cargó completa. " + (faltan.length ? "Faltan: " + faltan.join(", ") : "Revisa app.js") + ".</p>");
+</script>
+</body>
+</html>
