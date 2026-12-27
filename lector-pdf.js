@@ -5,7 +5,7 @@ const quitarVineta = s => { let a; do { a = s; s = s.replace(LETRA_VINETA, ""); 
 const simple = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim().toUpperCase();
 const NUMERO = /^(\d{1,2}(?:\s?\.\s?\d{1,2})*)(?!\s?\.\s?\d)\s*(?:[.)]\s*-?|-)\s*(?=[^\s\d])|^(\d{1,2}(?:\.\d{1,2})+)\s*(?=[^\s\d.])/;
 const FIN_TABLA = /^((FUENTES?|REFERENCIAS?)\s+)?BIBLIOGRA(?:FIAS?|PHIE)( DE REFERENCIA| CONSULTADA| RECOMENDADA)?\s*[:.]?$/;
-const AREA = /^AREAS?\s*(?:N\s*[°º.O]*\s*)?(\d{1,2}|[IVX]{1,4}(?![A-Z]))?\s*[.:\-]+\s*:?\s*(\d{1,2}(?=\s+[A-Z]))?/;
+const AREA = /^AREAS?\s*(?:N\s*[°º.O]*\s*)?(\d{1,2}|[IVX]{1,4}(?![A-Z]))?(?:\s*[.:\-]+\s*:?\s*|(?<=\d)\s+(?=[A-Z]{4}))(\d{1,2}(?=\s+[A-Z]))?/;
 const COLUMNAS = ["conceptual", "procedimental", "actitudinal", "indicadores", "actividades"];
 // Los programas de Francés usan otros títulos: SCÉNARIO (área), SAVOIRS, SAVOIR-FAIRE, SAVOIR ÊTRE, INDICATEURS, ACTIVITÉS.
 const ESCENARIO = /^SCENARIO\s*(?:N\s*[°º.O]*\s*|#\s*)?(\d{1,2})\s*[.:\-]*\s*(?=\S)/;
@@ -15,11 +15,17 @@ const ORDINALES = { PRIMER: 1, SEGUNDO: 2, TERCER: 3, CUARTO: 4, QUINTO: 5, SEXT
 // Trozos de texto de una página, con la posición medida desde arriba.
 async function trozos(pagina) {
   const alto = pagina.getViewport({ scale: 1 }).height, { items } = await pagina.getTextContent();
-  const l = items.filter(i => i.str.trim()).map(i => ({ s: i.str.replace(/[\u00a0\t]/g, " ").replace(/[-\u00ad\u2010\u2011\u2212]+/g, m => /[^\u00ad]/.test(m) ? "-" : ""), x: i.transform[4], y: alto - i.transform[5], w: i.width, h: Math.abs(i.transform[3]) || i.height || 10 }));
+  const l = items.filter(i => i.str.trim()).map(i => ({ s: i.str.replace(/[\u00a0\t]/g, " ").replace(/[\x00-\x1f]/g, "").replace(/[-\u00ad\u2010\u2011\u2212]+/g, m => /[^\u00ad]/.test(m) ? "-" : ""), x: i.transform[4], y: alto - i.transform[5], w: i.width, h: Math.abs(i.transform[3]) || i.height || 10 }));
   // Word a veces parte una palabra en varios trozos: se vuelven a pegar.
   l.sort((a, b) => a.y - b.y || a.x - b.x);
-  const out = [];
+  const out = [], vistos = [];
   l.forEach(t => {
+    // La "negrita" hecha escribiendo dos veces el mismo texto, casi encima.
+    if (vistos.some(o => o.s === t.s && Math.abs(o.x - t.x) < 1.5 && Math.abs(o.y - t.y) < 1.5)) return;
+    if (t.s.trim()) vistos.push({ ...t });
+    // O trocitos que repiten la última letra del anterior ("ÁR", "RE", "EA").
+    const p = out.findLast(o => Math.abs(o.y - t.y) < 1.5 && t.x >= o.x - .5 && t.x < o.x + o.w - 1.2);
+    if (p) for (let k = Math.min(p.s.length, t.s.length); k; k--) if (p.s.endsWith(t.s.slice(0, k))) { p.s += t.s.slice(k); p.w = Math.max(p.w, t.x + t.w - p.x); return; }
     const a = out.findLast(o => Math.abs(o.y - t.y) < 1.5 && t.x >= o.x && Math.abs(o.x + o.w - t.x) < 1.2);
     if (a && !SOLO_VINETA.test(a.s.trim())) { a.s += t.s; a.w = t.x + t.w - a.x; } else out.push({ ...t });
   });
@@ -143,7 +149,7 @@ function ideas(rs) {
   return out.map(x => x.replace(/\s+([,.;:])/g, "$1").trim()).filter(x => /[a-záéíóúñ]{2}/i.test(x));
 }
 let guionPropio = false;   // en Francés el guion a final de renglón es de la palabra (mini-virelangue)
-const unir = (a, b) => guionPropio && /[^\s]-$/.test(a) || /(^|\s)(multi|pre|post|auto|co|semi|anti|óculo)-$/i.test(a) ? a + b : /[a-záéíóúñ]-$/i.test(a) && /^[a-záéíóúñ]/.test(b) ? a.slice(0, -1) + b : a + " " + b;
+const unir = (a, b) => guionPropio && /[^\s]-$/.test(a) || /(^|\s)(multi|pre|post|auto|co|semi|anti|óculo|e)-$/i.test(a) || /(ic[oa]s?|polo|ión|ion)-$/i.test(a) ? a + b : /[a-záéíóúñ]-$/i.test(a) && /^[a-záéíóúñ]/.test(b) ? a.slice(0, -1) + b : a + " " + b;
 const conPunto = l => l.map(x => x.replace(/[;,]$/, "") + (/[.:?!…]$/.test(x) ? "" : ".")).map(x => x[0].toUpperCase() + x.slice(1)).join("\n");
 const tituloNormal = s => s && s === s.toUpperCase() ? (s[0] + s.slice(1).toLowerCase()).replace(/(?<![a-záéíóúñ])(panamá|américa|dios|centroamérica|estado|internet)(?![a-záéíóúñ])/g, x => x[0].toUpperCase() + x.slice(1)) : s;
 
@@ -267,7 +273,7 @@ async function leerPrograma(datos, avance = () => {}) {
     const pie = rs.findLast(r => r.y > abajo - 30 && /^PROGRAMA\s+DE\s|^NOMBRE DE.*PAGINA\s+NO?/.test(simple(r.s)) && r !== rs[0]);
     if (pie) titulos.push({ pag: n, s: pie.s, u: simple(pie.s), h: pie.h });
     const esEscenario = r => { const m = /^\s*sc[ée]nario\b/i.test(r.s) && simple(r.s).match(ESCENARIO), n = m && r.s.slice(m[0].length); return !!m && n === n.toUpperCase(); }, // "Área 1. HARDWARE DE…": vale aunque "Área" esté en minúsculas, si el nombre va en mayúsculas.
-    esAreaMixta = r => { const m = /^\s*[ÁA]rea\s+\d/.test(r.s) && simple(r.s).match(AREA), n = m && r.s.replace(/^\s*[ÁA]rea\s+\d+\s*[.:)-]*\s*/, ""); return !!m && /[A-ZÁÉÍÓÚÑ]{4}/.test(n) && n === n.toUpperCase(); },
+    esAreaMixta = r => { const m = /^\s*[ÁA]rea\s+\d/.test(r.s) && simple(r.s).match(AREA), n = m && r.s.replace(/^\s*[ÁA]rea\s+\d+\s*[.:)-]*\s*/, ""); return !!m && (/[A-ZÁÉÍÓÚÑ]{4}/.test(n) && n === n.toUpperCase() || rs.slice(rs.indexOf(r) + 1, rs.indexOf(r) + 3).some(o => /^OBJETIVOS?\s*(DE\s+APRENDIZAJES?)?\s*:/.test(simple(o.s)))); },
     esArea = r => (/^\s*[ÁA]REAS?\b/.test(r.s) && AREA.test(simple(r.s)) || esAreaMixta(r) || esEscenario(r)) && !/\.{4,}/.test(r.s);
     // La página se recorre por tramos: texto, tabla, otra área, otra tabla…
     const cortes = [...cabs.map(c => ({ y: c.tope, base: c.base, cab: c })), ...rs.filter(r => esArea(r) && !cabs.some(c => r.y > c.tope && r.y < c.base)).map(r => ({ y: r.y - r.h * .8 })),
@@ -291,7 +297,7 @@ async function leerPrograma(datos, avance = () => {}) {
       rs.filter(r => r.y > c.y && r.y < hasta).forEach(r => {
         const u = simple(r.s), m = esArea(r) && u.match(esEscenario(r) ? ESCENARIO : AREA);
         if (m) {
-          const nombre = esEscenario(r) ? r.s.slice(m[0].length).trim() : r.s.replace(/^(\s*[ÁA]reas?\s*(?:N\s*[°º.o]*\s*)?(?:\d{1,2}|[IVX]{1,4}(?![A-Za-zÁÉÍÓÚáéíóú]))?\s*[.:\-]+\s*:?\s*)+(\d{1,2}\s+)?/i, "").trim(), num = m[1] || m[2] || "";
+          const nombre = esEscenario(r) ? r.s.slice(m[0].length).trim() : r.s.replace(/^(\s*[ÁA]reas?\s*(?:N\s*[°º.o]*\s*)?(?:\d{1,2}|[IVX]{1,4}(?![A-Za-zÁÉÍÓÚáéíóú]))?(?:\s*[.:\-]+\s*:?\s*|(?<=\d)\s+(?=[A-ZÁÉÍÓÚÑ])))+(\d{1,2}\s+)?/i, "").trim(), num = m[1] || m[2] || "";
           if (area && area.num === num && simple(area.nombre) === simple(nombre) && area.objetivos.length && n - area.pag < 3) { enObjetivos = false; vistoArea = false; return; }   // el área repite su título en la página siguiente
           area = { num, nombre, frances: esEscenario(r), pag: n, objetivos: [], filas: [], cuerpos: [], inicios: [] };
           areas.push(area); enObjetivos = false; vistoArea = true;
