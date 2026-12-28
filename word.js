@@ -89,6 +89,15 @@ function lineas(p, valores) {
   }
 }
 
+// Quita la numeración del formato —(1), (8.2)…— aunque Word la tenga partida en varios trozos.
+function sinNumero(p) {
+  const ts = all(p, "t");
+  for (const m of [...texto(p).matchAll(/\(\d{1,2}(?:\.\d)?\)\s*/g)].reverse()) {
+    let pos = 0;
+    ts.forEach(t => { const s = t.textContent, a = Math.max(0, m.index - pos), b = m.index + m[0].length - pos; pos += s.length; if (b > 0 && a < s.length) t.textContent = s.slice(0, a) + s.slice(b); });
+  }
+}
+
 async function generarWord(tipo, plan, d) {
   const zip = await JSZip.loadAsync(PLANTILLAS[tipo], { base64: true });
   const doc = new DOMParser().parseFromString(await zip.file("word/document.xml").async("string"), "application/xml");
@@ -142,8 +151,11 @@ async function generarWord(tipo, plan, d) {
   }
 
   if (tipo === "trimestral") {
-    lineas(par("DIRECCIÓN REGIONAL"), [plan.region]);
-    lineas(par("(1) ASIGNATURA"), [plan.asignatura, plan.grado, plan.docentes, d.trimestre]);
+    // Solo el formato; el instructivo de MEDUCA conserva su lista.
+    const fin = parrafos.findIndex(p => texto(p).includes("INSTRUCTIVO"));
+    parrafos.slice(0, fin < 0 ? undefined : fin).concat(tablas.slice(0, 2).flatMap(t => all(t, "p"))).forEach(sinNumero);
+    lineas(par("DIRECCIÓN REGIONAL"), [limpio(plan.region).toUpperCase()]);
+    lineas(par("ASIGNATURA"), [plan.asignatura, plan.grado, plan.docentes, d.trimestre]);
     const a = celdas(0);
     junto(a[0][0], d.area); bajo(a[1][0], d.objetivos); bajo(a[2][0], d.competencias);
     const base = kids(tablas[1], "tr")[2];

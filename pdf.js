@@ -1,5 +1,5 @@
 // Dibuja cada formato en HTML y abre la impresión del navegador ("Guardar como PDF").
-const PAPEL = { anual: "35.56cm 21.59cm", semanal: "35cm 21cm", trimestral: "35.56cm 21.59cm", proyecto: "21.59cm 35.56cm" }; // tamaños de las plantillas
+const PAPEL = { anual: "35.56cm 21.59cm", semanal: "35cm 21cm", trimestral: "35.56cm 21.59cm", proyecto: "21.59cm 35.56cm", adecuacion: "35cm 21cm", actividad: "35cm 21cm", hojas: "21.59cm 27.94cm" }; // tamaños de las plantillas
 
 // Agrupa por trimestre y por área: cada uno se escribe una sola vez por página y su celda abarca todos sus temas.
 const ordenAnual = filas => TRIMESTRES.flatMap(t => filas.filter(f => f.trimestre === t));
@@ -49,7 +49,76 @@ function paginar(hoja, elementos, pintar, altoPagina) {
   });
 }
 
+// Filas del trimestral y del semanal, por columnas: cada columna es una lista de trozos que nunca se parten.
+const VIENE = '<i class="viene">(viene de la página anterior)</i>';
+const columna = (x, continua) => ({ x, continua, html: l => l.map(t => `<div class="tx">${t}</div>`).join("") });
+const renglones = s => { const l = String(s ?? "").split("\n").filter(x => x.trim()).map(esc); return l.length ? l : [""]; };
+const filasTrimestral = d => d.filas.map(f => ["conceptual", "procedimental", "actitudinal", "indicadores", "actividades"].map(k => {
+  const l = renglones(f[k]);
+  return columna(l, k === "conceptual" ? `<div class="tx">${l[0].replace(/[:.]$/, "")} (continuación):</div>` : "");
+}));
+// Cuadros de arriba (área, objetivos, competencias, contenidos): también siguen en otra hoja si no caben.
+const conRotulo = (cab, s, ancho) => ({ ...columna(renglones(s)), cab, ancho });
+const arribaTrimestral = d => [["ÁREA", d.area], ["OBJETIVO(S) DE APRENDIZAJE", d.objetivos], ["COMPETENCIA(S)", d.competencias]].map(([t, x]) => [conRotulo(t, x)]);
+const arribaSemanal = d => {
+  const x = [["Conceptual", d.conceptual], ["Procedimental", d.procedimental], ["Actitudinal", d.actitudinal]].flatMap(([t, v]) => [{ titulo: "• " + t }, ...renglones(v).map(z => ({ titulo: "• " + t, x: z }))]);
+  const html = l => l.map((r, i) => r.x === undefined ? `<p class="it">${r.titulo}:</p>` : (i ? "" : `<p class="it">${r.titulo} (continuación):</p>`) + `<div class="tx">${r.x}</div>`).join("");
+  return [[conRotulo("ÁREA(S)", d.area, ' colspan="2"')], [conRotulo("COMPETENCIA(S) - Rasgo(s) de la competencia", d.competencias), conRotulo("OBJETIVO(S) DE APRENDIZAJE", d.objetivos)],
+    [{ x, html, cab: "CONTENIDOS" }, conRotulo("INDICADOR(ES) DE LOGRO", d.indicadores)]];
+};
+const filaSemanal = d => {
+  const bloque = (t, s) => String(s ?? "").trim() ? `<b>• ${t}:</b>\n${esc(s)}` : "", con = (...l) => { l = l.filter(Boolean); return columna(l.length ? l : [""]); };
+  return [[{ x: partesSemana(d), html: actividadesHTML }, con(bloque("Entregables", d.entregables), bloque("Actuaciones directas", d.actuaciones)), columna(renglones(d.criterios)),
+    con(bloque("Diagnóstica", d.diagnostica), bloque("Formativa", d.formativa), bloque("Sumativa", d.sumativa))]];
+};
+// Aprovecha cada hoja: si una fila no cabe entera, sube lo que cabe completo y el resto sigue en la hoja siguiente.
+// Devuelve dónde empieza la hoja en que terminó, para seguir con la tabla de abajo.
+function llenar(hoja, tabla, filas, util, arriba, ultimaTabla = true) {
+  const bajo = e => e.getBoundingClientRect().bottom, vacia = tabla.cloneNode(true);
+  hoja.classList.add("justa");
+  const pie = ultimaTabla ? bajo(hoja.querySelector(".firmas")) - bajo(tabla) + 4 : 0;
+  hoja.classList.remove("justa");
+  const fila = (cols, sigue) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = cols.map((c, i) => `<td${c.ancho || ""}><div>${c.cab ? `<b>${c.cab}${sigue ? " (continuación)" : ""}:</b>` : ""}${c.x.length ? (sigue && c.continua || "") + c.html(c.x) : sigue && c.continua || VIENE}</div></td>`).join("");
+    tabla.tBodies[0].append(tr); return tr;
+  };
+  const otraHoja = () => {
+    if (tabla.tBodies[0].rows.length) { const n = vacia.cloneNode(true); n.classList.add("sigue"); tabla.after(n); tabla = n; }
+    else tabla.classList.add("sigue");
+    arriba = tabla.getBoundingClientRect().top;
+  };
+  filas.forEach((cols, n) => {
+    let sigue = false;
+    for (let vueltas = 0; vueltas < 60; vueltas++) {
+      const fresca = tabla.classList.contains("sigue") && !tabla.tBodies[0].rows.length;
+      const tr = fila(cols, sigue), limite = arriba + util;
+      if (bajo(tr) + (n === filas.length - 1 ? pie : 0) <= limite) return;
+      const hueco = limite - tr.getBoundingClientRect().top - 6;
+      // Cuántos trozos completos caben en cada columna.
+      const caben = cols.map((c, i) => {
+        const caja = tr.cells[i].firstChild; let k = c.x.length;
+        const pinta = m => { caja.innerHTML = (c.cab ? `<b>${c.cab} (continuación):</b>` : "") + (sigue && c.continua || "") + c.html(c.x.slice(0, m)); return caja.getBoundingClientRect().height <= hueco; };
+        while (k && !pinta(k)) k--;
+        if (k === c.x.length && k > 1) k--;                                   // deja algo para la hoja siguiente
+        while (k && c.x[k - 1].titulo && c.x[k - 1].x === undefined) k--;     // un título no se queda solo abajo
+        return k;
+      });
+      tr.remove();
+      const sobra = cols.some((c, i) => caben[i] < c.x.length), sirve = sobra && cols.every((c, i) => caben[i] || !c.x.length);
+      if (sirve && (fresca || hueco > util * .14)) {
+        fila(cols.map((c, i) => ({ ...c, x: c.x.slice(0, caben[i]) })), sigue);
+        cols = cols.map((c, i) => ({ ...c, x: c.x.slice(caben[i]) })); sigue = true;
+      } else if (fresca) { fila(cols, sigue); return; }
+      otraHoja();
+    }
+  });
+  return arriba;
+}
+
 function hojaHTML(tipo, p, d) {
+  if (tipo === "hojas") return hojasHTML(p, d);
+  if (tipo === "adecuacion" || tipo === "actividad") return hojaAct(tipo, p, d);
   const v = s => esc(s);
   const linea = (s, w = 8) => `<span class="ln" style="min-width:${w}em">${v(s)}</span>`;
   const item = (titulo, s) => `<p class="it">• ${titulo}:</p><div class="tx">${v(s)}</div>`;
@@ -70,25 +139,20 @@ function hojaHTML(tipo, p, d) {
   <h3>MINISTERIO DE EDUCACIÓN<br>DIRECCIÓN REGIONAL DE EDUCACIÓN DE ${v(region) || "______________"}<br>SECUENCIA DIDÁCTICA SEMANAL O QUINCENAL DE EDUCACIÓN PRIMARIA, PREMEDIA Y MEDIA – UNIGRADO<br>${colegio}</h3>
   <p><b>ASIGNATURA: ${linea(p.asignatura, 14)} HORAS SEMANALES: ${linea(p.horas, 4)} GRADO ${linea(p.grado, 5)} DOCENTE(S): ${linea(p.docentes, 18)}</b></p>
   <p><b>SEMANA: del ${linea(d.del, 3)} al ${linea(d.al, 3)} de ${linea(d.mes, 9)} ${v(p.anio)} &emsp;&emsp; TRIMESTRE: ${linea(d.trimestre, 4)}</b></p>
-  <table><tr>${celda("ÁREA(S):", d.area, 'colspan="2"')}</tr>
-    <tr>${celda("COMPETENCIA(S) - Rasgo(s) de la competencia:", d.competencias, 'style="width:50%"')}${celda("OBJETIVO(S) DE APRENDIZAJE:", d.objetivos)}</tr>
-    <tr><td><b>CONTENIDOS:</b>${item("Conceptual", d.conceptual)}${item("Procedimental", d.procedimental)}${item("Actitudinal", d.actitudinal)}</td>${celda("INDICADOR(ES) DE LOGRO:", d.indicadores)}</tr></table>
+  <table data-arriba><colgroup><col style="width:50%"><col style="width:50%"></colgroup><tbody></tbody></table>
   <table data-paginar><colgroup><col style="width:46%"><col style="width:19%"><col style="width:18%"><col style="width:17%"></colgroup>
     <thead><tr><th rowspan="2">ACTIVIDADES</th><th colspan="3">EVALUACIÓN</th></tr><tr><th>EVIDENCIAS</th><th>CRITERIOS</th><th>TIPO DE EVALUACIÓN/ INSTRUMENTOS</th></tr></thead>
-    <tbody><tr><td data-lista></td>
-    <td>${item("Entregables", d.entregables)}${item("Actuaciones directas", d.actuaciones)}</td><td><div class="tx">${v(d.criterios)}</div></td>
-    <td>${item("Diagnóstica", d.diagnostica)}${item("Formativa", d.formativa)}${item("Sumativa", d.sumativa)}</td></tr></tbody></table>
+    <tbody></tbody></table>
   <p><b>Observaciones</b>: ${linea(d.observaciones, 60)}</p>
   <p class="firmas"><b>Firma del (los) docentes ______________________</b><b>Firma del Coordinador(a) o Subdirector(a) Técnico docente ______________________</b></p>`;
 
   if (tipo === "trimestral") return `${logo}
   <h3>MINISTERIO DE EDUCACIÓN<br>DIRECCIÓN REGIONAL DE ${v(region) || "______________"}<br>PLANIFICACIÓN DIDÁCTICA TRIMESTRAL DE EDUCACIÓN BÁSICA GENERAL Y EDUCACIÓN MEDIA<br>FORMATO N° 1<br>${colegio}</h3>
-  <p><b>(1) ASIGNATURA(S): ${linea(p.asignatura, 14)} (2) GRADO(S) ${linea(p.grado, 5)} (3) DOCENTE(S): ${linea(p.docentes, 18)} (4) TRIMESTRE: ${linea(d.trimestre, 4)}</b></p>
-  <table><tr>${celda("(5) ÁREA:", d.area)}</tr><tr>${celda("(6) OBJETIVO(S) DE APRENDIZAJE:", d.objetivos)}</tr><tr>${celda("(7) COMPETENCIA(S):", d.competencias)}</tr></table>
-  <table><thead><tr><th colspan="3">(8) CONTENIDOS</th><th rowspan="2">(9) INDICADORES DE LOGRO</th><th rowspan="2">(10) ACTIVIDADES DE EVALUACIÓN</th></tr>
-    <tr><th>(8.1) CONCEPTUALES</th><th>(8.2) PROCEDIMENTALES</th><th>(8.3) ACTITUDINALES</th></tr></thead>
-    ${d.filas.map(f => `<tr>${["conceptual", "procedimental", "actitudinal", "indicadores", "actividades"].map(k => `<td class="tx">${v(f[k])}</td>`).join("")}</tr>`).join("")}</table>
-  <p class="firmas"><b>(10) Firma del (los) docente(s) ______________________</b><b>(11) Firma del director(a)-subdirector(a) ______________________</b></p>`;
+  <p><b>ASIGNATURA(S): ${linea(p.asignatura, 14)} GRADO(S) ${linea(p.grado, 5)} DOCENTE(S): ${linea(p.docentes, 18)} TRIMESTRE: ${linea(d.trimestre, 4)}</b></p>
+  <table data-arriba><tbody></tbody></table>
+  <table data-paginar><thead><tr><th colspan="3">CONTENIDOS</th><th rowspan="2">INDICADORES DE LOGRO</th><th rowspan="2">ACTIVIDADES DE EVALUACIÓN</th></tr>
+    <tr><th>CONCEPTUALES</th><th>PROCEDIMENTALES</th><th>ACTITUDINALES</th></tr></thead><tbody></tbody></table>
+  <p class="firmas"><b>Firma del (los) docente(s) ______________________</b><b>Firma del director(a)-subdirector(a) ______________________</b></p>`;
 
   const junto = (t, s, span) => `<td colspan="${span}"><b>${t}</b> <span class="tx">${v(s)}</span></td>`;
   const par = (t, k) => `<tr><th class="iz" colspan="3">${t}</th><td class="tx" colspan="5">${v(d[k + "1"])}</td><td class="tx" colspan="5">${v(d[k + "2"])}</td></tr>`;
@@ -111,9 +175,9 @@ function hojaHTML(tipo, p, d) {
   <tr><th rowspan="2">Fases del proyecto</th><th colspan="12">Actividades</th></tr>
   <tr>${["Semana 1", "Semana 2", "Semana 3", "Semana …n"].map(s => `<th colspan="3">${s}</th>`).join("")}</tr>
   ${["Planificación", "Ejecución", "Monitoreo y evaluación", "Cierre"].map((n, f) => `<tr><td>${n}</td>${d.fases[f].map(x => `<td class="tx" colspan="3">${v(x)}</td>`).join("")}</tr>`).join("")}
-  <tr><th colspan="13">Cronograma</th></tr>
-  <tr><th rowspan="2">Actividades</th>${d.meses.map(m => `<th colspan="4">Mes ${linea(m, 5)}</th>`).join("")}</tr>
-  <tr>${"<th>S-1</th><th>S-2</th><th>S-3</th><th>S-4</th>".repeat(3)}</tr>
+  <tr class="une"><th colspan="13">Cronograma</th></tr>
+  <tr class="une"><th rowspan="2">Actividades</th>${d.meses.map(m => `<th colspan="4">Mes ${linea(m, 5)}</th>`).join("")}</tr>
+  <tr class="une">${"<th>S-1</th><th>S-2</th><th>S-3</th><th>S-4</th>".repeat(3)}</tr>
   ${actividades.map((a, i) => `<tr><td><b>${i + 1}.</b> ${v(a.nombre)}</td>${Array.from({ length: 12 }, (_, s) => `<td class="c">${a.x[s] ? "X" : ""}</td>`).join("")}</tr>`).join("")}
   <tr><th class="iz">Instrumentos de evaluación y criterios:</th><td class="tx" colspan="12">${v(d.instrumentos)}</td></tr>
   <tr>${junto("Referencias bibliográficas:", d.referencias, 13)}</tr><tr>${junto("Observaciones:", d.observaciones, 13)}</tr></table>
@@ -124,7 +188,7 @@ async function imprimirPDF(tipo, p, d, nombre) {
   document.getElementById("hoja")?.remove();
   const hoja = document.createElement("div");
   hoja.id = "hoja"; hoja.className = tipo;
-  hoja.innerHTML = `<style>@page{size:${PAPEL[tipo]};margin:1.2cm}</style>` + hojaHTML(tipo, p, d);
+  hoja.innerHTML = `<style>@page{size:${PAPEL[tipo]};margin:0}</style>` + hojaHTML(tipo, p, d);
   document.body.append(hoja);
   await Promise.all([...hoja.querySelectorAll("img")].map(i => i.decode().catch(() => {})));
   // Se mide con la hoja invisible y al ancho real del papel (márgenes de 1.2 cm).
@@ -132,21 +196,34 @@ async function imprimirPDF(tipo, p, d, nombre) {
   hoja.classList.add("midiendo"); hoja.style.width = ancho - 2.4 + "cm";
   const util = (alto - 2.4) * cm - 6;
   if (tipo === "anual") paginar(hoja, ordenAnual(d.filas), (t, l) => t.tBodies[0].innerHTML = filasAnual(l), util);
-  if (tipo === "semanal") paginar(hoja, partesSemana(d), (t, l) => t.querySelector("[data-lista]").innerHTML = actividadesHTML(l), util);
+  if (tipo === "semanal" || tipo === "trimestral") {
+    const sem = tipo === "semanal", y = llenar(hoja, hoja.querySelector("[data-arriba]"), sem ? arribaSemanal(d) : arribaTrimestral(d), util, hoja.getBoundingClientRect().top, false);
+    llenar(hoja, hoja.querySelector("[data-paginar]"), sem ? filaSemanal(d) : filasTrimestral(d), util, y);
+  }
+  if (tipo === "adecuacion" || tipo === "actividad") {
+    const tablas = [...hoja.querySelectorAll("[data-llenar]")];
+    filasAct(tipo, p, d).reduce((y, filas, i) => llenar(hoja, tablas[i], filas, util, y, i === tablas.length - 1), hoja.getBoundingClientRect().top);
+  }
   // Si las firmas no caben por poco debajo de la última tabla, se reduce el espacio para que no salgan solas en otra hoja.
   const ultima = [...hoja.querySelectorAll("table")].pop(), previa = [...hoja.querySelectorAll("table.sigue")].pop();
-  if (tipo === "anual" || tipo === "semanal") {
+  if (tipo !== "proyecto" && tipo !== "hojas") {
     const inicio = (previa || hoja).getBoundingClientRect().top;
     if (hoja.querySelector(".firmas").getBoundingClientRect().bottom - inicio > util && ultima.getBoundingClientRect().bottom - inicio <= util) hoja.classList.add("justa");
   }
-  // Trimestral: si las firmas quedarían solas, la última fila pasa con ellas a la hoja siguiente.
-  if (tipo === "trimestral" && d.filas.length > 1) {
-    const filas = [...ultima.rows].slice(-d.filas.length), caja = e => e.getBoundingClientRect(), cabeza = ultima.tHead.getBoundingClientRect().height;
-    let arriba = caja(hoja).top;
-    filas.forEach(f => { if (caja(f).bottom - arriba > util) arriba = caja(f).top - cabeza; });
-    if (caja(hoja.querySelector(".firmas")).bottom - arriba > util - 50) filas[filas.length - 1].style.breakBefore = "page";
-  }
   hoja.classList.remove("midiendo"); hoja.style.width = "";
+  // La hoja va sin margen de página para que el navegador no agregue fecha, título ni dirección: el margen lo pone cada página.
+  if (tipo === "proyecto") {
+    const marco = document.createElement("table"); marco.className = "marco";
+    marco.innerHTML = "<thead><tr><td></td></tr></thead><tbody><tr><td></td></tr></tbody><tfoot><tr><td></td></tr></tfoot>";
+    marco.tBodies[0].rows[0].cells[0].append(...[...hoja.children].filter(e => e.tagName !== "STYLE")); hoja.append(marco);
+  } else if (tipo !== "hojas") {
+    let pag;
+    [...hoja.children].forEach(e => {
+      if (e.tagName === "STYLE") return;
+      if (!pag || e.classList.contains("sigue")) { pag = document.createElement("div"); pag.className = "pag"; hoja.append(pag); }
+      pag.append(e);
+    });
+  }
   const titulo = document.title;
   document.title = nombre;          // nombre sugerido del archivo PDF
   addEventListener("afterprint", () => { hoja.remove(); document.title = titulo; }, { once: true });

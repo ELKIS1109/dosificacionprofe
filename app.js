@@ -20,10 +20,32 @@ const TRIMESTRES = ["I", "II", "III"];
 const nombreDe = s => s.tipo === "proyecto" ? s.d.titulo : s.tipo === "anual" ? "Dosificación anual" : s.tema.split("\n")[0];
 const DATOS_PLAN = [["asignatura", "Materia", true], ["grado", "Grado", true], ["grupo", "Grupo"], ["bachiller", "Bachiller en (10° o más)"], ["horas", "Horas semanales", true], ["docentes", "Docente(s)"], ["region", "Región educativa"], ["centro", "Nombre del colegio"], ["anio", "Año", true]];
 
+// Las 16 direcciones regionales de educación del MEDUCA.
+const REGIONES = ["Bocas del Toro", "Chiriquí", "Coclé", "Colón", "Darién", "Herrera", "Los Santos", "Panamá Centro", "Panamá Este", "Panamá Norte", "Panamá Oeste", "San Miguelito", "Veraguas", "Comarca Emberá Wounaan", "Comarca Guna Yala", "Comarca Ngäbe Buglé"];
+// Un plan guardado con la región escrita a mano la conserva.
+const opcionesRegion = actual => {
+  const v = String(actual ?? "").trim(), igual = REGIONES.find(r => r.toLowerCase() === v.toLowerCase()), sel = igual || v;
+  return `<option value="">Elige la región</option>${(igual || !v ? REGIONES : [v, ...REGIONES]).map(r => `<option value="${esc(r)}" ${r === sel ? "selected" : ""}>${esc(r)}</option>`).join("")}`;
+};
+
+// Calendario escolar 2027 del MEDUCA (Decreto Ejecutivo N.° 43 del 5 de agosto de 2026).
+const ETAPAS = [["Organización docente", "2027-02-22", "2027-02-26", ""], ["I trimestre", "2027-03-01", "2027-05-28", "tri"], ["Receso escolar", "2027-05-31", "2027-06-04", "rec"], ["II trimestre", "2027-06-07", "2027-08-27", "tri"],
+  ["Receso escolar", "2027-08-30", "2027-09-03", "rec"], ["III trimestre", "2027-09-06", "2027-12-10", "tri"], ["Balance y graduaciones", "2027-12-13", "2027-12-17", ""]];
+function calendarioHTML(hoy = new Date()) {
+  const dia = s => { const [a, m, d] = s.split("-"); return new Date(a, m - 1, d); }, h = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate());
+  const corta = s => dia(s).getDate() + " " + ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"][dia(s).getMonth()];
+  const actual = ETAPAS.find(([, a, b]) => h >= dia(a) && h <= dia(b)), faltan = Math.round((dia("2027-03-01") - h) / 864e5);
+  const aviso = faltan > 0 ? `${faltan === 1 ? "Falta" : "Faltan"} <b>${faltan} ${faltan === 1 ? "día" : "días"}</b> para el inicio de clases` : actual ? `Ahora: <b>${actual[0]}</b>` : "";
+  return `<aside class="cal" aria-label="Calendario escolar 2027"><h2>Calendario escolar</h2><div class="anio">2027</div>${aviso ? `<p class="aviso-cal">${aviso}</p>` : ""}
+  <ul>${ETAPAS.map(e => `<li class="${e[3]}${e === actual ? " hoy" : ""}"><b>${e[0]}</b><span>${corta(e[1])} – ${corta(e[2])}</span></li>`).join("")}</ul>
+  <small>MEDUCA · Decreto Ejecutivo N.° 43 de 2026</small></aside>`;
+}
+
 function home() {
   app.innerHTML = `
-  <h1>Planea tu año escolar</h1>
-  <p class="mute">Planificación semanal, trimestral y proyectos interdisciplinarios. Gratis y sin registro.</p>
+  <div class="portada"><h1>PLANEA TU AÑO ESCOLAR</h1>
+  <p class="mute">Planificación semanal, trimestral y proyectos interdisciplinarios.</p></div>
+  ${calendarioHTML()}
   <h2>// Nuevo plan anual</h2>
   <form class="panel form" id="nuevo">
     ${field("Grado", `<select name="grado">${GRADOS.map(g => { const n = programasDe(g).length; return `<option value="${g}">${g}${n ? ` · ${n} ${n === 1 ? "materia" : "materias"}` : ""}</option>`; }).join("")}</select>`)}
@@ -32,7 +54,7 @@ function home() {
     ${field("Grupo", `<select name="grupo">${opciones("ABCDEFGHIJKL".split(""))}</select>`)}
     ${field("Bachiller en", '<input name="bachiller">')}
     ${field("Horas semanales de la materia", '<input name="horas" type="number" min="1" max="40" required>')}
-    ${DATOS_PLAN.filter(([k]) => ["docentes", "region", "centro", "anio"].includes(k)).map(([k, l, req]) => field(l, `<input name="${k}" ${req ? "required" : ""} ${k === "anio" ? `type="number" value="${new Date().getFullYear() + 1}"` : ""}>`)).join("")}
+    ${DATOS_PLAN.filter(([k]) => ["docentes", "region", "centro", "anio"].includes(k)).map(([k, l, req]) => field(l, k === "region" ? `<select name="region">${opcionesRegion("")}</select>` : `<input name="${k}" ${req ? "required" : ""} ${k === "anio" ? `type="number" value="${new Date().getFullYear() + 1}"` : ""}>`)).join("")}
     <button class="primary">+ Crear plan</button>
   </form>
   <h2>// Mis planes</h2>
@@ -72,7 +94,7 @@ function plan(p) {
   <a href="#/" class="mute">← Planes</a>
   <h1>${esc(p.asignatura)} · ${esc(gradoTexto(p))} · ${esc(p.anio)}</h1>
   <details class="panel"><summary>Datos del encabezado</summary><div class="form">
-    ${DATOS_PLAN.map(([k, l]) => field(l, k === "grado" ? `<select id="grado">${opciones(GRADOS, p.grado)}</select>` : `<input data-plan="${k}" value="${esc(p[k])}">`)).join("")}</div></details>
+    ${DATOS_PLAN.map(([k, l]) => field(l, k === "grado" ? `<select id="grado">${opciones(GRADOS, p.grado)}</select>` : k === "region" ? `<select data-plan="region">${opcionesRegion(p.region)}</select>` : `<input data-plan="${k}" value="${esc(p[k])}">`)).join("")}</div></details>
   <p class="mute">${materiaDe(p) ? `Programa cargado: ${esc(materiaDe(p).materia)} · ${esc(materiaDe(p).grado)}` : "Sin programa cargado: escribe tú los temas."}</p>
   <h2>// Crear</h2>
   <p class="mute">Orden sugerido: dosificación anual → trimestral → semanal o quincenal. Desde cada documento puedes crear el siguiente.</p>
@@ -158,7 +180,7 @@ const gruposAnual = filas => TRIMESTRES.map(t => {
 }).filter(g => g.areas.length);
 
 function secuencia(p, s) {
-  const d = s.d;
+  const d = s.d, suelto = listaAct().includes(p);   // suelto: proyecto hecho en el Generador de Actividades
   const campos = lista => lista.map(([k, l, corto]) => field(l, corto ? `<input data-k="${k}" value="${esc(d[k])}">` : area(k, d[k]))).join("");
   // Semanal: las actividades se muestran día por día, cada uno con inicio, desarrollo y cierre.
   const dias = s.tipo === "semanal" ? porDia(d) : null;
@@ -204,7 +226,7 @@ function secuencia(p, s) {
     <h2>// Evaluación y firmas</h2><div class="panel">${campos(FINAL_PROYECTO)}</div>`;
 
   app.innerHTML = `
-  <a href="#/plan/${esc(p.id)}" class="mute">← ${esc(p.asignatura)} ${esc(p.grado)}</a>
+  <a href="${suelto ? "#/actividades" : `#/plan/${esc(p.id)}`}" class="mute">← ${suelto ? "Generador de Actividades" : `${esc(p.asignatura)} ${esc(p.grado)}`}</a>
   <h1>${esc(nombreDe(s))}</h1>
   <p class="mute">${esc(TIPOS[s.tipo])} · los cambios se guardan solos · es un borrador: revisa objetivos y competencias con el programa de estudio</p>
   <div class="row">
@@ -214,7 +236,7 @@ function secuencia(p, s) {
     <select id="tri" style="width:auto" aria-label="Trimestre" ${s.tipo === "anual" ? "hidden" : ""}>${TRIMESTRES.map(t => `<option value="${t}" ${t === d.trimestre ? "selected" : ""}>Trimestre ${t}</option>`).join("")}</select>
     <button class="danger" id="del">Eliminar</button>
   </div>
-  <div class="panel form">${[["region", "Región de educación"], ["centro", "Nombre del colegio"]].map(([k, l]) => field(l, `<input data-plan="${k}" value="${esc(p[k])}">`)).join("")}</div>
+  <div class="panel form">${[["region", "Región de educación"], ["centro", "Nombre del colegio"]].map(([k, l]) => field(l, k === "region" ? `<select data-plan="region">${opcionesRegion(p.region)}</select>` : `<input data-plan="${k}" value="${esc(p[k])}">`)).join("")}</div>
   ${s.tipo === "anual" ? "" : `<div class="panel">${dias ? camposSemana() : campos(CAMPOS[s.tipo])}</div>`}${extra}`;
   app.querySelectorAll("[data-dia]").forEach(el => el.oninput = () => {
     const [i, k] = el.dataset.dia.split(".");
@@ -309,6 +331,7 @@ function secuencia(p, s) {
   };
   del.onclick = () => {
     if (!confirm("¿Eliminar este documento?")) return;
+    if (suelto) { db.actividades = db.actividades.filter(x => x !== p); save(); location.hash = "#/actividades"; return; }
     p.secuencias = p.secuencias.filter(x => x !== s); save(); location.hash = `#/plan/${p.id}`;
   };
 }
@@ -330,7 +353,8 @@ function respaldoValido(x) {
     semanal: d => texto(d, ["inicio", "desarrollo", "cierre"]),
     proyecto: d => texto(d, ["titulo"]) && lista(d.fases, 4) && d.fases.every(f => lista(f, 4)) && lista(d.meses, 3) && lista(d.crono) && d.crono.every(a => obj(a) && lista(a.x, 12))
   };
-  return obj(x) && lista(x.planes) && x.planes.every(p => obj(p) && p.id && lista(p.secuencias)
+  Object.assign(partes, { adecuacion: d => texto(d, ["area", "inicio", "desarrollo", "cierre"]), actividad: d => texto(d, ["area", "tema"]) && lista(d.actividades) && d.actividades.every(a => obj(a) && Object.hasOwn(ACTIVIDADES, a.clave) && texto(a, ["nombre", "pasos", "items"])) });
+  return obj(x) && lista(x.planes) && (x.actividades === undefined || lista(x.actividades)) && [...x.planes, ...(x.actividades || []).map(p => lista(p?.secuencias, 1) && p)].every(p => obj(p) && p.id && lista(p.secuencias)
     && p.secuencias.every(s => obj(s) && s.id && typeof s.tema === "string" && Object.hasOwn(partes, s.tipo) && obj(s.d) && partes[s.tipo](s.d)));
 }
 
@@ -374,7 +398,13 @@ addEventListener("focus", sincronizar);
 addEventListener("pageshow", sincronizar);
 
 function route() {
-  const [, , pid, sid] = location.hash.split("/");
+  const [, seccion, pid, sid] = location.hash.split("/");
+  document.getElementById("btnAct").classList.toggle("activa", seccion === "actividades");
+  if (seccion === "actividades") {
+    const a = listaAct().find(x => x.id === pid);
+    !a ? generadorActividades() : a.secuencias[0].tipo === "proyecto" ? secuencia(a, a.secuencias[0]) : editorActividad(a, a.secuencias[0]);
+    return scrollTo(0, 0);
+  }
   const p = db.planes.find(x => x.id === pid);
   const s = p?.secuencias.find(x => x.id === sid);
   s ? secuencia(p, s) : p ? plan(p) : home();
