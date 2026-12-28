@@ -53,6 +53,12 @@ const FASES = {
     cierre: ["Señalar una idea que quedó más clara.", "Anotar una duda para resolverla la próxima clase.", "Comparar el trabajo de hoy con el anterior.", "Responder una pregunta de otro equipo.", "Autoevaluar el avance logrado."],
     producto: "Organizador gráfico y ejercicios corregidos.", formativa: "Autoevaluación y revisión de ejercicios corregidos."
   },
+  "Investigación": {
+    inicio: ["Plantear una pregunta sobre {c} que falte responder.", "Revisar en equipo qué fuentes sirven para {c}.", "Leer un dato o noticia reciente relacionada con {c}.", "Comparar lo encontrado con lo estudiado de {c}.", "Resumir los hallazgos sobre {c}."],
+    desarrollo: ["Buscar información en dos fuentes confiables.", "Registrar las ideas principales y citar la fuente.", "Organizar los hallazgos en una tabla o esquema.", "Preparar una explicación breve para el grupo.", "Exponer los hallazgos y responder preguntas."],
+    cierre: ["Anotar la fuente más útil y por qué.", "Señalar un dato nuevo que se aprendió.", "Revisar que la información esté completa.", "Recibir sugerencias de otro equipo.", "Escribir una conclusión con sus palabras."],
+    producto: "Ficha de investigación con fuentes citadas.", formativa: "Registro de la investigación y preguntas orales."
+  },
   "Repaso y evaluación": {
     inicio: ["Repasar el tema con un mapa de ideas sobre {c}.", "Resolver dudas sobre {c}.", "Juego de preguntas y respuestas sobre {c}.", "Revisar los criterios de evaluación de {c}.", "Comentar los resultados y aclarar {c}."],
     desarrollo: ["Hacer un resumen del tema en equipo.", "Resolver ejercicios de repaso de todo el tema.", "Terminar y revisar los trabajos pendientes.", "Realizar la prueba o presentar el producto final del tema.", "Corregir la evaluación y mejorar lo que faltó."],
@@ -156,14 +162,14 @@ function dividirFila(fila, tema, k) {
   if (titulo) partes.conceptual = bloques(lineas.slice(1).join("\n"));
   const c = Math.min(k, Math.max(1, partes.conceptual.length, partes.actividades.length)), extra = k - c;
   const corte = Object.fromEntries(CAMPOS_FILA.map(x => [x, partes[x].length ? repartir(partes[x], Array(c).fill(1)).map(l => l.join("\n")) : Array(c).fill("")]));
-  const lista = [], tipos = ["Práctica", "Aplicación", "Refuerzo"];
+  const lista = [], tipos = ["Práctica", "Aplicación", "Refuerzo", "Investigación"];
   let usadas = 0;
   for (let i = 0; i < c; i++) {
     const f = { ...fila, ...Object.fromEntries(CAMPOS_FILA.map(x => [x, corte[x][i]])) };
     if (titulo) f.conceptual = titulo + "\n" + f.conceptual;
     lista.push({ fila: f, fase: "", otros: i % 2 === 1 });
     const hasta = Math.floor((extra - 1) * (i + 1) / c);
-    for (; usadas < hasta; usadas++) lista.push({ fila: f, fase: tipos[usadas % 3], otros: false });
+    for (; usadas < hasta; usadas++) lista.push({ fila: f, fase: tipos[usadas % 4], otros: false });
   }
   if (extra > 0) lista.push({ fila, fase: "Repaso y evaluación", otros: false });
   return lista;

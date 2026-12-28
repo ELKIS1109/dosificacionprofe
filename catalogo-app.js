@@ -22,7 +22,7 @@ const opcionesArea = (m, todas) => (todas ? '<option value="">Todas las áreas</
 const temasEn = (m, area) => temasDe_(m).filter(t => !area || t.area === area);
 const listaTemas = (m, area) => temasEn(m, area).map(t => `<option>${esc(t.tema)}</option>`).join("");
 const casillas = (m, area) => `<legend>Temas</legend>` + temasEn(m, area).map(t => `<label><input type="checkbox" name="temas" value="${esc(t.tema)}"> ${esc(t.tema)}</label>`).join("");
-const gradoTexto = p => [p.grado, p.grupo ? `"${p.grupo}"` : "", p.bachiller ? `Bachiller ${/^(agropecuario|industrial|marítimo)$/i.test(p.bachiller) ? "" : "en "}${p.bachiller}` : ""].filter(Boolean).join(" ");
+const gradoTexto = p => [p.grado, p.grupo ? `"${p.grupo}"` : "", p.bachiller ? `Bachiller ${/^(agropecuario|industrial|marítimo)( |$)/i.test(p.bachiller) ? "" : "en "}${p.bachiller}` : ""].filter(Boolean).join(" ");
 const otrasMaterias = m => CATALOGO.filter(x => x !== m);
 
 // Fechas de la semana (o quincena) a partir del primer día.

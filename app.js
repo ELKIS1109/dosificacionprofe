@@ -187,7 +187,7 @@ function secuencia(p, s) {
       ${field("Primer día de clases (opcional)", `<input id="inicio" type="date" value="${cal.inicio}">`)}</div>
     <div class="panel"><b>Todas las semanas del trimestre</b>
       <div class="form">${field("Semanas de clase del trimestre", `<input id="total" type="number" min="${d.filas.length}" max="20" value="${porFila.reduce((a, b) => a + b, 0)}">`)}</div>
-      <p class="mute">La web reparte los temas entre las semanas. Los temas largos toman más; si a un tema le sobran semanas, se usan para práctica, aplicación, refuerzo y repaso. Puedes cambiar las semanas de cada tema en su fila.</p>
+      <p class="mute">La web reparte los temas entre las semanas. Los temas largos toman más; si a un tema le sobran semanas, se usan para práctica, aplicación, refuerzo, investigación y repaso. Puedes cambiar las semanas de cada tema en su fila.</p>
       <button class="primary" id="todas">⚡ Crear todas las semanas del trimestre</button></div>
     <p class="mute">También puedes crear una sola: revisa la fila y pulsa «Crear semanal / quincenal».</p>
     ${d.filas.map((f, i) => `<div class="card session"><b>Fila ${i + 1}</b> <label class="mute">Semanas: <input data-sem="${i}" type="number" min="1" max="20" value="${porFila[i]}" style="width:72px;display:inline-block"></label> <button class="primary" data-semana="${i}">⚡ Crear semanal / quincenal</button> <button class="danger" data-quitar="${i}">Quitar</button>

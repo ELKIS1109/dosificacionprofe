@@ -1,6 +1,7 @@
 // Lee un programa de MEDUCA en PDF: áreas, objetivos y la tabla de contenidos (5 columnas). Todo ocurre en el navegador.
-const VINETA = "•●▪■◦○∙·✓✔➢➤❖§\\uF000-\\uF0FF", LETRA_VINETA = new RegExp(`^[\\s${VINETA}]+|^\\s*[-–—*]\\s*|^[üØ]\\s+(?=\\S)|^[üØ](?=[${VINETA}])`);
+const VINETA = "•⚫●▪■◦○∙·✓✔➢➤❖§\\uF000-\\uF0FF", LETRA_VINETA = new RegExp(`^[\\s${VINETA}]+|^\\s*[-–—*]\\s*|^[üØ]\\s+(?=\\S)|^[üØ](?=[${VINETA}])`);
 const SOLO_VINETA = new RegExp(`^[\\s${VINETA}*–—-]+$|^[oüØ]$`);
+const LETRAS_CALIBRI = new Map([4,17,18,24,28,38,39,44,47,58,60,62,68,69,75,87,89,90,94,100,104,115,116,121,122,49,77,258,271,272,282,286,296,336,346,349,361,364,367,373,374,381,393,395,396,400,410,437,448,449,454,455,460,260,288,351,383,439,377,856,853,855,854,59,895,876,3,1004,1005,1006,1007,1008,1009,1010,1011,1012,1013,882].map((n, i) => [n, "ABCDEFGHIJKLMNOPQRSTUVWXYÍÓabcdefghijklmnopqrstuvwxyzáéíóúñ.,:;()/ 0123456789-"[i]]));
 const quitarVineta = s => { let a; do { a = s; s = s.replace(LETRA_VINETA, ""); } while (s !== a); return s.replace(/^o\s+(?=[A-ZÁÉÍÓÚÑ¿¡])/, "").replace(/^\d{1,2}(\.\d{1,2})*\.\s+(?=\d{1,2}\.\s)/, "").trim(); };
 const simple = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim().toUpperCase();
 const NUMERO = /^(\d{1,2}(?:\s?\.\s?\d{1,2})*)(?!\s?\.\s?\d)\s*(?:[.)]\s*-?|-)\s*(?=[^\s\d])|^(\d{1,2}(?:\.\d{1,2})+)\s*(?=[^\s\d.])/;
@@ -9,12 +10,15 @@ const AREA = /^\.?\s*AREAS?\s*(?:N\s*[°º.O]*\s*)?(\d{1,2}|[IVX]{1,4}(?![A-Z]))
 const COLUMNAS = ["conceptual", "procedimental", "actitudinal", "indicadores", "actividades"];
 // Los programas de Francés usan otros títulos: SCÉNARIO (área), SAVOIRS, SAVOIR-FAIRE, SAVOIR ÊTRE, INDICATEURS, ACTIVITÉS.
 const ESCENARIO = /^SCENARIO\s*(?:N\s*[°º.O]*\s*|#\s*)?(\d{1,2})\s*[.:\-]*\s*(?=\S)/;
-const TITULOS = [/^(CONCEPTUAL|CONCEPTUELS?\b|SAVOIRS\b)/, /^(PROCEDIMENTAL|SAVOIRS?[\s-]+FAIRE)/, /^(ACTITUDINAL|SAVOIRS?[\s-]+ETRE)/, /^(INDICADOR|LOGROS)/, /^(ACTIVIDAD|ACTIVITE|ESTRATEGIA|SUGERENCIA|EVALUACION)/];
+const TITULOS = [/^(CONCEPTUAL|CONCEPTUELS?\b|SAVOIRS\b)/, /^(PROCEDIMENTA|SAVOIRS?[\s-]+FAIRE)/, /^(ACTITUDINAL|SAVOIRS?[\s-]+ETRE)/, /^(INDICADOR|LOGROS)/, /^(ACTIVIDAD|ACTIVITE|ESTRATEGIA|SUGERENCIA|EVALUACION)/];
 const ORDINALES = { PRIMER: 1, SEGUNDO: 2, TERCER: 3, CUARTO: 4, QUINTO: 5, SEXTO: 6, SEPTIMO: 7, OCTAVO: 8, NOVENO: 9, DECIMO: 10, UNDECIMO: 11, DUODECIMO: 12 };
 
 // Trozos de texto de una página, con la posición medida desde arriba.
 async function trozos(pagina) {
   const alto = pagina.getViewport({ scale: 1 }).height, { items } = await pagina.getTextContent();
+  // Algunos PDF guardan la Calibri con los números de letra en vez de las letras ("\\x12KEd…"): se reconocen por su espacio, \\x03.
+  const danadas = new Set(items.filter(i => /[\x03\x04\x12\x1c]/.test(i.str)).map(i => i.fontName));
+  if (danadas.size) items.forEach(i => { if (danadas.has(i.fontName)) i.str = [...i.str].map(c => LETRAS_CALIBRI.get(c.charCodeAt(0)) ?? c).join(""); });
   const l = items.filter(i => i.str.trim()).map(i => ({ s: i.str.replace(/[\u00a0\t]/g, " ").replace(/[\x00-\x1f]/g, "").replace(/[-\u00ad\u2010\u2011\u2212]+/g, m => /[^\u00ad]/.test(m) ? "-" : ""), x: i.transform[4], y: alto - i.transform[5], w: i.width, h: Math.abs(i.transform[3]) || i.height || 10 }));
   // Word a veces parte una palabra en varios trozos: se vuelven a pegar.
   l.sort((a, b) => a.y - b.y || a.x - b.x);
@@ -92,17 +96,21 @@ function renglones(l, conceptuales) {
 }
 // Busca los títulos de las columnas de la tabla. Devuelve sus centros y dónde empieza el contenido.
 function encabezados(l) {
-  const con = l.filter(t => TITULOS[0].test(simple(t.s)));
+  // A veces la primera columna dice "CONTENIDOS" en lugar de "CONCEPTUALES".
+  const con = l.filter(t => TITULOS[0].test(simple(t.s)) || /^CONTENIDOS$/.test(simple(t.s).trim()) && !l.some(o => Math.abs(o.y - t.y) < 25 && TITULOS[0].test(simple(o.s)))
+    && l.some(o => Math.abs(o.y - t.y) < 9 && TITULOS[1].test(simple(o.s)) && o.x > t.x + t.w));
   const lista = [];
   for (const c of con) {
     const fila = l.filter(t => Math.abs(t.y - c.y) < 9), t1 = fila.find(t => TITULOS[1].test(simple(t.s))), t2 = fila.find(t => TITULOS[2].test(simple(t.s)));
     if (!t1 || !t2 || !(c.x < t1.x && t1.x < t2.x)) continue;
     const cerca = l.filter(t => Math.abs(t.y - c.y) < 45 && t.x > t2.x + 20);
-    const t3 = cerca.find(t => /^(INDICADOR|INDICATEUR)/.test(simple(t.s))), t4 = cerca.filter(t => TITULOS[4].test(simple(t.s)) && (!t3 || t.x > t3.x + 30)).sort((a, b) => a.y - b.y)[0];
-    if (!t3 || !t4) continue;
+    const t3 = cerca.find(t => /^(INDICADOR|INDICATEUR)/.test(simple(t.s))), t4_ = cerca.filter(t => TITULOS[4].test(simple(t.s)) && (!t3 || t.x > t3.x + 30)).sort((a, b) => a.y - b.y)[0];
+    if (!t3) continue;
+    // Falta el título de la última columna: se supone tan ancha como la de indicadores.
+    const m2 = t2.x + t2.w / 2, m3 = t3.x + t3.w / 2, t4 = t4_ || { x: m3 + (m3 - m2) * .95, y: t3.y, w: 0 };
     const marcas = cerca.filter(t => /^(DE|LOGROS?|INDICADOR\S*|ACTIVIDAD\S*|SUGERIDAS?|EVALUACION|ESTRATEGIAS?|Y|INDICATEURS?( DE( REUSSITE)?)?|REUSSITE( \/)?|ACTIVITES?( SUGGE+REES)?|SUGGE+REES|D.EVALUATION|DE LOGROS?|SUGERIDAS DE|INDICADORES DE( LOGROS?)?)$/.test(simple(t.s)) && t.s === t.s.toUpperCase());
     // La "S" de PROCEDIMENTALES puede quedar sola en el renglón de abajo.
-    const cola = l.filter(t => t.s.trim() === "S" && t.y > t1.y + 2 && t.y < t1.y + 22 && t.x > c.x + c.w && t.x < t4.x);
+    const cola = l.filter(t => /^(L?E?S)$/.test(t.s.trim()) && t.y > t1.y + 2 && t.y < t1.y + 22 && t.x > c.x + c.w && t.x < t4.x);
     const base = Math.max(c.y, t1.y, t2.y, t3.y, t4.y, ...cola.map(t => t.y), ...marcas.map(t => t.y));
     lista.push({ tope: Math.min(c.y, t3.y, t4.y) - 16, base: base + 3, centros: [c, t1, t2, t3, t4].map(t => t.x + t.w / 2) });
   }
@@ -272,8 +280,8 @@ async function leerPrograma(datos, avance = () => {}) {
     const titulo = rs[0] && /^PROGRAMA/.test(simple(rs[0].s)) ? rs[0].y + 4 : -99;
     if (titulo > 0) titulos.push({ pag: n, s: rs[0].s, u: simple(rs[0].s), h: rs[0].h });
     // El pie de página repite el nombre del programa: no es contenido.
-    const pie = rs.findLast(r => r.y > abajo - 30 && /^PROGRAMA\s+DE\s|^NOMBRE DE.*PAGINA\s+NO?/.test(simple(r.s)) && r !== rs[0]);
-    if (pie) titulos.push({ pag: n, s: pie.s, u: simple(pie.s), h: pie.h });
+    const pie = rs.findLast(r => r.y > abajo - 30 && /^PROGRAMAS?\s+(DE|CURRICULAR)\s|^NOMBRE DE.*P.?GINA\s+NO?/.test(simple(r.s)) && r !== rs[0]);
+    if (pie && !/CURRICULAR|^PROGRAMAS/.test(simple(pie.s).slice(0, 25))) titulos.push({ pag: n, s: pie.s, u: simple(pie.s), h: pie.h });
     const esEscenario = r => { const m = /^\s*sc[ée]nario\b/i.test(r.s) && simple(r.s).match(ESCENARIO), n = m && r.s.slice(m[0].length); return !!m && n === n.toUpperCase(); }, // "Área 1. HARDWARE DE…": vale aunque "Área" esté en minúsculas, si el nombre va en mayúsculas.
     esAreaMixta = r => { const m = /^\s*[ÁA]rea\s+\d/.test(r.s) && simple(r.s).match(AREA), n = m && r.s.replace(/^\s*[ÁA]rea\s+\d+\s*[.:)-]*\s*/, ""); return !!m && (/[A-ZÁÉÍÓÚÑ]{4}/.test(n) && n === n.toUpperCase() || rs.slice(rs.indexOf(r) + 1, rs.indexOf(r) + 3).some(o => /^OBJETIVOS?\s*(DE\s+APRENDIZAJES?)?\s*:/.test(simple(o.s)))); },
     esArea = r => (/^\s*\.?\s*[ÁA]REAS?\b/.test(r.s) && AREA.test(simple(r.s)) || esAreaMixta(r) || esEscenario(r)) && !/\.{4,}/.test(r.s);

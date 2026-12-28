@@ -139,6 +139,13 @@ async function imprimirPDF(tipo, p, d, nombre) {
     const inicio = (previa || hoja).getBoundingClientRect().top;
     if (hoja.querySelector(".firmas").getBoundingClientRect().bottom - inicio > util && ultima.getBoundingClientRect().bottom - inicio <= util) hoja.classList.add("justa");
   }
+  // Trimestral: si las firmas quedarían solas, la última fila pasa con ellas a la hoja siguiente.
+  if (tipo === "trimestral" && d.filas.length > 1) {
+    const filas = [...ultima.rows].slice(-d.filas.length), caja = e => e.getBoundingClientRect(), cabeza = ultima.tHead.getBoundingClientRect().height;
+    let arriba = caja(hoja).top;
+    filas.forEach(f => { if (caja(f).bottom - arriba > util) arriba = caja(f).top - cabeza; });
+    if (caja(hoja.querySelector(".firmas")).bottom - arriba > util - 50) filas[filas.length - 1].style.breakBefore = "page";
+  }
   hoja.classList.remove("midiendo"); hoja.style.width = "";
   const titulo = document.title;
   document.title = nombre;          // nombre sugerido del archivo PDF
