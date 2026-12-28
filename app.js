@@ -168,6 +168,9 @@ function secuencia(p, s) {
       ${MOMENTOS.map(([k, rot]) => field(rot, `<textarea data-dia="${i}.${k}">${esc(x[k])}</textarea>`)).join("")}</div>`).join("") + "<h2>// Evaluación</h2>" + campos(l.slice(n + MOMENTOS.length));
   };
   let extra = "";
+  // Semanas de cada tema del trimestral: las que puso el docente o, si no, el reparto automático.
+  const cal = calendarioDe(d.trimestre, p.anio);
+  const porFila = s.tipo !== "trimestral" ? [] : d.filas.every(f => f.sem > 0) ? d.filas.map(f => f.sem) : semanasPorFila(d.filas, Math.max(d.filas.length, cal.semanas));
   if (s.tipo === "anual") extra = `<h2>// Temas por trimestre</h2>
     <div class="row">${TRIMESTRES.map(t => `<button class="primary" data-tri="${t}">⚡ Crear trimestral ${t}</button>`).join("")}</div>
     ${gruposAnual(d.filas).map(g => `<h2>// Trimestre ${g.trimestre}</h2>${g.areas.map(a => `<div class="panel grupo">
@@ -181,9 +184,13 @@ function secuencia(p, s) {
     <div class="panel form">${field("Metodología", `<select id="metodo">${opciones(Object.keys(METODOS))}</select>`)}
       ${field("Duración", '<select id="semanas"><option value="1">Semanal</option><option value="2">Quincenal</option></select>')}
       ${campoDias(p.horas)}
-      ${field("Primer día de clases (opcional)", '<input id="inicio" type="date">')}</div>
-    <p class="mute">Revisa cada fila y pulsa «Crear semanal / quincenal»: se copian área, competencias, objetivos, contenidos e indicadores.</p>
-    ${d.filas.map((f, i) => `<div class="card session"><b>Fila ${i + 1}</b> <button class="primary" data-semana="${i}">⚡ Crear semanal / quincenal</button> <button class="danger" data-quitar="${i}">Quitar</button>
+      ${field("Primer día de clases (opcional)", `<input id="inicio" type="date" value="${cal.inicio}">`)}</div>
+    <div class="panel"><b>Todas las semanas del trimestre</b>
+      <div class="form">${field("Semanas de clase del trimestre", `<input id="total" type="number" min="${d.filas.length}" max="20" value="${porFila.reduce((a, b) => a + b, 0)}">`)}</div>
+      <p class="mute">La web reparte los temas entre las semanas. Los temas largos toman más; si a un tema le sobran semanas, se usan para práctica, aplicación, refuerzo y repaso. Puedes cambiar las semanas de cada tema en su fila.</p>
+      <button class="primary" id="todas">⚡ Crear todas las semanas del trimestre</button></div>
+    <p class="mute">También puedes crear una sola: revisa la fila y pulsa «Crear semanal / quincenal».</p>
+    ${d.filas.map((f, i) => `<div class="card session"><b>Fila ${i + 1}</b> <label class="mute">Semanas: <input data-sem="${i}" type="number" min="1" max="20" value="${porFila[i]}" style="width:72px;display:inline-block"></label> <button class="primary" data-semana="${i}">⚡ Crear semanal / quincenal</button> <button class="danger" data-quitar="${i}">Quitar</button>
       ${[["conceptual", "Conceptuales"], ["procedimental", "Procedimentales"], ["actitudinal", "Actitudinales"], ["indicadores", "Indicadores de logro"], ["actividades", "Actividades de evaluación"]].map(([k, l]) => field(l, area(`filas.${i}.${k}`, f[k]))).join("")}</div>`).join("")}
     <button id="mas">+ Agregar fila</button>`;
   if (s.tipo === "proyecto") extra = `<h2>// Fases del proyecto</h2>
@@ -235,23 +242,58 @@ function secuencia(p, s) {
     const ns = { id: uid(), tipo: "trimestral", tema: nombres[0], estado: "Borrador", d: { ...nd, trimestre: b.dataset.tri } };
     p.secuencias.push(ns); save(); location.hash = `#/plan/${p.id}/${ns.id}`;
   });
-  app.querySelectorAll("[data-semana]").forEach(b => b.onclick = () => {
-    const f = d.filas[+b.dataset.semana], tema = f.tema || f.conceptual.split("\n")[0].trim();
-    if (!tema) return alert("Escribe el contenido conceptual de esta fila.");
-    const quincenal = document.getElementById("semanas").value === "2";
+  const temaFila = f => f.tema || f.conceptual.split("\n")[0].trim();
+  // Documento semanal de una fila. "parte" llega cuando la fila se divide en varias semanas.
+  const nuevaSemana = (fila, { inicio, quincenal = false, parte = {}, nombre }) => {
+    const f = parte.fila || fila, tema = temaFila(fila);
     const prog = materiaDe(p) && temasDe_(materiaDe(p)).find(t => t.tema === tema);
     // Objetivo del tema: el del programa; si no, los del trimestral que lo mencionan; si no, todos los del trimestral.
     const propios = d.objetivos.split("\n").filter(o => o.toLowerCase().includes(tema.toLowerCase())).join("\n");
-    const nuevaSec = { id: uid(), tipo: "semanal", tema, estado: "Borrador", d: {
-      ...semanalDe(f, { tema, metodo: document.getElementById("metodo").value, dias: leerDias(document.getElementById("dias").value, p.horas), quincenal, competencias: d.competencias,
+    return { id: uid(), tipo: "semanal", tema: nombre || tema, estado: "Borrador", d: {
+      ...semanalDe(f, { tema, metodo: document.getElementById("metodo").value, dias: leerDias(document.getElementById("dias").value, p.horas), quincenal, fase: parte.fase, otros: parte.otros, competencias: d.competencias,
         area: f.area || (prog ? prog.area : d.area), objetivos: f.objetivos || (prog ? prog.objetivos : propios || d.objetivos) }),
-      trimestre: d.trimestre, ...fechas(document.getElementById("inicio").value, quincenal) } };
+      trimestre: d.trimestre, ...fechas(inicio, quincenal) } };
+  };
+  app.querySelectorAll("[data-semana]").forEach(b => b.onclick = () => {
+    const f = d.filas[+b.dataset.semana];
+    if (!temaFila(f)) return alert("Escribe el contenido conceptual de esta fila.");
+    const nuevaSec = nuevaSemana(f, { inicio: document.getElementById("inicio").value, quincenal: document.getElementById("semanas").value === "2" });
     p.secuencias.push(nuevaSec); save(); location.hash = `#/plan/${p.id}/${nuevaSec.id}`;
   });
+  const total = document.getElementById("total"), semFilas = [...app.querySelectorAll("[data-sem]")];
+  const entero = (el, min) => { const n = Math.min(20, Math.max(min, parseInt(el.value) || min)); el.value = n; return n; };
+  if (total) {
+    total.onchange = () => {
+      const quiere = parseInt(total.value) || 0, l = semanasPorFila(d.filas, entero(total, d.filas.length));
+      l.forEach((n, i) => { d.filas[i].sem = n; semFilas[i].value = n; }); save();
+      if (quiere < d.filas.length) alert(`Este trimestre tiene ${d.filas.length} temas y cada uno necesita al menos una semana. Para usar menos semanas, quita o une filas.`);
+    };
+    semFilas.forEach(el => el.onchange = () => {
+      entero(el, 1);
+      semFilas.forEach((x, i) => d.filas[i].sem = +x.value); save();
+      total.value = semFilas.reduce((a, x) => a + +x.value, 0);
+    });
+    document.getElementById("todas").onclick = () => {
+      if (!d.filas.length || !d.filas.every(temaFila)) return alert("Escribe el contenido conceptual de todas las filas.");
+      const antes = p.secuencias.filter(x => x.origen === s.id);
+      if (antes.length && !confirm(`Ya creaste ${antes.length} semanas con esta planificación trimestral. ¿Reemplazarlas? Se perderán los cambios que les hiciste.`)) return;
+      const inicio = document.getElementById("inicio").value;
+      let n = 0;
+      const nuevas = d.filas.flatMap((f, i) => {
+        const partes = dividirFila(f, temaFila(f), +semFilas[i].value);
+        return partes.map((parte, j) => {
+          const nombre = `Semana ${n + 1}: ${temaFila(f)}` + (partes.length > 1 ? ` (${j + 1} de ${partes.length}${parte.fase ? `, ${parte.fase.toLowerCase()}` : ""})` : "");
+          return { ...nuevaSemana(f, { inicio: masSemanas(inicio, n++), parte, nombre }), origen: s.id };
+        });
+      });
+      p.secuencias = p.secuencias.filter(x => x.origen !== s.id).concat(nuevas);
+      save(); location.hash = `#/plan/${p.id}`;
+    };
+  }
   const lista = s.tipo === "proyecto" ? d.crono : d.filas;
   const redibujar = () => { const y = scrollY; save(); secuencia(p, s); scrollTo(0, y); };
   app.querySelectorAll("[data-quitar]").forEach(b => b.onclick = () => {
-    if (confirm("¿Quitar esta fila?")) { lista.splice(+b.dataset.quitar, 1); redibujar(); }
+    if (confirm("¿Quitar esta fila?")) { lista.splice(+b.dataset.quitar, 1); lista.forEach(f => delete f.sem); redibujar(); }
   });
   const mas = document.getElementById("mas");
   if (mas) mas.onclick = () => {
@@ -259,7 +301,7 @@ function secuencia(p, s) {
     redibujar();
   };
   estado.onchange = () => { s.estado = estado.value; save(); };
-  tri.onchange = () => { d.trimestre = tri.value; save(); };
+  tri.onchange = () => { d.trimestre = tri.value; s.tipo === "trimestral" ? redibujar() : save(); };
   pdf.onclick = () => imprimirPDF(s.tipo, { ...p, grado: gradoTexto(p) }, d, `${TIPOS[s.tipo]} ${nombreDe(s)}`.replace("/", "o"));
   if (s.tipo !== "anual") docx.onclick = async () => {
     try { download(`${TIPOS[s.tipo]} ${nombreDe(s)}.docx`.replace("/", "o"), await generarWord(s.tipo, { ...p, grado: gradoTexto(p) }, d)); }

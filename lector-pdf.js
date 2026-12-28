@@ -5,7 +5,7 @@ const quitarVineta = s => { let a; do { a = s; s = s.replace(LETRA_VINETA, ""); 
 const simple = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim().toUpperCase();
 const NUMERO = /^(\d{1,2}(?:\s?\.\s?\d{1,2})*)(?!\s?\.\s?\d)\s*(?:[.)]\s*-?|-)\s*(?=[^\s\d])|^(\d{1,2}(?:\.\d{1,2})+)\s*(?=[^\s\d.])/;
 const FIN_TABLA = /^((FUENTES?|REFERENCIAS?)\s+)?BIBLIOGRA(?:FIAS?|PHIE)( DE REFERENCIA| CONSULTADA| RECOMENDADA)?\s*[:.]?$/;
-const AREA = /^AREAS?\s*(?:N\s*[°º.O]*\s*)?(\d{1,2}|[IVX]{1,4}(?![A-Z]))?(?:\s*[.:\-]+\s*:?\s*|(?<=\d)\s+(?=[A-Z]{4}))(\d{1,2}(?=\s+[A-Z]))?/;
+const AREA = /^\.?\s*AREAS?\s*(?:N\s*[°º.O]*\s*)?(\d{1,2}|[IVX]{1,4}(?![A-Z]))?(?:\s*[.:\-]+\s*:?\s*|(?<=\d)\s+(?=[A-Z]{4}))(\d{1,2}(?=\s+[A-Z]))?/;
 const COLUMNAS = ["conceptual", "procedimental", "actitudinal", "indicadores", "actividades"];
 // Los programas de Francés usan otros títulos: SCÉNARIO (área), SAVOIRS, SAVOIR-FAIRE, SAVOIR ÊTRE, INDICATEURS, ACTIVITÉS.
 const ESCENARIO = /^SCENARIO\s*(?:N\s*[°º.O]*\s*|#\s*)?(\d{1,2})\s*[.:\-]*\s*(?=\S)/;
@@ -133,6 +133,8 @@ function ideas(rs) {
   const out = [], borde = Math.max(0, ...rs.map(r => r.fin));
   let ant = null;
   rs.forEach(r => {
+    // Un año solo en su renglón ("Golpe de Estado de / 1968.") completa la frase.
+    if (/^(1[4-9]|20)\d\d\.?$/.test(r.s.trim()) && out.length && /\s(de|del|en|desde|hasta|y|a)$/i.test(out[out.length - 1])) { out[out.length - 1] += " " + r.s.trim(); ant = r; return; }
     if (/^[\d.\s]+$/.test(r.s)) { out.abierta = true; ant = r; return; }   // número solo: el texto viene en el renglón siguiente
     const nexo = r.nexo && ant && !/[.:;]$/.test(ant.s), vineta = LETRA_VINETA.test(r.s) || /^o\s+[A-ZÁÉÍÓÚÑ¿¡]/.test(r.s) && !nexo, num = NUMERO.test(r.s);
     const s = nexo ? r.s : quitarVineta(r.s).replace(NUMERO, "").trim(), s2 = nexo ? s : quitarVineta(s).replace(/^[.\d\s-]+(?=[A-ZÁÉÍÓÚÑ])/, "");
@@ -274,7 +276,7 @@ async function leerPrograma(datos, avance = () => {}) {
     if (pie) titulos.push({ pag: n, s: pie.s, u: simple(pie.s), h: pie.h });
     const esEscenario = r => { const m = /^\s*sc[ée]nario\b/i.test(r.s) && simple(r.s).match(ESCENARIO), n = m && r.s.slice(m[0].length); return !!m && n === n.toUpperCase(); }, // "Área 1. HARDWARE DE…": vale aunque "Área" esté en minúsculas, si el nombre va en mayúsculas.
     esAreaMixta = r => { const m = /^\s*[ÁA]rea\s+\d/.test(r.s) && simple(r.s).match(AREA), n = m && r.s.replace(/^\s*[ÁA]rea\s+\d+\s*[.:)-]*\s*/, ""); return !!m && (/[A-ZÁÉÍÓÚÑ]{4}/.test(n) && n === n.toUpperCase() || rs.slice(rs.indexOf(r) + 1, rs.indexOf(r) + 3).some(o => /^OBJETIVOS?\s*(DE\s+APRENDIZAJES?)?\s*:/.test(simple(o.s)))); },
-    esArea = r => (/^\s*[ÁA]REAS?\b/.test(r.s) && AREA.test(simple(r.s)) || esAreaMixta(r) || esEscenario(r)) && !/\.{4,}/.test(r.s);
+    esArea = r => (/^\s*\.?\s*[ÁA]REAS?\b/.test(r.s) && AREA.test(simple(r.s)) || esAreaMixta(r) || esEscenario(r)) && !/\.{4,}/.test(r.s);
     // La página se recorre por tramos: texto, tabla, otra área, otra tabla…
     const cortes = [...cabs.map(c => ({ y: c.tope, base: c.base, cab: c })), ...rs.filter(r => esArea(r) && !cabs.some(c => r.y > c.tope && r.y < c.base)).map(r => ({ y: r.y - r.h * .8 })),
       ...rs.filter(r => /^[A-Z]/.test(r.s) && FIN_TABLA.test(simple(r.s))).map(r => ({ y: r.y - r.h * .8, fin: true }))].sort((a, b) => a.y - b.y);
@@ -297,7 +299,7 @@ async function leerPrograma(datos, avance = () => {}) {
       rs.filter(r => r.y > c.y && r.y < hasta).forEach(r => {
         const u = simple(r.s), m = esArea(r) && u.match(esEscenario(r) ? ESCENARIO : AREA);
         if (m) {
-          const nombre = esEscenario(r) ? r.s.slice(m[0].length).trim() : r.s.replace(/^(\s*[ÁA]reas?\s*(?:N\s*[°º.o]*\s*)?(?:\d{1,2}|[IVX]{1,4}(?![A-Za-zÁÉÍÓÚáéíóú]))?(?:\s*[.:\-]+\s*:?\s*|(?<=\d)\s+(?=[A-ZÁÉÍÓÚÑ])))+(\d{1,2}\s+)?/i, "").trim(), num = m[1] || m[2] || "";
+          const nombre = esEscenario(r) ? r.s.slice(m[0].length).trim() : r.s.replace(/^\s*\.\s*/, "").replace(/^(\s*[ÁA]reas?\s*(?:N\s*[°º.o]*\s*)?(?:\d{1,2}|[IVX]{1,4}(?![A-Za-zÁÉÍÓÚáéíóú]))?(?:\s*[.:\-]+\s*:?\s*|(?<=\d)\s+(?=[A-ZÁÉÍÓÚÑ])))+(\d{1,2}\s+)?/i, "").trim(), num = m[1] || m[2] || "";
           if (area && area.num === num && simple(area.nombre) === simple(nombre) && area.objetivos.length && n - area.pag < 3) { enObjetivos = false; vistoArea = false; return; }   // el área repite su título en la página siguiente
           area = { num, nombre, frances: esEscenario(r), pag: n, objetivos: [], filas: [], cuerpos: [], inicios: [] };
           areas.push(area); enObjetivos = false; vistoArea = true;
@@ -433,7 +435,8 @@ function deTitulos(titulos, pag, indice) {
   const dePortada = i >= 0 && j > i && j - i < 5 ? portada.slice(i + 1, j).map(t => t.s).join(" ") : "";
   // "DATOS GENERALES": asignatura, horas y bachillerato.
   const dato = re => antes.map(t => t.u.match(re) && t.s).find(Boolean) || "";
-  const horas = dato(/HORAS?\b.*:.*\d/).replace(/^[^:]*/, "").match(/\b(1[0-5]|[1-9])\b/)?.[0] || "";
+  const PALABRAS = { UNA: 1, DOS: 2, TRES: 3, CUATRO: 4, CINCO: 5, SEIS: 6, SIETE: 7, OCHO: 8 };
+  const horas = dato(/HORAS?\b.*:.*\d/).replace(/^[^:]*/, "").match(/\b(1[0-5]|[1-9])\b/)?.[0] || String(PALABRAS[simple(dato(/HORAS?\b.*:.*\b(UNA|DOS|TRES|CUATRO|CINCO|SEIS|SIETE|OCHO)\b/)).replace(/^[^:]*:\s*/, "").split(/\s/)[0]] || "");
   const bachiller = /^1[0-2]°$/.test(g) ? mayusculaInicial((antes.find(t => t.pag > 3 && /^BACHILLERATO\s+[–-]?\s*EN\s+\S/.test(t.u) && t.s === t.s.toUpperCase())?.s || titulos.find(t => t.pag <= 2 && /^BACHILLERATO\s*(:\s*\S+|AGROPECUARIO|INDUSTRIAL|MARITIMO)/.test(t.u) && t.s === t.s.toUpperCase())?.s || "").replace(/^\s*bachillerato\s*(:\s*|[–-]?\s*en\s+)?/i, "")) : "";
   const asignatura = dato(/^(\d+\.?\s*)?ASIGNATURA\s*:\s*\S/).replace(/^[^:]*[:\s]+/, "").replace(/\s+\S+\s+grado.*$/i, "").replace(/[\s,]+\d+\s*[°º].*$/, "").trim();
   let materia = (frecuente || dePortada).replace(/^\s*programa\s+(curricular\s+)?de\s+/i, "").replace(/\s*\/.*\bgrado\b.*$/i, "").replace(/\s*[-–]\s*\S+\s+grado.*$/i, "").replace(/[\s,]+\d+\s*[°º].*$/, "").trim();

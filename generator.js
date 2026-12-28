@@ -33,6 +33,34 @@ const PASOS_EXTRA = {
   cierre: ["Escribir en una frase lo más importante de la clase.", "Responder una pregunta de salida.", "Compartir un ejemplo propio con el grupo.", "Intercambiar trabajos y dar una sugerencia.", "Anotar las dudas para la próxima clase."]
 };
 
+// Un tema de varias semanas alterna semanas de contenido con estas, que afianzan lo ya visto sin agregar contenido nuevo.
+const FASES = {
+  "Práctica": {
+    inicio: ["Recordar con preguntas cortas lo visto sobre {c}.", "Resolver entre todos un ejemplo de {c}.", "Comentar los errores más comunes en {c}.", "Explicar en parejas un punto de {c}.", "Aclarar las últimas dudas sobre {c}."],
+    desarrollo: ["Resolver una guía de práctica con apoyo del docente.", "Trabajar por estaciones con ejercicios de distinta dificultad.", "Practicar en parejas y comparar respuestas.", "Resolver de forma individual y corregir entre pares.", "Completar la guía y explicar un ejercicio al grupo."],
+    cierre: ["Marcar en la guía lo que falta dominar.", "Compartir un paso que ayudó a resolver.", "Corregir y anotar el procedimiento.", "Dar una sugerencia al trabajo de un compañero.", "Entregar la guía corregida."],
+    producto: "Guía de práctica resuelta y corregida.", formativa: "Revisión de la guía de práctica con lista de cotejo."
+  },
+  "Aplicación": {
+    inicio: ["Presentar una situación del entorno relacionada con {c}.", "Leer el caso e identificar dónde aparece {c}.", "Comparar dos formas de resolver el caso usando {c}.", "Revisar el avance del caso y su relación con {c}.", "Repasar cómo se usó {c} en el caso."],
+    desarrollo: ["Escoger en equipo un caso del entorno y describirlo.", "Buscar la información que hace falta para resolverlo.", "Proponer una solución y justificarla.", "Mejorar la solución con las sugerencias del grupo.", "Exponer el caso resuelto."],
+    cierre: ["Escribir qué se necesita saber para resolver el caso.", "Compartir el avance con otro equipo.", "Anotar una ventaja y una dificultad de la solución.", "Acordar los últimos cambios.", "Valorar en grupo qué solución fue más útil y por qué."],
+    producto: "Caso del entorno resuelto y explicado.", formativa: "Registro del avance del caso y preguntas orales."
+  },
+  "Refuerzo": {
+    inicio: ["Identificar qué parte de {c} causa más dificultad.", "Ver otro ejemplo de {c} explicado de forma distinta.", "Relacionar {c} con un tema anterior.", "Un equipo explica {c} con sus palabras.", "Comprobar con tres preguntas lo aprendido de {c}."],
+    desarrollo: ["Elaborar un organizador gráfico con las ideas principales.", "Formar grupos según la dificultad y trabajar con apoyo del docente.", "Rehacer los ejercicios que tuvieron errores.", "Crear preguntas con su respuesta e intercambiarlas.", "Presentar el organizador gráfico terminado."],
+    cierre: ["Señalar una idea que quedó más clara.", "Anotar una duda para resolverla la próxima clase.", "Comparar el trabajo de hoy con el anterior.", "Responder una pregunta de otro equipo.", "Autoevaluar el avance logrado."],
+    producto: "Organizador gráfico y ejercicios corregidos.", formativa: "Autoevaluación y revisión de ejercicios corregidos."
+  },
+  "Repaso y evaluación": {
+    inicio: ["Repasar el tema con un mapa de ideas sobre {c}.", "Resolver dudas sobre {c}.", "Juego de preguntas y respuestas sobre {c}.", "Revisar los criterios de evaluación de {c}.", "Comentar los resultados y aclarar {c}."],
+    desarrollo: ["Hacer un resumen del tema en equipo.", "Resolver ejercicios de repaso de todo el tema.", "Terminar y revisar los trabajos pendientes.", "Realizar la prueba o presentar el producto final del tema.", "Corregir la evaluación y mejorar lo que faltó."],
+    cierre: ["Anotar los puntos que se deben estudiar.", "Corregir en grupo los ejercicios.", "Revisar el trabajo con la lista de cotejo.", "Comentar cómo se sintieron con la evaluación.", "Autoevaluación y coevaluación del tema."],
+    producto: "Prueba o producto final del tema, revisado y corregido.", formativa: "Ejercicios de repaso y lista de cotejo."
+  }
+};
+
 // Cada función devuelve un BORRADOR con los campos del formato oficial.
 const actitud = "Participa con respeto, colabora con sus compañeros y cuida los materiales.";
 const temasDe = s => s.split("\n").map(x => x.trim()).filter(Boolean);
@@ -56,15 +84,20 @@ const repartir = (lista, dias) => {
   });
 };
 // n pasos distintos y en orden: siempre incluye el primero y, si hay más de un día, el último.
-function pasos(metodo, momento, n) {
-  const m = METODOS[metodo][momento], x = PASOS_EXTRA[momento];
+// Para que dos semanas del mismo tema no digan lo mismo, "otros" empieza por los pasos adicionales.
+function pasos(metodo, momento, n, otros, fase) {
+  let m = METODOS[metodo][momento], x = PASOS_EXTRA[momento];
+  if (otros) [m, x] = [x, m];
+  if (fase) m = FASES[fase][momento];
+  // El examen y el cierre del tema no pueden faltar aunque haya pocos días.
+  if (fase === "Repaso y evaluación" && n < 4) { const cual = { 1: [3], 2: [1, 3], 3: [0, 1, 3] }[n]; return cual.map(i => m[i]); }
   const lista = n <= 5 ? m : [m[0], x[0], m[1], x[1], m[2], x[2], m[3], x[3], x[4], m[4]];
   return Array.from({ length: n }, (_, i) => lista[n === 1 ? 0 : Math.round(i * (lista.length - 1) / (n - 1))]);
 }
 
 // "fila" trae los contenidos del programa o del trimestral; sin ella se usan textos generales del tema.
 // "dias" son las horas de cada día de clase de una semana; en la quincena se repite el mismo horario.
-function generarSemanal({ tema, metodo, dias = [2, 2, 1], fila = {}, quincenal = false }) {
+function generarSemanal({ tema, metodo, dias = [2, 2, 1], fila = {}, quincenal = false, fase = "", otros = false }) {
   const horario = quincenal ? [...dias, ...dias] : dias, n = horario.length;
   const rotulo = i => (quincenal ? `Semana ${i < dias.length ? 1 : 2}, día ${i % dias.length + 1}` : `Día ${i + 1}`) + ` (${horario[i]} ${horario[i] === 1 ? "hora" : "horas"})`;
   const t = tema.trim(), o = (k, texto) => (fila[k] || "").trim() || texto;
@@ -81,23 +114,59 @@ function generarSemanal({ tema, metodo, dias = [2, 2, 1], fila = {}, quincenal =
   const nuevo = (l, i) => !i || l[i].join() !== l[i - 1].join();   // no repite lo del día anterior
   const sigue = i => i < n - 1 && !nuevo(act, i + 1);
   const etiqueta = i => nuevo(act, i) ? (sigue(i) ? "Iniciar" : "Actividad") : (sigue(i) ? "Continuar" : "Terminar");
-  const momento = (k, extra) => pasos(metodo, k, n).map((p, i) => `${rotulo(i)}: ${p.replaceAll("{c}", () => contenido[i])}${extra ? extra(i) : ""}`).join("\n");
-  const productos = temasDe(actividades);
+  const momento = (k, extra) => pasos(metodo, k, n, otros, fase).map((p, i) => `${rotulo(i)}: ${p.replaceAll("{c}", () => contenido[i])}${extra ? extra(i) : ""}`).join("\n");
+  const productos = fase ? [FASES[fase].producto] : temasDe(actividades);
   return {
     del: "", al: "", mes: "", area: "", competencias: "",
     objetivos: `Aplica ${t} en situaciones de su contexto para resolver problemas, explicando el procedimiento.`,
     conceptual, procedimental, actitudinal: o("actitudinal", actitud), indicadores,
     inicio: momento("inicio"),
-    desarrollo: momento("desarrollo", i => (nuevo(practica, i) ? " " + practica[i].join(" ") : "") + ` ${etiqueta(i)}: ${act[i].join(" ")}`),
+    desarrollo: fase ? momento("desarrollo") : momento("desarrollo", i => (nuevo(practica, i) ? " " + practica[i].join(" ") : "") + ` ${etiqueta(i)}: ${act[i].join(" ")}`),
     cierre: momento("cierre", i => nuevo(logros, i) ? ` Verificar: ${logros[i].join(" ")}` : ""),
-    entregables: actividades,
+    entregables: fase ? productos[0] : actividades,
     actuaciones: "Participación en clase y explicación oral del procedimiento.",
     criterios: `Dominio de los contenidos de ${t}.\nAplicación correcta de los procedimientos practicados.\nProductos completos, ordenados y entregados a tiempo.\nClaridad al explicar y uso de vocabulario adecuado.\nParticipación respetuosa y trabajo colaborativo.`,
-    diagnostica: `Preguntas orales de saberes previos sobre ${t}.`,
-    formativa: METODOS[metodo].formativa,
+    diagnostica: fase || otros ? `Preguntas orales sobre lo visto la semana anterior de ${t}.` : `Preguntas orales de saberes previos sobre ${t}.`,
+    formativa: (fase ? FASES[fase] : METODOS[metodo]).formativa,
     sumativa: `Rúbrica del producto ${quincenal ? "quincenal" : "semanal"}: ${productos[productos.length - 1]}`,
     observaciones: ""
   };
+}
+
+// Semanas de cada fila del trimestral: una como mínimo y el resto según cuánto contenido trae.
+const pesoFila = f => Math.max(temasDe(f.conceptual || "").length, temasDe(f.actividades || "").length * 2, 2);
+function semanasPorFila(filas, total) {
+  const n = filas.map(() => 1), peso = filas.map(pesoFila);
+  for (let quedan = total - filas.length; quedan > 0; quedan--) {
+    let j = 0;
+    peso.forEach((p, i) => { if (p / n[i] > peso[j] / n[j]) j = i; });
+    n[j]++;
+  }
+  return n;
+}
+// Un renglón que termina en dos puntos ("Tipos:") no se separa del que le sigue.
+const bloques = s => temasDe(s || "").reduce((l, x) => { const u = l[l.length - 1]; if (u && /:$/.test(u)) l[l.length - 1] = u + "\n" + x; else l.push(x); return l; }, []);
+// Divide una fila en k semanas, en orden y sin perder ningún renglón: [{ fila, fase, otros }].
+function dividirFila(fila, tema, k) {
+  if (k <= 1) return [{ fila, fase: "", otros: false }];
+  const CAMPOS_FILA = ["conceptual", "procedimental", "actitudinal", "indicadores", "actividades"];
+  const partes = Object.fromEntries(CAMPOS_FILA.map(c => [c, bloques(fila[c])]));
+  // El primer renglón repite el nombre del tema: va en todas las semanas.
+  const lineas = temasDe(fila.conceptual || ""), titulo = lineas.length > 1 && /:$/.test(lineas[0]) && sinPunto(lineas[0]) === sinPunto(tema) ? lineas[0] : "";
+  if (titulo) partes.conceptual = bloques(lineas.slice(1).join("\n"));
+  const c = Math.min(k, Math.max(1, partes.conceptual.length, partes.actividades.length)), extra = k - c;
+  const corte = Object.fromEntries(CAMPOS_FILA.map(x => [x, partes[x].length ? repartir(partes[x], Array(c).fill(1)).map(l => l.join("\n")) : Array(c).fill("")]));
+  const lista = [], tipos = ["Práctica", "Aplicación", "Refuerzo"];
+  let usadas = 0;
+  for (let i = 0; i < c; i++) {
+    const f = { ...fila, ...Object.fromEntries(CAMPOS_FILA.map(x => [x, corte[x][i]])) };
+    if (titulo) f.conceptual = titulo + "\n" + f.conceptual;
+    lista.push({ fila: f, fase: "", otros: i % 2 === 1 });
+    const hasta = Math.floor((extra - 1) * (i + 1) / c);
+    for (; usadas < hasta; usadas++) lista.push({ fila: f, fase: tipos[usadas % 3], otros: false });
+  }
+  if (extra > 0) lista.push({ fila, fase: "Repaso y evaluación", otros: false });
+  return lista;
 }
 
 function generarTrimestral({ tema, area = "", competencias = "" }) {
@@ -158,4 +227,4 @@ function porDia(d) {
   return a.map((p, i) => ({ rotulo: p.rotulo, inicio: p.x, desarrollo: b[i].x, cierre: c[i].x }));
 }
 const deDias = (dias, k) => dias.map(x => `${x.rotulo}: ${x[k]}`).join("\n");
-if (typeof module !== "undefined") module.exports = { METODOS, generarSemanal, generarTrimestral, generarProyecto };
+if (typeof module !== "undefined") module.exports = { METODOS, semanasPorFila, dividirFila, generarSemanal, generarTrimestral, generarProyecto };

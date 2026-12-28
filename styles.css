@@ -64,3 +64,7 @@ fieldset label{display:block}#gen>p,#gen>.primary{grid-column:1/-1}
 .grupo{margin-bottom:16px}.grupo>.session{margin:12px 0 0}.session .row{margin:0}.session .row b{flex:1;min-width:180px}.session .row select{width:auto}
 .vacio{border-color:var(--bad)}.aviso{color:var(--bad)}.bien{color:var(--ok)}
 .temas-obj{margin-top:8px;grid-template-columns:1fr}.panel>details{border-top:1px solid var(--line);padding:10px 0}.panel>details>summary{padding:4px 0}ol.pasos{margin:8px 0;padding-left:20px;color:var(--mute)}ol.pasos a,.enlace{color:var(--cy);text-decoration:underline}
+
+#hoja.justa table~p{margin:3px 0 0}
+#hoja.justa .firmas{margin-top:6px}
+#hoja.trimestral .firmas{break-before:avoid}

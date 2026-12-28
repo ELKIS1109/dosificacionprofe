@@ -27,6 +27,10 @@ const actividadesHTML = l => l.map((r, i) => {
 // Llena cada página con los elementos que caben completos; los demás pasan a otra tabla, cerrada y con su encabezado.
 function paginar(hoja, elementos, pintar, altoPagina) {
   let tabla = hoja.querySelector("[data-paginar]"), arriba = hoja.getBoundingClientRect().top, grupo = [];
+  // Alto mínimo de lo que va debajo de la tabla (observaciones y firmas): el último elemento tiene que dejarle sitio.
+  hoja.classList.add("justa");
+  const pie = hoja.querySelector(".firmas").getBoundingClientRect().bottom - tabla.getBoundingClientRect().bottom;
+  hoja.classList.remove("justa");
   const vacia = tabla.cloneNode(true);
   vacia.querySelectorAll("tbody td:not([data-lista])").forEach(td => td.innerHTML = "");
   elementos.forEach((x, i) => {
@@ -34,7 +38,7 @@ function paginar(hoja, elementos, pintar, altoPagina) {
     // Un título no se queda solo al final de la página.
     const sig = elementos[i + 1], conSig = x.titulo && x.x === undefined && sig?.x !== undefined;
     if (conSig) pintar(tabla, [...grupo, x, sig]);
-    const cabe = tabla.getBoundingClientRect().bottom - arriba <= altoPagina;
+    const cabe = tabla.getBoundingClientRect().bottom - arriba + (i === elementos.length - 1 ? pie : 0) <= altoPagina;
     if (cabe || !grupo.length && tabla.classList.contains("sigue")) { if (conSig) pintar(tabla, [...grupo, x]); grupo.push(x); return; }
     const nueva = vacia.cloneNode(true);
     nueva.classList.add("sigue");
@@ -129,6 +133,12 @@ async function imprimirPDF(tipo, p, d, nombre) {
   const util = (alto - 2.4) * cm - 6;
   if (tipo === "anual") paginar(hoja, ordenAnual(d.filas), (t, l) => t.tBodies[0].innerHTML = filasAnual(l), util);
   if (tipo === "semanal") paginar(hoja, partesSemana(d), (t, l) => t.querySelector("[data-lista]").innerHTML = actividadesHTML(l), util);
+  // Si las firmas no caben por poco debajo de la última tabla, se reduce el espacio para que no salgan solas en otra hoja.
+  const ultima = [...hoja.querySelectorAll("table")].pop(), previa = [...hoja.querySelectorAll("table.sigue")].pop();
+  if (tipo === "anual" || tipo === "semanal") {
+    const inicio = (previa || hoja).getBoundingClientRect().top;
+    if (hoja.querySelector(".firmas").getBoundingClientRect().bottom - inicio > util && ultima.getBoundingClientRect().bottom - inicio <= util) hoja.classList.add("justa");
+  }
   hoja.classList.remove("midiendo"); hoja.style.width = "";
   const titulo = document.title;
   document.title = nombre;          // nombre sugerido del archivo PDF

@@ -5,6 +5,7 @@ Planeación anual y secuencias didácticas para docentes. Gratis, sin servidor y
 ## Funciones
 - Planes por asignatura y grado, con programa cargado o con "Otra" materia escrita por el docente
 - Dosificación anual agrupada por trimestre y área (solo PDF)
+- Todas las semanas del trimestre de una vez, repartiendo los temas según las semanas de clase
 - Secuencia didáctica semanal o quincenal, planificación trimestral y proyecto interdisciplinario (formatos MEDUCA Panamá)
 - Borradores generados con plantillas locales (no IA)
 - PDF desde el navegador (Imprimir → Guardar como PDF) y descarga en Word

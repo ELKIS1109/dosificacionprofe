@@ -8876,5 +8876,3480 @@ const CATALOGO = [
     ]
    }
   ]
+ },
+ {
+  "materia": "Lógica",
+  "grado": "11°",
+  "horas": "2",
+  "bachiller": "Humanidades",
+  "programa": "Lógica 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Razonamiento lógico-matemático",
+   "Comunicativa",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Lógica formal y lógica de clases (teoría de conjuntos)",
+    "objetivos": "Investiga el desarrollo histórico de la lógica a través de distintas épocas, con el propósito de comprender su evolución como disciplina, mediante el análisis de fuentes bibliográficas.\nAplica procedimientos lógicos, mediante la resolución de ejercicios prácticos, comprendiendo cada uno de sus pasos, para alcanzar los objetivos propuestos.\nAgrupa correctamente los elementos de un conjunto, utilizando diagramas de Venn, para representar relaciones, según los principios de la lógica de clases.\nAnaliza situaciones y problemas cotidianos, utilizando el razonamiento lógico, con el fin de proponer soluciones válidas ante desafíos de la realidad.\nElabora argumentos, identificando la validez de sus premisas y conclusiones, para reconocer falacias y errores lógicos, en diferentes contextos.\nFormula ideas, aplicando principios del razonamiento formal, para evidenciar un pensamiento ordenado y coherente, en el análisis de situaciones cotidianas o académicas.",
+    "temas": [
+     {
+      "tema": "Panorama histórico de la lógica",
+      "conceptual": "Panorama histórico de la lógica.",
+      "procedimental": "Investigación del desarrollo histórico de la lógica.",
+      "actitudinal": "Valoración del desarrollo histórico de la lógica, en la historia del pensamiento humano.",
+      "indicadores": "Identifica los principales hitos del desarrollo histórico de la lógica, a través del estudio de autores y épocas, de manera cronológica.",
+      "actividades": "Utiliza herramientas tecnológicas y elabora una línea de tiempo ilustrada de los principales filósofos y etapas de la lógica.\nRealiza un debate en clase sobre la pregunta: ¿Es la lógica la base de todo conocimiento científico?\nUsa una herramienta de IA (como ChatGPT o una app de mapas conceptuales inteligentes) para generar un mapa conceptual interactivo que compare la lógica clásica, medieval, moderna y contemporánea, y luego discute en clase si la información generada es precisa y cómo se puede mejorar.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Concepto de lógica natural y formal",
+      "conceptual": "Concepto de lógica natural y formal.",
+      "procedimental": "Aplicación de los principios de la lógica natural y formal en el fortalecimiento del pensamiento ordenado crítico.",
+      "actitudinal": "Valoración de la importancia que tiene la Lógica como disciplina que estudia la estructura del pensamiento.",
+      "indicadores": "Identifica, de manera ordenada, los principios fundamentales de la lógica natural y formal, en la estructuración del pensamiento humano.",
+      "actividades": "Realiza de forma organizada un esquema comparativo de la evolución de la lógica mediante lectura, análisis y apoyo en herramientas tecnológicas.\nResuelve acertijos lógicos aplicados a situaciones reales o hipotéticas, resaltando la utilidad de la Lógica para estructurar ideas de manera clara y coherente.\nUtiliza IA para generar un esquema comparativo entre lógica natural y lógica formal.\nComplementa y critica la síntesis, destacando que la IA organiza datos, pero la interpretación crítica, la experiencia y la intuición humana son insustituibles.\nDebate filosófico aplicado: discute de forma grupal, sobre la importancia de la Lógica en la resolución de problemas actuales y futuros, enfatizando la necesidad del juicio humano frente a las conclusiones obtenidas, mediante herramientas tecnológicas.",
+      "obj": [
+       1,
+       5
+      ]
+     },
+     {
+      "tema": "Teoría del concepto",
+      "conceptual": "Clasificación, atendiendo a la comprensión y extensión.",
+      "procedimental": "Ordenación de los conceptos por comprensión y extensión.",
+      "actitudinal": "Aplicación de las reglas en el ordenamiento de los diferentes conceptos.",
+      "indicadores": "Ordena y clasifica los conceptos, atendiendo a su comprensión y extensión en ejercicios guiados en clase con aplicación correcta de las reglas lógicas.\nDistingue los aportes de la IA en la organización conceptual, en la revisión de esquemas generados por tecnología con criterio crítico y comparativo, respecto al juicio humano.",
+      "actividades": "Clasifica los conceptos según su comprensión y extensión, a través de actividades de análisis de listas con criterios coherentes y fundamentados.\nSíntesis asistida por IA: utiliza IA para generar un esquema preliminar de la lista de conceptos.\nRevisa, corrige y justifica las modificaciones desde su razonamiento humano, destacando la diferencia entre procesamiento algorítmico y comprensión filosófica.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Lógica de clases",
+      "conceptual": "Lógica de clases.",
+      "procedimental": "Explicación de las diferentes clases de conjunto.\nIdentificación de las operaciones entre los conjuntos.\nRepresentación gráfica de los conjuntos.",
+      "actitudinal": "Valoración de la teoría de los conjuntos en las diferentes relaciones que se dan entre los conjuntos.",
+      "indicadores": "Identifica las diferentes clases de conjuntos a través de ejercicios prácticos.\nRealiza y representa las operaciones entre los conjuntos a través del Diagrama de Venn y Euler.\nExplica diferentes clases de conjuntos, señalando sus propiedades esenciales y estableciendo las relaciones lógicas que subyacen a su construcción.",
+      "actividades": "En trabajo colaborativo, resuelve ejercicios prácticos en donde reconocen clases de conjuntos.\nGrafica utilizando el diagrama de Venn, las principales operaciones entre los conjuntos.\nDiseña un cuadro comparativo en el que se expongan las diversas clases de conjuntos y ejemplifica cada uno mediante situaciones de la vida cotidiana; posteriormente, discute en plenario, cómo tales relaciones expresan la estructura racional del pensamiento humano.\nResuelve una serie de problemas propuestos donde se apliquen las operaciones entre conjuntos, y representa las soluciones mediante diagramas gráficos, reflexionando sobre la utilidad de esta herramienta en el análisis lógico–filosófico de la realidad.",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "El juicio y sus elementos",
+      "conceptual": "El Juicio. Elementos del juicio.",
+      "procedimental": "Demostración de la estructura lógica del juicio.\nClasificación de los juicios según: cantidad, cualidad, relación y modalidad.\nDistribución y representación gráfica de los juicios categóricos.",
+      "actitudinal": "Interés por entender la estructura del juicio.\nInterés por la clasificación de los diferentes juicios, en base a su categoría.",
+      "indicadores": "Identifica los elementos del juicio a partir del análisis de enunciados dados por el docente.\nClasifica los juicios de acuerdo con la cantidad, cualidad, relación y modalidad de manera correcta.\nRepresenta gráficamente los juicios por medio del Diagrama de Venn.\nContrasta la relación entre la lógica de clases, la clasificación de juicios a través del razonamiento crítico reflexivo y las innovaciones de la Inteligencia Artificial.",
+      "actividades": "Construye juicios, tomando en cuenta la estructura lógica de los juicios.\nRecopila información, elabora los juicios y los clasifica en base a la cantidad, cualidad, relación y modalidad.\nRealiza en Word la distribución y representación gráfica de los juicios con diferentes diagramas.\nElabora una lista de enunciados proporcionados por el docente y clasificarlos en función de las categorías señaladas; luego, expone oralmente la justificación filosófica de cada clasificación, resaltando la coherencia interna de los juicios.\nAnaliza un conjunto de enunciados (ejemplo: “Todos los hombres son mortales”, “Algunos algoritmos pueden aprender”, “La IA piensa como un ser humano”).\nPaso 1: clasifica los juicios (universales, particulares, afirmativos, negativos) aplicando la lógica de clases.\nPaso 2: pide a la IA (ChatGPT u otra herramienta) que clasifique los mismos enunciados.\nPaso 3: compara y analiza los resultados, destacando similitudes y diferencias.\nPaso 4: discute ¿qué limitaciones muestra la IA frente al juicio crítico humano?",
+      "obj": [
+       3
+      ]
+     },
+     {
+      "tema": "Premisas, conclusiones e inferencias",
+      "conceptual": "Premisas y conclusiones.\nInferencias inmediatas y mediatas.",
+      "procedimental": "Identificación de premisas y conclusiones en diferentes textos.\nClasificación de las inferencias inmediatas y mediatas.",
+      "actitudinal": "Importancia de la demostración de argumentos, aplicando las reglas de la lógica formal.\nInterés por la aplicación de las reglas generales de las inferencias inmediatas y mediatas.",
+      "indicadores": "Diferencia las premisas y las conclusiones en diversos tipos de razonamientos, reconociendo su función estructural en la validez del discurso lógico.\nExplica de manera oral y escrita los distintos tipos de inferencias inmediatas y mediatas, aplicando las reglas de la lógica formal como base para un pensamiento crítico y ordenado.\nAnaliza los aportes y limitaciones de la Inteligencia Artificial en la identificación de premisas, conclusiones e inferencias, comprendiendo que la IA es una herramienta que organiza y procesa información lógica, pero no sustituye la capacidad crítica, reflexiva y ética del ser humano.",
+      "actividades": "Analiza un conjunto de textos filosóficos, científicos y periodísticos, subrayando premisas y conclusiones, y elabora un breve informe donde se explique cómo la correcta identificación de estos elementos fortalece la coherencia del razonamiento.\nDiseña un mapa conceptual comparativo de las inferencias inmediatas y mediatas, complementado con ejemplos de la vida real; además exponer el mapa en clase, resaltando la importancia de la validez en cada tipo de inferencia.\nAplica la IA (como Chatbots, sistemas de diagnóstico o buscadores inteligentes) y elabora un ensayo breve en el que se explique cómo estas tecnologías procesan premisas y generan conclusiones; finaliza con una reflexión filosófica sobre la superioridad de la razón humana, capaz de discernir el sentido, la verdad y los valores que trascienden los cálculos algorítmicos.",
+      "obj": [
+       1,
+       4
+      ]
+     },
+     {
+      "tema": "El silogismo categórico, hipotético y disyuntivo",
+      "conceptual": "El Silogismo categórico, hipotético y disyuntivo.",
+      "procedimental": "Construcción de silogismos categóricos, hipotéticos y disyuntivos.\nRepresentación de los silogismos por medio del Diagrama de Venn, Euler, y Boole.",
+      "actitudinal": "Interés por la elaboración de diferentes clases de silogismos.\nInterés por representar gráficamente los silogismos a través de los diagramas de Venn, Euler y Boole.",
+      "indicadores": "Elabora silogismos categóricos, hipotéticos y disyuntivos, atendiendo a su estructura y reglas para diferenciarlos entre sí.",
+      "actividades": "Realiza un taller grupal en el que elabora diversos silogismos de cada tipo, exponiendo los ejemplos construidos y explicando como el respeto a las reglas garantiza la validez del razonamiento.\nElabora un cuadro comparativo en Word donde se presentan ejemplos de silogismos generados con apoyo de herramientas de IA y otros elaborados por los estudiantes; acompaña el cuadro con una reflexión filosófica que destaque los límites de la IA frente a la capacidad humana de interpretar, valorar y dar sentido a los razonamientos.",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "Las Falacias",
+      "conceptual": "Las Falacias.",
+      "procedimental": "Identificación de falacias de atinencia y ambigüedad.",
+      "actitudinal": "Reflexión crítica frente a las falacias que se cometen en nuestro diario vivir.",
+      "indicadores": "Identifica y explica falacias de atinencia y de ambigüedad presentes en textos, discursos orales, redes sociales y medios de comunicación, reconociendo su impacto en la validez de los razonamientos.",
+      "actividades": "Los estudiantes investigan en periódicos, revistas o redes sociales ejemplos de falacias, las clasifica, según corresponda a atinencia o ambigüedad, y elabora un informe crítico en el que se analice sus consecuencias en la formación de la opinión pública.\nElabora un cuadro comparativo en Word donde se presentan ejemplos de falacias detectadas por herramientas de IA y ejemplos analizados directamente por los estudiantes.",
+      "obj": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Lógica simbólica y método demostrativo",
+    "objetivos": "Argumenta con premisas formales, representadas simbólicamente, para encontrar la validez de un razonamiento.\nIdentifica los operadores y funciones lógicas, con comprensión de su uso en el lenguaje proposicional, para formular correctamente argumentos simbólicos, a partir de enunciados dados.\nTraduce expresiones del lenguaje natural al lenguaje lógico, con el uso adecuado de símbolos y conectivos, para evitar ambigüedades y mejorar la precisión del razonamiento, en situaciones propuestas en clase.\nDesarrolla tablas de verdad, de manera ordenada y precisa, para determinar si una proposición es tautológica, contradictoria o contingente, mediante el método directo o demostrativo.\nAplica el método demostrativo, a través de las reglas de inferencia y equivalencias lógicas, para validar la estructura de razonamientos, en ejercicios propuestos por el docente.",
+    "temas": [
+     {
+      "tema": "Operadores, conectivos y lenguaje proposicional",
+      "conceptual": "Operadores lógicos.\nLetras proposicionales.\nConectivos lógicos.\nExpresiones y funciones lingüísticas de las lógicas.",
+      "procedimental": "Análisis de la Lógica Simbólica.\nConfección de traducciones simples y complejas.",
+      "actitudinal": "Adquisición del instrumental simbólico y conceptual de la Lógica simbólica.\nDisposición para traducir enunciados lingüísticos a operadores de la lógica simbólica.",
+      "indicadores": "Distingue, por medio de diferentes fuentes, los tipos de símbolos y las expresiones lingüísticas, utilizadas en la Lógica simbólica.\nIdentifica los operadores lógicos, en expresiones lingüísticas en diferentes textos, para hacer traducciones simples y complejas; de forma correcta y ordenada.\nAnaliza la aplicación de la Inteligencia Artificial en el uso de la lógica simbólica, para procesar información, destacando la no sustitución de la capacidad crítica del pensamiento humano.",
+      "actividades": "Investiga las nomenclaturas de la Lógica simbólica más utilizadas (Irving Copi, Bertrand Russell, Whitehead…) y compara la facilidad de su uso para elegir la más comprensible.\nTraduce enunciados al lenguaje simbólico, utilizando textos dados por el docente y aplicando las reglas de la lógica simbólica.\nElabora un cuadro en Word donde se den traducciones lógicas realizadas por herramientas de IA (Chatbots, traductores o sistemas de razonamiento automático) y las compara con traducciones hechas por los estudiantes.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Tablas de verdad y demostraciones formales",
+      "conceptual": "Las Tablas de verdad.\nDemostraciones formales de validez.",
+      "procedimental": "Construcción de Tablas de Verdad para verificar si las proposiciones lógicas son: tautologías, contingencias o contradicciones.",
+      "actitudinal": "Valoración crítica de las funciones lógicas a través de las tablas de verdad.",
+      "indicadores": "Traduce enunciados lingüísticos para verificar si son leyes tautológicas y poder hacer pruebas formales de validez a partir de ellos.",
+      "actividades": "Traduce los enunciados lingüísticos dados para reconocer qué tipo de ley se está usando y luego los simboliza para hacer una prueba formal de validez en ejercicios propuestos por el docente.",
+      "obj": [
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Lógica digital",
+    "objetivos": "Explica el funcionamiento de los sistemas digitales y electrónicos, a partir del análisis de sus principios básicos; para entender la tecnología actual.\nIdentifica las compuertas lógicas fundamentales (AND, OR, NOT), para establecer sus funciones específicas en la lógica digital, mediante el diseño de circuitos lógicos (en serie y en paralelo).",
+    "temas": [
+     {
+      "tema": "Lógica digital",
+      "conceptual": "Compuertas AND.\nCompuertas OR.\nCompuertas NOT.\nExpresiones lingüísticas, operadores lógicos y símbolos digitales.",
+      "procedimental": "Identificación de las compuertas lógicas principales (AND, OR y NOT).\nElaboración de circuitos lógicos, destacando el nombre, la función, el símbolo y la tabla de verdad.",
+      "actitudinal": "Valoración de la aplicación de la lógica digital en la electrónica moderna.\nMuestra interés por el uso de los circuitos lógicos en la electrónica moderna.",
+      "indicadores": "Distingue las principales funciones de la lógica digital, de acuerdo con varios autores.\nIdentifica las compuertas lógicas, usando diferentes modelos de circuitos.",
+      "actividades": "Investiga en diferentes textos, los tipos de símbolos, expresiones lingüísticas y operadores lógicos utilizados en la Lógica digital.\nElabora circuitos lógicos en serie, paralelo y combinados, para demostrar el funcionamiento de las compuertas lógicas principales (AND, OR y NOT).",
+      "obj": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 4. Probabilidad y método científico",
+    "objetivos": "Aplica las leyes de la probabilidad, atendiendo a sus principios, para interpretar los resultados posibles de eventos, en situaciones prácticas.\nAplica el método científico, de hipótesis propuesta, con el fin de analizar situaciones o problemas concretos.\nValora la utilidad de la probabilidad y el método científico, con actitud crítica y reflexiva, para reconocer su impacto en la investigación y toma de decisiones, en diversas ramas del conocimiento.",
+    "temas": [
+     {
+      "tema": "Concepto de probabilidad",
+      "conceptual": "Concepto de probabilidad.",
+      "procedimental": "Aplicación de las leyes de probabilidad en diferentes campos de estudio.",
+      "actitudinal": "Valoración de la aplicabilidad de las leyes de la probabilidad.",
+      "indicadores": "Analiza utilizando la Lógica simbólica la aplicación de las leyes de la probabilidad en diferentes contextos.",
+      "actividades": "Confecciona una estadística de los diferentes deportes para establecer pronósticos, aplicando las leyes de las probabilidades.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "El método científico",
+      "conceptual": "El Método científico.",
+      "procedimental": "Aplicación de los pasos del método científico.",
+      "actitudinal": "Demostración de interés por la aplicación de los pasos del método científico en todas las ramas de la ciencia.",
+      "indicadores": "Identifica los pasos del método científico con exactitud y eficiencia.\nUtiliza el método científico en el análisis de casos con la ayuda de la IA.",
+      "actividades": "Realiza una investigación en donde se apliquen los pasos del método científico.\nRecibe un caso real o ficticio (por ejemplo, un conflicto ético o un problema social).\nUtilizando herramientas de IA (como ChatGPT o sistemas de análisis de datos), identifica los hechos y variables del caso.\nFormula posibles hipótesis explicativas.\nAplica la observación y análisis de datos siguiendo los pasos del método científico con apoyo de IA.\nProducto esperado: Informe breve con hipótesis, variables identificadas y análisis preliminar.",
+      "obj": [
+       1,
+       2
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Filosofía",
+  "grado": "11°",
+  "horas": "2",
+  "bachiller": "Humanidades",
+  "programa": "Filosofía 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Comunicativa",
+   "Social y ciudadana",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Introducción a la filosofía",
+    "objetivos": "Reflexiona sobre las diferentes manifestaciones mitológicas como antecedentes del pensamiento racional, reconociendo el paso del mito a la razón, con coherencia histórica.\nCompara, de manera crítica y reflexiva, las diversas tareas, características y diferencias de la filosofía, con otras formas de pensamiento.\nAplica los principales métodos filosóficos (inducción, deducción, mayéutica, dialéctica, analítico-lingüístico y hermenéutico), comprendiendo su utilidad en el análisis racional de los problemas filosóficos.\nExamina los principales problemas de la teoría del conocimiento, mediante la lectura y análisis crítico de textos filosóficos pertinentes para la comprensión de la realidad.\nValora la importancia del estudio de la Filosofía, a través del debate, para la reflexión crítica, la generación de ideas como agente de cambio social.",
+    "temas": [
+     {
+      "tema": "¿Qué es Filosofía?",
+      "conceptual": "La Filosofía como reflexión crítica, como concepción del mundo y un saber de la vida.",
+      "procedimental": "Explica la naturaleza de la Filosofía como disciplina crítica a partir de definiciones de distintos autores.\nAnálisis de la filosofía como una reflexión crítica, un saber de la vida y una concepción del mundo.",
+      "actitudinal": "Reflexiona los problemas cotidianos, fomentando el pensamiento reflexivo y crítico.\nConcienciación de la importancia de la Filosofía, como disciplina que intenta dar una interpretación de la realidad.",
+      "indicadores": "Explica cronológicamente distintas definiciones de Filosofía mediante un cuadro comparativo.\nIdentifica con juicio crítico la Filosofía como, saber de vida y concepción del mundo a través de la lectura analítica.",
+      "actividades": "Lectura analítica de fragmentos de autores clásicos (Platón, Aristóteles, Kant) y contemporáneos que respondan a la pregunta “¿Qué es Filosofía?”.\nRedacción personal de cinco definiciones de Filosofía, argumentadas con ejemplos, citas o reflexiones propias.\nDebate acerca de la importancia de la filosofía en la sociedad actual, con énfasis en la formación de ciudadanos críticos y responsables.\nElabora un mapa conceptual que relacione la Filosofía como reflexión crítica, concepción del mundo y saber de la vida.",
+      "obj": [
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "tema": "Origen de la Filosofía: del Mito a la Filosofía",
+      "conceptual": "Origen de la Filosofía: del Mito a la Filosofía.",
+      "procedimental": "Explicación de ejemplos del paso del mito a la especulación filosófica.",
+      "actitudinal": "Apreciación de la importancia del inicio de la actividad filosófica.",
+      "indicadores": "Diferencia, a través de leyendas, el paso del mito a la razón como inicio de la reflexión filosófica.",
+      "actividades": "A través de grupos, los estudiantes leerán un texto mitológico (ejemplo: “El origen del rayo según los dioses griegos”) y un texto filosófico (ejemplo: explicación de Tales de Mileto sobre los fenómenos naturales) para que identifiquen el salto del mito a la especulación filosófica.",
+      "obj": [
+       0,
+       1,
+       4
+      ]
+     },
+     {
+      "tema": "La Filosofía y su relación con otras disciplinas",
+      "conceptual": "La Filosofía y su relación con otras disciplinas.",
+      "procedimental": "Comparación de Filosofía y Ciencia, Filosofía y Arte, y Filosofía y Religión, para establecer similitudes y diferencias.",
+      "actitudinal": "Valoración de la relación de la Filosofía con otras ciencias, fomentando apertura, respeto y compromiso hacia una visión integral del conocimiento.",
+      "indicadores": "Enumera similitudes y diferencias entre la Filosofía y otras disciplinas, atendiendo el campo de estudio de cada una, para evidenciar comprensión de los contenidos conceptuales, procedimentales y actitudinales.\nArgumenta la relevancia de la Filosofía como saber integrador que dialoga con la ciencia, el arte y la religión.",
+      "actividades": "Cuadro comparativo interactivo (Filosofía y otras disciplinas): los estudiantes crean un cuadro comparativo digital (puede ser en Canva, Genially, Google Slides o cualquier herramienta interactiva) donde comparen Filosofía con Ciencia, Arte y Religión.\nDeben incluir las columnas: Objeto, Método y Finalidad, y filas para cada disciplina.\nCada comparación debe ir acompañada de una breve justificación que explique por qué es semejante o diferente.\nPara innovar, los estudiantes pueden insertar hipervínculos, videos o imágenes que ilustren sus ejemplos y argumentos.\nRedacta un ensayo breve en el que analices y argumentes la importancia de la Filosofía como mediadora entre distintas disciplinas, demostrando cómo contribuye a la construcción de un conocimiento integral y fundamentando tus ideas con ejemplos claros.",
+      "obj": [
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "tema": "Los métodos de la filosofía",
+      "conceptual": "Los métodos de la filosofía.",
+      "procedimental": "Analiza los métodos filosóficos (inducción, deducción, mayéutica, dialéctico, analítico-lingüístico, hermenéutico y los de John S. Mill) para comprender su aplicación en la resolución de problemas y la construcción del conocimiento, a través del estudio de casos y ejemplos filosóficos concretos.\nEvalúa los métodos filosóficos (inducción, deducción, mayéutica, dialéctica, analítico-lingüístico, hermenéutico y los de John S. Mill) para determinar su eficacia y pertinencia en distintos enfoques del conocimiento, a partir de la comparación de ejemplos históricos y contemporáneos.\nAplica los métodos filosóficos (inducción, deducción, mayéutica, dialéctico, analítico-lingüístico, hermenéutico y los de John S. Mill) para resolver problemas filosóficos y argumentativos, en contextos académicos o discusiones guiadas en clase.",
+      "actitudinal": "Desarrollo de la reflexión crítica sobre los métodos filosóficos para fomentar juicios fundamentados en la resolución de problemas.\nFortalecimiento de la autonomía de pensamiento en la aplicación de métodos filosóficos en contextos académicos y de discusión.\nIncremento de la valoración ética de las decisiones argumentativas mediante la evaluación de métodos filosóficos en ejemplos concretos.",
+      "indicadores": "Aplica los métodos filosóficos en el análisis de textos y en problemas de la realidad.\nArgumenta la importancia del método mayéutico en la formación del pensamiento crítico.\nParticipa en debates filosóficos, respetando opiniones, aplicando argumentos y contraargumentos de calidad.",
+      "actividades": "Ensayo breve sobre la vigencia de los métodos filosóficos en la sociedad actual y su aporte a la formación del pensamiento crítico.\nLectura y análisis guiado de la obra Apología de Sócrates, identificando los pasos de la mayéutica.\nDebate sobre la aplicación de la duda metódica versus la realidad digital actual.\nLos estudiantes analizarán y clasificarán distintos textos filosóficos según el método utilizado por cada autor (por ejemplo: Sócrates → mayéutica).",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "La teoría del conocimiento: posibilidad, origen, esencia y criterios de verdad",
+      "conceptual": "La teoría del conocimiento. (Posibilidad, origen, esencia y criterios de verdad).",
+      "procedimental": "Aplicación de la teoría del conocimiento en diferentes escenarios.",
+      "actitudinal": "Interiorización de los problemas de la teoría del conocimiento; posibilidad, origen y esencia.",
+      "indicadores": "Explica cada problema del conocimiento en base a la lectura de la obra: “La Teoría del conocimiento” de J. Hesse.",
+      "actividades": "En forma grupal, los estudiantes encuentran las respuestas dadas por la filosofía a los problemas de la teoría del conocimiento a través de estudio de casos.\nDebate filosófico: ¿Existe la verdad absoluta o todo saber es relativo? Fundamentado con posturas gnoseológicas.",
+      "obj": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Grandes problemas filosóficos",
+    "objetivos": "Contrasta las diversas concepciones del ser humano, desde enfoques teológicos, científicos y filosóficos; para comprender su complejidad y relevancia, a través de la lectura crítica y reflexiva de textos representativos.\nRelaciona, mediante la lectura de El Príncipe, de Nicolás Maquiavelo, los planteamientos de distintos filósofos políticos clásicos y modernos, con el propósito de comprender la evolución del concepto de justicia social y su vigencia en el presente.\nEstima, en base a acciones diarias, la práctica de los valores en el mundo contemporáneo, evaluando su influencia en la convivencia, las decisiones éticas y la cultura actual.\nInterpreta el sentido filosófico del arte y la belleza, desarrollando una apreciación estética crítica que permita valorar distintas expresiones culturales desde la Ética y la Estética.\nEstablece una posición crítica y razonada frente a los grandes problemas filosóficos del ser humano, mediante el debate argumentativo, para fomentar la cultura del diálogo, en torno a temas como la libertad, la política, la ética y el arte.",
+    "temas": [
+     {
+      "tema": "El problema antropológico: concepciones",
+      "conceptual": "Teológicas.\nCientíficas.\nFilosóficas.",
+      "procedimental": "Comparación de la visión del hombre desde la concepción teológica, científica y filosófica.",
+      "actitudinal": "Valoración de la importancia que tiene el ser humano desde el punto de vista teológico, científico y filosófico.",
+      "indicadores": "Compara visiones antropológicas de acuerdo con textos teológicos, científicos y filosóficos.\nEstablece semejanzas y diferencias entre las visiones antropológicas a partir de la lectura de textos especializados.",
+      "actividades": "Los estudiantes realizarán lecturas guiadas sobre fragmentos teológicos (ej. Génesis, textos de San Agustín o Santo Tomás), científicos (p. ej. Charles Darwin) y filosóficos (p. ej. Platón, Kant, Ortega y Gasset).\nRealiza un debate sobre las visiones antropológicas (teológica, científica y filosófica) destacando similitudes y diferencias para establecer conclusiones finales sobre el tema tratado.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "La filosofía política",
+      "conceptual": "El concepto político en Platón, Aristóteles, Maquiavelo, Hobbes, Locke, Rousseau y otros.",
+      "procedimental": "Reconocimiento del concepto de Política en diferentes pensadores.",
+      "actitudinal": "Espíritu crítico frente a los diversos problemas políticos que se dan en la sociedad.",
+      "indicadores": "Distingue por medio de textos, conceptos de Política planteados por filósofos antiguos y modernos.\nManifiesta una actitud crítica utilizando textos de filosofía política frente a los problemas políticos contemporáneos.",
+      "actividades": "Lee y analiza textos de la obra “El Príncipe”, para establecer una diferencia entre los conceptos de Política de Aristóteles y Platón.\nLos estudiantes elaborarán un cuadro comparativo que muestre las principales diferencias en la concepción de política entre Maquiavelo y los contractualistas (Hobbes, Locke, Rousseau).\nDebate académico: ¿Debe la política fundarse en la moral o en la eficacia del poder? (contraponiendo a Aristóteles y Maquiavelo).\nRealizarán un ensayo breve en torno a “La vigencia del pensamiento político de Rousseau en los desafíos democráticos actuales”.\nAnálisis de caso: identificación de un problema político contemporáneo (corrupción, poder autoritario, participación ciudadana) y reflexión crítica desde la perspectiva de los filósofos estudiados.",
+      "obj": [
+       1,
+       4
+      ]
+     },
+     {
+      "tema": "Axiología",
+      "conceptual": "Clasificación de los valores.\nPropiedades de los valores.\nPolaridad.\nJerarquía según Max Scheler.\nHartmann.\nDisciplinas axiológicas: Ética y Estética.",
+      "procedimental": "Clasificación de los valores según algunos autores.",
+      "actitudinal": "Interés por la aplicación de los valores en la vida diaria.\nApreciación de las propiedades de los valores según la propuesta de Max Scheler, desarrollando una actitud crítica y respetuosa ante la diversidad axiológica.\nApreciación de las distintas manifestaciones estéticas.",
+      "indicadores": "Clasifica los valores según las propuestas de diferentes dilemas axiológicos, utilizando ejemplos concretos y mostrando comprensión de sus características.\nAplicación de las propiedades de los valores, analizando ejemplos de la vida cotidiana; mostrando actitud crítica.\nManifiestan interés en practicar los valores en la vida personal, social y académica.\nRelaciona la teoría de los valores mediante situaciones de la realidad actual.\nAplica el conocimiento estético en el análisis de una película.",
+      "actividades": "Los estudiantes investigan la clasificación de los valores a partir de estudios de casos axiológicos.\nElaboración de un esquema gráfico sobre la clasificación de los valores tomando como referentes textos axiológicos (Scheler, Hartmann, Frondizi, entre otros).\nLos alumnos elaboran un cuadro sinóptico que contraste la clasificación de los valores en Scheler y Hartmann.\nAplicación práctica: análisis de una situación cotidiana (ejemplo: redes sociales, medio ambiente, convivencia escolar) para identificar los valores en juego y su jerarquización.\nLuego de observar la película “Avatar” u otra que se preste para lograr el objetivo, realiza un escrito breve en el que explica por qué es una obra de arte.",
+      "obj": [
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Metafísica y ontología: el problema del ser",
+    "objetivos": "Comprende, mediante argumentación filosófica, la noción del ser y su sustancia, para entender los problemas fundamentales de la existencia, abordando las principales corrientes metafísicas y ontológicas.\nDemuestra las diferentes corrientes filosóficas sobre la sustancia del ser —monismo, dualismo, pluralismo y absolutismo—, para entender las realidades trascendentes e inmanentes.\nEsquematiza los distintos tipos de objetos: reales, ideales y metafísicos, reconociendo su importancia en la estructura del pensamiento ontológico, mediante la utilización de mapas mentales.\nExamina los principales argumentos filosófico-teológicos sobre la existencia de Dios, mediante el debate guiado, para formar su propio criterio.",
+    "temas": [
+     {
+      "tema": "El problema de la sustancia",
+      "conceptual": "Principales corrientes: el monismo, el dualismo, el pluralismo y lo absoluto.",
+      "procedimental": "Explicación de las corrientes monista, dualista, pluralista y lo absoluto.",
+      "actitudinal": "Interés por conocer las diferentes corrientes filosóficas que explican el problema de la sustancia.",
+      "indicadores": "Explica el problema de la sustancia basada en textos de diferentes autores.\nAnaliza las corrientes filosóficas que explican el problema de la sustancia: monismo, dualismo, pluralismo y lo absoluto.",
+      "actividades": "Discusión y análisis de las diferentes corrientes que explican el problema de la sustancia.\nLectura dirigida de fragmentos de textos de autores representativos (Parménides y Spinoza para el monismo; Descartes para el dualismo; Leibniz para el pluralismo; Hegel para lo absoluto).\nExposición breve: explicación oral de cada corriente, acompañada de ejemplos que faciliten su comprensión.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "La ontología del ser",
+      "conceptual": "Clasificación de los objetos: reales, ideales y metafísicos.",
+      "procedimental": "Clasificación de los objetos según la ontología.",
+      "actitudinal": "Valoración de los problemas del Ser y su existencia.",
+      "indicadores": "Clasificación ontológica de los objetos: en reales, ideales y metafísicos, a partir de textos filosóficos fundamentales.\nExplica el problema del ser y su existencia en relación con la propuesta de Parménides (ser y no-ser), comparándola con Heráclito y el cambio del ser.\nDistingue las formas de razonamiento humano frente a la generación de respuestas de la Inteligencia Artificial, identificando la diferencia entre la experiencia vivida y el procesamiento algorítmico.\nAnaliza críticamente la utilidad de la IA como apoyo en la organización de información ontológica, manteniendo autonomía intelectual en la interpretación filosófica.",
+      "actividades": "Elabora un ensayo filosófico para distinguir las diferentes clases de objetos.\nLectura y comentario filosófico de fragmentos de Parménides sobre el ser y el no-ser, y del movimiento del ser en Heráclito para fundamentar la clasificación de los objetos.\nClasificación asistida por IA: solicitar a una herramienta de IA que genere un esquema de los objetos reales, ideales y metafísicos.\nLuego, los estudiantes corrigen, amplían y discuten críticamente sus limitaciones desde el razonamiento humano.\nComparación crítica: elaborar un cuadro en el que se contraste cómo la IA organiza la clasificación de los objetos y cómo lo hace el razonamiento filosófico humano, destacando que la IA carece de experiencia existencial.\nEnsayo filosófico: redactar un texto breve en el que se distingan las diferentes clases de objetos y se argumente por qué la reflexión ontológica humana trasciende los límites de la inteligencia artificial.\nForo de discusión: ¿Puede la IA “comprender” el ser, o solo procesar datos sobre él? Los estudiantes deberán argumentar la diferencia entre procesar información y comprender existencialmente.\nAplicación práctica: identificar un objeto del mundo cotidiano (por ejemplo: un árbol, un número matemático, o la idea de justicia) y clasificarlo como real, ideal o metafísico, fundamentando la clasificación con razonamiento humano y contrastando con una definición obtenida por IA.",
+      "obj": [
+       0,
+       2
+      ]
+     },
+     {
+      "tema": "Argumentos sobre la existencia del ser metafísico-ontológico",
+      "conceptual": "Argumentos gnoseológicos de San Agustín.\nArgumento ontológico de San Anselmo.\nArgumento cosmológico de Tomás de Aquino.\nArgumento metafísico de Descartes, Spinoza y Locke.",
+      "procedimental": "Explicación de los argumentos sobre la existencia del ser metafísico-ontológico.\nAnálisis de los argumentos gnoseológicos de San Agustín.",
+      "actitudinal": "Tolerancia hacia las diferentes posturas en cuanto a la existencia de Dios.\nManifiesta tolerancia y respeto frente a las diversas posturas sobre la existencia de Dios, reconociendo la pluralidad filosófica y cultural.",
+      "indicadores": "Compara las diferentes argumentaciones en base a textos filosóficos.\nAnaliza los principales argumentos filosóficos sobre la existencia del ser, metafísico– ontológico a partir de los textos de San Agustín, San Anselmo, Tomás de Aquino, Descartes, Spinoza y Locke.\nCompara críticamente las distintas argumentaciones, valorando su coherencia lógica y su fundamento filosófico.\nDistingue el razonamiento humano basado en la experiencia, la fe y la reflexión crítica, frente a la organización algorítmica de información que realiza la Inteligencia Artificial.",
+      "actividades": "Taller grupal: debaten y analizan los argumentos a favor y en contra sobre la existencia de Dios, para sustentar cada posición.\nLectura dirigida de fragmentos clave: Confesiones (San Agustín), Proslogion (San Anselmo), Suma Teológica (Tomás de Aquino), Meditaciones Metafísicas (Descartes), Ética (Spinoza), Ensayo sobre el entendimiento humano (Locke).\nMapa conceptual asistido por IA: solicitar a una herramienta de IA un esquema de los principales argumentos sobre la existencia del ser metafísico; luego los estudiantes lo corrigen y enriquecen a partir de su propia lectura filosófica.\nEnsayo reflexivo: redactar un escrito breve en el que se argumente cuál de las posturas estudiadas resulta más convincente, explicando por qué el razonamiento humano sigue siendo esencial en la búsqueda de la verdad metafísica.\nForo virtual: discutir en línea (con moderación docente) si la IA puede ofrecer argumentos sobre la existencia de Dios, y por qué la comprensión filosófica del ser metafísico exige una dimensión humana que trasciende la lógica algorítmica.",
+      "obj": [
+       0,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 4. Corrientes filosóficas modernas y posmodernas; filosofía panameña y latinoamericana",
+    "objetivos": "Compara, las principales corrientes filosóficas modernas y posmodernas, como el racionalismo, empirismo, existencialismo y deconstruccionismo, para comprender sus aportes al pensamiento contemporáneo, a partir del análisis de textos fundamentales y debates guiados.\nInvestiga las ideas de los principales filósofos latinoamericanos, como Eduardo García Máynez, José Martí, Enrique Dussel, José Vasconcelos, entre otros, para reconocer su contribución al pensamiento crítico y liberador, mediante la consulta y análisis de fuentes pertinentes.\nValora el aporte de los filósofos panameños en la construcción de la identidad patria, mediante la lectura de textos para comprender la evolución de nuestra realidad nacional.\nRelaciona las ideas filosóficas latinoamericanas con las problemáticas sociales actuales, como la desigualdad, la identidad o la opresión, para promover una actitud crítica y transformadora, a partir del análisis de textos y discusión colaborativa.",
+    "temas": [
+     {
+      "tema": "Principales corrientes filosóficas modernas y posmodernas",
+      "conceptual": "Racionalismo vs empirismo.\nFilosofía Kantiana.\nIdealismo Alemán.\nMarxismo.\nExistencialismo.\nPersonalismo.\nDeconstruccionismo.",
+      "procedimental": "Interpretación de las ideas filosóficas modernas y posmodernas.",
+      "actitudinal": "Respeto por las diferentes formas de pensamientos que se dieron en la modernidad y posmodernidad.",
+      "indicadores": "Interpreta las ideas filosóficas modernas y posmodernas analizando diversos textos filosóficos.\nAnaliza críticamente las diferencias y semejanzas entre racionalismo, empirismo, idealismo y demás corrientes, comprendiendo sus implicaciones filosóficas.\nDistingue el aporte de la Inteligencia Artificial como herramienta de síntesis de información, valorando la diferencia entre su razonamiento algorítmico y el pensamiento crítico humano.\nManifiesta respeto y tolerancia hacia la diversidad de enfoques filosóficos desarrollados en la modernidad y posmodernidad.",
+      "actividades": "Lectura y análisis guiado: revisión de textos representativos de cada corriente filosófica, identificando sus fundamentos y diferencias conceptuales.\nRealiza un debate sobre las principales corrientes filosóficas de la modernidad y posmodernidad.\nDebate académico: discusión grupal sobre las principales corrientes de la modernidad y posmodernidad, sustentando argumentos con evidencia textual y razonamiento filosófico.\nSíntesis asistida por IA: usar una herramienta de IA para generar un resumen comparativo de las corrientes filosóficas; luego los estudiantes analizan y complementan críticamente la información, diferenciando entre datos procesados por IA y comprensión humana.\nMapa conceptual interactivo: elaborar un esquema gráfico que organice las corrientes modernas y posmodernas, utilizando IA como apoyo para la estructuración, pero añadiendo reflexiones propias sobre su significado filosófico.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Filosofía Latinoamericana",
+      "conceptual": "Pensamiento latinoamericano.",
+      "procedimental": "Explicación de las ideas de los principales pensadores latinoamericanos.",
+      "actitudinal": "Valoración de las ideas de los pensadores latinoamericanos.",
+      "indicadores": "Analiza las principales ideas de los filósofos latinoamericanos atendiendo sus principales obras.\nCompara las ideas centrales de los principales pensadores latinoamericanos, comprendiendo su contexto histórico y cultural.",
+      "actividades": "Lectura dirigida: análisis de fragmentos seleccionados de El hombre mediocre y Ariel, identificando los conceptos y valores centrales de cada autor.\nEnsayo comparativo: redactar un texto que contraste las ideas de Ingenieros y Rodó, destacando similitudes y diferencias en sus propuestas filosóficas.\nSíntesis asistida por IA: utilizar una herramienta de IA para generar un resumen de las ideas de los autores; posteriormente, los estudiantes critican y complementan la síntesis desde su razonamiento humano.",
+      "obj": [
+       0,
+       1,
+       3
+      ]
+     },
+     {
+      "tema": "La Filosofía en Panamá",
+      "conceptual": "La Filosofía en Panamá.",
+      "procedimental": "Sustentación de las principales ideas de la Filosofía en Panamá.",
+      "actitudinal": "Aprecia la contribución de la Filosofía a la “formación del Ser de lo panameño”.\nValora la contribución de la filosofía panameña en la formación del ser y la identidad cultural del país, mostrando apertura y respeto hacia distintas perspectivas.",
+      "indicadores": "Investiga las principales ideas de los pensadores panameños atendiendo a sus principales obras.",
+      "actividades": "Investigación guiada: consulta de textos y artículos sobre los principales pensadores panameños, identificando sus ideas centrales y corrientes filosóficas a las que pertenecen.\nLectura y análisis crítico: estudio de fragmentos de Materialismo e Idealismo, una alternativa para comprender sus planteamientos fundamentales.\nSíntesis asistida por IA: usar herramientas de IA para generar un resumen de las ideas del autor; luego, los estudiantes complementan y analizan críticamente la información desde su razonamiento filosófico.",
+      "obj": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Las utopías y distopías sociales en la actualidad",
+      "conceptual": "Pacifismo.\nCultura.\nPolítica.\nReligiosa.\nConservadurismo.",
+      "procedimental": "Análisis de las diferentes utopías y distopías sociales actuales.",
+      "actitudinal": "Valoración de las utopías sociales.\nValora críticamente los antecedentes, hechos, causas y consecuencias de los principales genocidios del siglo XX: Pol Pot (Camboya), Antigua U.R.S.S., Holocausto judío y dictaduras latinoamericanas.",
+      "indicadores": "Analiza las diferentes utopías y distopías sociales actuales, identificando sus causas, características y repercusiones.\nDistingue el uso de la Inteligencia Artificial como apoyo investigativo, reconociendo la diferencia entre el procesamiento de datos por IA y el razonamiento crítico humano.",
+      "actividades": "Investigación y exposición guiada: recopilar información sobre utopías y distopías sociales, pacifismo y genocidios del siglo XX, organizando los datos en cuadros comparativos y líneas de tiempo.\nSíntesis asistida por IA según perfil de bachillerato. Letras: utilizar IA para generar un resumen literario y contextual de los hechos históricos y su impacto cultural, luego redactar un ensayo crítico personal.\nCiencias: solicitar a la IA análisis de estadísticas, gráficas y datos sobre genocidios y consecuencias sociopolíticas, complementan do con interpretación científica propia.\nInformática: usar IA para organizar cronológicamente los eventos, crear infografías o diagramas digitales, y reflexionar sobre la interpretación humana frente al procesamiento algorítmico.\nDebate crítico y reflexión: discusión grupal sobre la relevancia de las utopías y distopías en la actualidad, contrastando los análisis obtenidos por IA con la reflexión ética y filosófica de los estudiantes.",
+      "obj": [
+       3
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Ética, Moral y Valores",
+  "grado": "11°",
+  "horas": "2",
+  "bachiller": "Humanidades",
+  "programa": "Ética, Moral y Valores 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Social y ciudadana",
+   "Autonomía e iniciativa personal",
+   "Socioemocional"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Persona y sociedad",
+    "objetivos": "Analiza las implicaciones de la ética individual y colectiva en la toma de decisiones sociales, evaluando su influencia en la convivencia y el bien común, para formar un juicio crítico y responsable frente a los dilemas éticos de la vida pública.\nInterpreta y valora los conceptos de justicia social, equidad, pobreza y desigualdad, estableciendo sus interrelaciones y proponiendo acciones concretas que promuevan una sociedad más justa, inclusiva y solidaria dentro de su comunidad.\nEvalúa y aplica los deberes y derechos de la ciudadanía panameña, diseñando estrategias de participación democrática que contribuyan activamente al desarrollo nacional, al fortalecimiento de la justicia y a la construcción de una ciudadanía ética y comprometida.",
+    "temas": [
+     {
+      "tema": "Ética individual vs. ética colectiva",
+      "conceptual": "La responsabilidad personal y social.\nLas decisiones individuales impactan la comunidad.",
+      "procedimental": "Delimitación con claridad de las acciones que competen a la responsabilidad individual y aquellas que responden a compromisos sociales, mediante el análisis de situaciones cotidianas que permitan aplicar principios éticos en la toma de decisiones.\nAnálisis crítico de casos reales en los que las decisiones personales han generado consecuencias positivas o negativas a nivel comunitario, diagnosticando su impacto en el bien común y aplicando criterios éticos para clasificar dichas acciones.",
+      "actitudinal": "Aceptación del deber personal de contribuir con responsabilidad al bienestar colectivo, desde las propias decisiones y acciones, evidenciando compromiso ético y sensibilidad social.\nSensibilización y compromiso frente al efecto que las acciones individuales pueden tener en la vida de los demás, promoviendo una actitud responsable en la construcción de una sociedad más justa.",
+      "indicadores": "Analiza y resuelve dilemas cotidianos diferenciando claramente entre responsabilidades personales y compromisos sociales.\nRedacta reflexiones críticas que evidencian una postura coherente con principios éticos.\nAnaliza críticamente el vínculo entre decisiones individuales y sus consecuencias sociales, evaluando su impacto y proponiendo acciones responsables que favorezcan el bienestar colectivo.\nEvalúa acciones personales desde criterios éticos, argumentando sus impactos sociales y diseñando propuestas que promuevan la equidad y la justicia comunitaria.",
+      "actividades": "Realiza un debate grupal sobre dilemas éticos cotidianos (como el uso del transporte público, el reciclaje, o el respeto a normas escolares), en el que se analicen las responsabilidades personales y los compromisos sociales involucrados, aplicando principios éticos.\nElabora un ensayo reflexivo en el que clasifiques distintas acciones como individuales o sociales, y argumentes su impacto ético en el bienestar personal y colectivo, utilizando ejemplos reales o cercanos a tu contexto.\nRealiza un estudio de caso sobre una situación real en la que una decisión individual haya tenido impacto en la comunidad (por ejemplo, una acción solidaria, una protesta, o una iniciativa ambiental).\nElabora una tabla comparativa en la que clasifiques distintas acciones personales según su impacto social (positivo o negativo), justificando cada clasificación con criterios éticos. Comparte tus conclusiones en una reflexión escrita.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Bien común y participación ciudadana",
+      "conceptual": "Concepto de bien común y sus implicaciones.\nFormas de participación democrática y compromiso cívico.",
+      "procedimental": "Síntesis de las principales implicaciones del bien común mediante ejemplos concretos en los ámbitos escolar, familiar y comunitario, y redactar conclusiones claras sobre su aplicación práctica.\nOrganización de propuestas o iniciativas de participación democrática en el entorno escolar, como forma de ejercitar el compromiso ciudadano, aplicando principios éticos que promuevan la convivencia social y el bien común.",
+      "actitudinal": "Disposición a anteponer el bienestar colectivo sobre los intereses particulares, cuando así lo exijan los principios éticos, evidenciando compromiso con valores como la justicia, la solidaridad y el respeto al bien común.\nConfianza en la participación responsable y activa como vía para fortalecer la democracia y la convivencia social, evidenciando disposición al diálogo, la colaboración y el respeto por la diversidad de opiniones.",
+      "indicadores": "Evalúa las implicaciones del bien común en contextos escolares, familiares y comunitarios, proponiendo acciones concretas que fortalezcan la equidad, la solidaridad y la participación ciudadana.\nAplica criterios éticos al responder situaciones donde se deba priorizar el bienestar colectivo, evidenciando compromiso con la justicia social y capacidad de análisis crítico.\nOrganiza acciones de participación democrática en el entorno escolar, analizando cómo el compromiso cívico contribuye a una convivencia respetuosa y solidaria.\nOrganiza propuestas de acción ciudadana que respondan a necesidades colectivas, analizando el papel de la participación responsable en la consolidación de la democracia.",
+      "actividades": "Realiza una exposición grupal sobre ejemplos concretos del bien común en contextos escolares, familiares y comunitarios.\nAl finalizar, redacta conclusiones individuales que evidencien la comprensión de su aplicación práctica.\nParticipa en una simulación de toma de decisiones éticas ante situaciones dilemáticas, en la que debas justificar tus elecciones priorizando el bienestar colectivo.\nRegistra tus respuestas en una ficha de reflexión personal.\nOrganiza una mesa de trabajo grupal para diseñar propuestas de participación democrática en el entorno escolar (como campañas de respeto, comités estudiantiles o jornadas de diálogo). Presenta las propuestas en una plenaria escolar.\nDiseña una iniciativa de acción ciudadana para resolver una necesidad colectiva en su entorno escolar, integrando principios de participación responsable. Analizarán el impacto social de su propuesta y justificarán cómo contribuye al fortalecimiento de la democracia. La actividad se presentará en formato escrito, gráfico o oral, y será evaluada mediante una rúbrica con criterios éticos, democráticos y comunicativos.",
+      "obj": [
+       0,
+       2
+      ]
+     },
+     {
+      "tema": "Justicia social, pobreza, equidad y desigualdad",
+      "conceptual": "Estudio de la distribución justa de los recursos.\nCasos locales y globales sobre desigualdad.",
+      "procedimental": "Cuantificación y análisis de ejemplos concretos sobre la distribución de bienes, servicios y oportunidades en distintos sectores de la sociedad, identificando desigualdades y sus implicaciones éticas desde una perspectiva crítica.\nOrganización y síntesis de información sobre casos reales de desigualdad a nivel local y global, utilizando medios de comunicación, datos estadísticos y experiencias comunitarias, con el fin de clasificar sus principales causas y consecuencias desde una perspectiva crítica.",
+      "actitudinal": "Defensa activa de la distribución equitativa de los recursos como base para la justicia social, demostrando compromiso ético y sensibilidad frente a las desigualdades estructurales.\nCuriosidad y sensibilidad ética frente a las causas estructurales de la desigualdad, mostrando interés genuino en comprender sus dinámicas y en explorar soluciones desde la ética ciudadana.",
+      "indicadores": "Analiza la distribución de bienes, servicios y oportunidades en distintos sectores sociales, cuantificando desigualdades y argumentando sus implicaciones éticas en la búsqueda de justicia social.\nEvalúa situaciones reales de distribución de recursos, argumentando por escrito u oralmente la importancia de la equidad desde criterios de justicia social.\nAnaliza información de medios, datos estadísticos y experiencias comunitarias sobre casos de desigualdad local y global, clasificando sus causas y consecuencias para explicar sus implicaciones sociales.\nDiseña propuestas de solución a problemas de desigualdad, integrando principios de ética ciudadana y explicando sus causas estructurales en contextos locales y globales.",
+      "actividades": "Analiza datos sobre la distribución de bienes y servicios en distintos sectores sociales, identificando desigualdades significativas. Luego, argumenta sus implicaciones éticas en relación con la justicia social. Presenta sus conclusiones mediante un informe breve o exposición oral.\nEvalúa una situación real de distribución desigual de recursos en su comunidad o país. Argumenta por escrito u oralmente cómo aplicar criterios de justicia social para promover una distribución más equitativa.\nLa actividad se presentará como un ensayo breve, exposición o infografía.\nInvestiga casos locales y globales de desigualdad usando fuentes estadísticas, medios y testimonios comunitarios.\nClasifica sus causas y consecuencias, explicando sus implicaciones sociales.\nPresenta sus hallazgos en un mapa conceptual o informe breve.\nRedacta una propuesta para reducir la desigualdad en un contexto local o global, integrando principios de ética ciudadana. Analiza las causas estructurales del problema y justifica su solución. La propuesta se presentará en formato escrito, cartel o exposición grupal.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Responsabilidad cívica en el contexto panameño",
+      "conceptual": "Rol del ciudadano en la construcción de una mejor sociedad.\nParticipación en procesos comunitarios y electorales.",
+      "procedimental": "Delimitación de las funciones cívicas del ciudadano panameño y su incidencia en la transformación social, mediante el estudio de situaciones del entorno inmediato, con el fin de diagnosticar problemas comunitarios y proponer alternativas de solución fundamentadas en valores ciudadanos.\nOrganización de propuestas o simulacros de participación ciudadana (como foros, votaciones escolares o proyectos comunitarios), aplicando principios éticos del compromiso democrático como práctica activa de ciudadanía responsable.",
+      "actitudinal": "Compromiso con el desarrollo de valores ciudadanos, como la solidaridad, la legalidad y la corresponsabilidad, en la reflexión y actuación frente a desafíos sociales del entorno.\nConfianza en la participación cívica como vía legítima para incidir en el cambio social y fortalecer la democracia, evidenciando compromiso con la justicia, el respeto y la corresponsabilidad.",
+      "indicadores": "Analiza las funciones cívicas del ciudadano panameño en situaciones de su entorno inmediato, explicando su impacto en la transformación social y el fortalecimiento democrático.\nDiseña y ejecuta simulacros de participación ciudadana en el entorno escolar, integrando principios éticos del compromiso democrático para fortalecer la cultura cívica.\nElabora reflexiones críticas sobre el papel de la participación cívica en el cambio social, argumentando su valor como mecanismo legítimo para fortalecer la democracia.",
+      "actividades": "Crea de forma individual un proyecto cívico comunitario e identifica una necesidad en su entorno inmediato (familia, escuela o barrio) y propone una solución cívica. El proyecto debe ser presentado en un informe escrito o una presentación digital.\nIdentifica un problema social en su comunidad y analiza el rol del ciudadano en su abordaje. Aplica valores como solidaridad, legalidad y corresponsabilidad para proponer una solución viable. Presenta su propuesta mediante un cartel, video breve o exposición oral.\nOrganiza un simulacro de votación escolar para elegir una propuesta de mejora en la convivencia estudiantil. Participa en todas las etapas del proceso (campaña, votación, conteo y análisis de resultados), aplicando principios éticos como la transparencia, el respeto y la equidad.\nRedacta una reflexión crítica sobre una experiencia de participación ciudadana (real o simulada), en la que argumenten cómo esta contribuye al cambio social y fortalece la democracia, incluyendo ejemplos y criterios éticos que sustenten tu postura.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Derechos humanos y cultura de paz",
+    "objetivos": "Analiza la evolución histórica de los derechos humanos, identificando sus principios fundamentales, con el fin de evaluar situaciones actuales y proponer acciones concretas que promuevan su respeto y cumplimiento en contextos sociales diversos.\nInterpreta los conceptos de diálogo, tolerancia y no violencia, diferenciando sus funciones en la construcción de una cultura de paz, para aplicarlos activamente en sus interacciones cotidianas y fomentar la convivencia armónica en su entorno escolar, familiar y comunitario.\nAnaliza los elementos constitutivos de un conflicto social, evaluando estrategias de resolución pacífica, con el fin de diseñar propuestas de mediación y negociación que promuevan la justicia y el bienestar común en contextos comunitarios y sociales.",
+    "temas": [
+     {
+      "tema": "Historia y principios de los derechos humanos",
+      "conceptual": "Antecedentes históricos:\nDeclaración Universal, derechos civiles, sociales y políticos.\nCasos históricos relevantes (ej. apartheid, dictaduras, discriminación).",
+      "procedimental": "Identificación y análisis de los hitos históricos clave en la evolución de los derechos humanos, explicando su impacto en el desarrollo de normas internacionales.\nDiseña y realiza una presentación oral utilizando recursos visuales y digitales (diapositivas, videos, mapas conceptuales) para comunicar de manera clara y argumentada sus investigaciones y reflexiones.",
+      "actitudinal": "Demuestra una actitud proactiva y responsable en la defensa de los derechos humanos, participando activamente en acciones cívicas que promuevan su respeto y protección.\nDesarrolla una conciencia crítica frente a las causas de la injusticia social, evaluando activamente las estructuras y discursos que perpetúan la discriminación y proponiendo alternativas inclusivas.",
+      "indicadores": "Analiza el papel del ciudadano en la defensa de los derechos humanos y participa activamente en iniciativas que promuevan su respeto y protección.\nEvalúa situaciones de injusticia en su entorno y propone soluciones orientadas al bienestar colectivo, demostrando compromiso ético y social.\nIdentifica y evalúa cómo los medios de comunicación, los discursos políticos y el lenguaje cotidiano contribuyen a la reproducción de estereotipos y sesgos sociales.\nAnaliza críticamente las narrativas dominantes que invisibilizan o deshumanizan a grupos vulnerables, proponiendo discursos alternativos que promuevan la inclusión y el respeto.",
+      "actividades": "Propone al menos dos acciones específicas y concretas que ellos, como ciudadanos, podrían llevar a cabo para defender esos derechos.\nIdentifica una injusticia local, investiga sus causas, propone una solución que beneficie a la comunidad (no solo a ellos mismos) y luego evaluar la viabilidad y el impacto potencial de su propuesta.\nParticipa en un debate o mesa redonda sobre un tema de actualidad, analizando el papel del lenguaje político y cotidiano en la reproducción de sesgos sociales, y reflexionando sobre su impacto en la sociedad.\nAnaliza dos medios de comunicación (uno que presenta a un grupo vulnerable desde una narrativa dominante y otro que lo representa de forma crítica) para identificar los estereotipos, el lenguaje deshumanizante y las omisiones. Presenta sus hallazgos mediante un ensayo, un debate o un reportaje mediático, demostrando su capacidad para cuestionar las narrativas invisibilizadoras y proponer enfoques más inclusivos y humanos.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Cultura de paz: diálogo, tolerancia y no violencia",
+      "conceptual": "Fundamentos de la cultura de paz según la UNESCO (respeto a la vida, rechazo a la violencia, diálogo, solidaridad, etc.).\nTécnicas de diálogo y resolución pacífica de conflictos.",
+      "procedimental": "Análisis crítico de los documentos clave de la UNESCO sobre la cultura de paz, identificando los principios fundamentales que la sustentan y explicando su relevancia en contextos actuales.\nAplicación de técnicas específicas de resolución pacífica de conflictos en situaciones simuladas o reales, demostrando habilidades de comunicación asertiva y escucha activa.",
+      "actitudinal": "Demuestra conciencia de su responsabilidad social al actuar como agente de cambio, promoviendo activamente los principios de la cultura de paz en su entorno escolar y comunitario.\nDemuestra autocontrol emocional en situaciones de tensión, actuando con madurez, respeto y disposición al diálogo como parte de la resolución pacífica de conflictos.",
+      "indicadores": "Justifican sus principios éticos y sociales a partir de los valores promovidos por la educación para la paz, el respeto a los derechos humanos, la inclusión de la diversidad, la no violencia, la resolución pacífica de conflictos y la cooperación internacional.\nParticipan activamente en iniciativas de diálogo intercultural, voluntariado y acciones comunitarias que promueven el respeto, la justicia y los derechos humanos, evidenciando compromiso con los principios de la paz y la transformación social.\nAplica la escucha activa y la empatía para identificar y analizar las causas de un conflicto, interpretando con claridad los puntos de vista de las partes involucradas y proponiendo alternativas de resolución pacífica.\nReconoce y regula la intensidad emocional en situaciones de conflicto, evitando reacciones impulsivas y respondiendo con asertividad, respeto y disposición al diálogo.",
+      "actividades": "Simulan un Foro Mundial por la Paz donde los alumnos, actuando como representantes de diferentes países o grupos con intereses divergentes, deben negociar y proponer soluciones a un conflicto global ficticio que abarque la desigualdad, la xenofobia, la no violencia y la justicia social, demostrando así la aplicación práctica de los principios de paz, derechos humanos, tolerancia e inclusión en un escenario de cooperación internacional.\nCrean un proyecto de voluntariado que aborde problemas sociales, organizar un debate o feria de diálogo intercultural sobre justicia y derechos humanos, o elaborar una campaña de concienciación en redes sociales o en el colegio sobre estos temas.\nElabora un juego de roles (role playing) donde los alumnos representan un conflicto previamente definido, y después de analizarlo, deben presentar un resumen que refleje la comprensión de ambas perspectivas y las causas del problema, utilizando parafraseo y preguntas abiertas para demostrar empatía.\nCrea un Termómetro Emocional donde identifican y puntualizan la intensidad de sus emociones usando una escala visual, como 1-10, para luego asociarla con reacciones físicas y emocionales.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Resolución pacífica de conflictos sociales",
+      "conceptual": "Conflictos comunes en la sociedad panameña.\nMediación escolar y comunitaria.",
+      "procedimental": "Participación en simulaciones de conflictos sociales panameños, aplicando técnicas de diálogo y negociación para proponer soluciones pacíficas, justas y contextualizadas.\nAnaliza las etapas del proceso de mediación (premediación, mediación, acuerdo) y explica el rol del mediador como facilitador neutral en la resolución de conflictos.",
+      "actitudinal": "Demuestra respeto por la diversidad de opiniones y apertura al diálogo frente a distintas posturas políticas, sociales y culturales presentes en la sociedad panameña.\nDemuestra disposición a adoptar una actitud imparcial y neutral en situaciones de conflicto, reconociendo y valorando el rol del mediador como agente de diálogo y entendimiento.",
+      "indicadores": "Aplica técnicas de escucha activa, asertividad y empatía para construir acuerdos colaborativos, proponiendo soluciones justas y pacíficas que respondan a las causas del conflicto.\nParticipa activamente en conversaciones, demostrando escucha respetuosa y comprensión de los argumentos ajenos, incluso cuando difieren de sus propias opiniones.\nIdentifica y describe las fases del proceso de mediación (premediación, mediación, acuerdos), explicando con ejemplos cómo el mediador actúa como facilitador imparcial para promover el diálogo y alcanzar soluciones consensuadas.\nDemuestra escucha activa y empática hacia todas las partes involucradas en un conflicto, evitando emitir juicios o tomar partido, formulando preguntas abiertas que promuevan el diálogo y diferenciando los sentimientos de los hechos para comprender el conflicto de manera objetiva.",
+      "actividades": "Emplea juegos de roles con escenarios de conflicto, simulaciones de mediación, observación de la comunicación no verbal durante discusiones, o evaluaciones por pares.\nAnaliza los elementos clave de la escucha activa, como el parafraseo y las preguntas abiertas, la expresión asertiva de sus necesidades y la manifestación de empatía al comprender la perspectiva del otro, para luego proponer y negociar soluciones justas y pacíficas.\nUtilizan diálogo en parejas con parafraseo, donde los estudiantes discuten un tema polémico y deben parafrasear activamente el argumento del compañero antes de responder, usando una rúbrica para evaluar la demostración de comprensión, el respeto por las ideas ajenas y la habilidad de resumir los puntos del otro.\nSimulan una reunión de trabajo asumiendo distintos roles (jefe de equipo, especialista, coordinador, etc.) para practicar la resolución colaborativa de problemas y la toma de decisiones en situaciones de presión, promoviendo el pensamiento crítico, la comunicación efectiva y el trabajo en equipo.\nParticipa en un simulacro de mediación de conflicto, asumiendo roles en un escenario ficticio que promueve el diálogo mediante preguntas abiertas, demostrando habilidades para parafrasear, resumir sin juicios, y distinguir hechos de emociones para comprender objetivamente el conflicto sin tomar partido.",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "Rol de las instituciones y los ciudadanos",
+      "conceptual": "Instituciones nacionales e internacionales defensoras de los DDHH.\nCiudadanía activa y compromiso social.",
+      "procedimental": "Participación en simulaciones de roles representando a una institución de derechos humanos o a un ciudadano solicitando su apoyo, aplicando técnicas de diálogo y exposición argumentativa para promover la defensa de los derechos fundamentales.\nInvestigación y categorización de los diferentes tipos de compromisos sociales, elaborando propuestas creativas que promuevan la participación ciudadana y la responsabilidad colectiva.",
+      "actitudinal": "Disposición activa para colaborar con instituciones defensoras de los derechos humanos, reconociendo y valorando su rol fundamental en la construcción de una sociedad justa e inclusiva.\nDemuestra compromiso social mediante acciones solidarias y reflexivas, valorando el impacto de su participación en el bienestar de las personas y la comunidad.",
+      "indicadores": "Formula argumentos claros y coherentes sobre situaciones que afectan los derechos humanos, proponiendo soluciones o estrategias que se alineen con sus principios fundamentales.\nIdentifica y explica el papel de las instituciones y organizaciones no gubernamentales (ONG) en la protección y promoción de los derechos humanos, valorando su impacto en la sociedad.\nInvestiga de manera proactiva diversas problemáticas sociales, formulando soluciones innovadoras que respondan a las necesidades de su entorno y promuevan el bienestar colectivo.\nDemuestra sensibilidad ante las necesidades de los demás y compromiso activo con el mejoramiento de su comunidad, participando en acciones solidarias y colaborativas.",
+      "actividades": "Organizan un debate argumentativo sobre un tema de derechos humanos que proponga una solución a un problema social, aplicando principios de derechos humanos.\nElaboran un proyecto de investigación sobre una ONG local o internacional, la creación de una campaña de concienciación (simulada o real) sobre un derecho específico y el rol de las ONG donde analicen el impacto de estas organizaciones en diferentes contextos.\nIdentifica y explica el papel de las instituciones y organizaciones no gubernamentales (ONG) en la protección y promoción de los derechos humanos, valorando su impacto en la sociedad.\nGraban un video con temática social y enfoque en soluciones, donde identifican una problemática social cercana, investigan sus causas y consecuencias, y proponen soluciones creativas y viables, evaluando el proceso y los resultados mediante una rúbrica de observación y una autoevaluación.\nCrean un \"mural de necesidades\" en la escuela, recopilando información directamente de miembros de la comunidad, mostrando su interés por mejorar su entorno y comunidad.",
+      "obj": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Proyecto de vida y ética profesional",
+    "objetivos": "Identifica y comprende los principios éticos y valores profesionales fundamentales, para aplicarlos en la toma de decisiones morales en el entorno laboral, mediante el análisis de casos de estudio y la justificación argumentada de sus elecciones con base en códigos de ética profesional.\nAnaliza la relación entre la responsabilidad laboral y su impacto en la sociedad, con el fin de proponer acciones concretas que promuevan el bienestar comunitario y la sostenibilidad, mediante el diseño de un proyecto social vinculado a las funciones de su futura profesión.\nEvalúa sus propias habilidades, intereses y valores personales, con el fin de diseñar un proyecto de vida profesional coherente y con propósito, mediante la elaboración de un plan estratégico a largo plazo que integre metas éticas y un compromiso activo con el servicio a la comunidad.\nAplica habilidades de liderazgo positivo, como la empatía y la comunicación efectiva, para movilizar a otros en iniciativas de servicio comunitario, mediante la organización y ejecución de un voluntariado local que responda a una necesidad social identificada en su entorno, promoviendo el compromiso ético y la acción colaborativa.",
+    "temas": [
+     {
+      "tema": "Ética profesional y vocacional",
+      "conceptual": "Principios éticos en distintas áreas laborales.\nCódigos de ética en profesiones específicas.",
+      "procedimental": "Análisis y aplicación de principios éticos en situaciones laborales específicas, evaluando comportamientos y proponiendo acciones que fomenten una cultura organizacional basada en la integridad, la responsabilidad y el respeto.\nFormulación de un marco normativo y de comportamiento para los profesionales que promueva la integridad, la confianza y el ejercicio ético de la profesión, fundamentado en principios éticos y sociales.",
+      "actitudinal": "Demuestra compromiso con la promoción de una cultura laboral basada en la honestidad, la responsabilidad, el respeto y la transparencia, valorando su impacto en el bienestar colectivo.\nDemuestra compromiso ético en el ejercicio profesional, integrando valores como la integridad, la responsabilidad y el respeto en sus decisiones y relaciones laborales.",
+      "indicadores": "Analiza y aplica principios éticos en situaciones laborales específicas, evaluando dilemas profesionales y proponiendo soluciones fundamentadas en la integridad, la responsabilidad y el respeto.\nRedacta reflexiones críticas que evidencien compromiso personal con la promoción de la honestidad, la responsabilidad, el respeto y la transparencia como valores fundamentales en la cultura organizacional.\nDiseña un marco normativo y de comportamiento profesional, integrando principios de integridad, confianza y responsabilidad para orientar el ejercicio ético de la profesión.\nClasifica y analiza valores y comportamientos éticos en el ejercicio profesional, demostrando responsabilidad, respeto y compromiso con la ética en su futura práctica laboral.",
+      "actividades": "Busca en los medios de comunicación casos de dilemas éticos en diferentes profesiones y realiza un análisis escrito sobre las decisiones tomadas.\nProduce un podcast de 2 minutos sobre la importancia de la ética en el trabajo y su aplicación en la vida cotidiana.\nInvestiga en Internet, ChatGPT, Gemini o Copilot, en redes sociales o en medios de comunicación: códigos de ética de distintas profesiones y realiza un resumen corto de cada uno con los elementos más importantes.\nDiseña infografías digitales para redes sociales sobre valores y comportamientos deseables en la ética profesional.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Responsabilidad laboral y compromiso social",
+      "conceptual": "El trabajo como medio de realización personal y servicio.\nLa vocación como forma de contribuir al bienestar común.",
+      "procedimental": "Creación de habilidades y estrategias orientadas al crecimiento personal y al impacto positivo en la sociedad mediante el ejercicio responsable del trabajo.\nAdquisición de habilidades y actitudes que permitan a los individuos identificar su propósito personal y diseñar acciones que contribuyan positivamente al bienestar social.",
+      "actitudinal": "Adquisición de una mentalidad positiva y proactiva hacia el trabajo, valorando su importancia para el desarrollo personal y el bienestar colectivo.\nDemuestra una actitud de servicio y responsabilidad social, valorando su rol en el desarrollo integral de la comunidad y participando activamente en iniciativas de transformación social.",
+      "indicadores": "Diseña un marco normativo y de comportamiento profesional, integrando principios de integridad, confianza y responsabilidad para orientar el ejercicio ético de la profesión.\nClasifica y analiza valores y comportamientos éticos en el ejercicio profesional, demostrando responsabilidad, respeto y compromiso con la ética en su futura práctica laboral.\nIdentifica y aplica habilidades y actitudes personales que contribuyan al descubrimiento de su vocación, orientando su proyecto de vida hacia el desarrollo personal y el aporte positivo a la sociedad.\nRedacta propuestas de acción fundamentadas en su vocación, demostrando compromiso con el servicio, la responsabilidad social y el desarrollo integral de su comunidad.",
+      "actividades": "Realiza un video explicativo sobre la importancia del trabajo como medio de crecimiento personal y servicio social.\nSimula un proyecto de trabajo en equipo donde se asignan roles y responsabilidades, y presenta los resultados en papelógrafo o presentación digital.\nRealiza un mapa de intereses y habilidades conectando su vocación con necesidades de la comunidad, presentándose en papelógrafo, mampara o cartulina o PowerPoint.\nEscribe un ensayo sobre cómo su vocación contribuye al bienestar común, compartiéndolo en clase.",
+      "obj": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Construcción del proyecto de vida con sentido ético",
+      "conceptual": "Relación entre valores, metas personales y sociedad.\nProyecto de vida con enfoque social y ético.",
+      "procedimental": "Análisis de la relación entre los valores personales, las metas individuales y su impacto en la sociedad, evaluando cómo estas dimensiones se integran en la construcción de un proyecto de vida con sentido social.\nConstrucción de la capacidad de análisis crítico y reflexivo sobre los problemas sociales y éticos, y luego diseñar e implementar acciones concretas para abordarlos, promoviendo el bienestar social.",
+      "actitudinal": "Demuestra una actitud reflexiva y crítica sobre la influencia de los valores personales en la definición de metas individuales, valorando su impacto en el entorno social y en la construcción de una ciudadanía responsable.\nConstancia en la integración de valores y principios éticos en su desarrollo personal, orientando sus metas y acciones hacia el bienestar colectivo y el ejercicio de una ciudadanía responsable.",
+      "indicadores": "Analiza la relación entre valores personales, metas individuales y su impacto en la sociedad, evaluando dilemas éticos y proponiendo decisiones fundamentadas que reflejen integridad y responsabilidad social.\nRedacta reflexiones críticas que evidencien cómo los valores personales influyen en la definición de metas individuales y valoren su contribución al bienestar colectivo.\nAnaliza críticamente problemas sociales y éticos, diseñando e implementando acciones fundamentadas que contribuyan al bienestar comunitario y promuevan la transformación social.\nRedacta su proyecto de vida integrando de forma constante valores y principios éticos, orientando sus metas y acciones hacia la responsabilidad social y la construcción del bien común.",
+      "actividades": "Participa en una dinámica grupal resolviendo un caso práctico donde se evidencie la relación entre valores, metas y sociedad.\nDiseña un cartel o infografía digital mostrando la relación entre valores y metas para el bienestar de la comunidad.\nRealiza un mapa de actores sociales de la comunidad local, identificando los problemas y proponiendo estrategias de intervención ética, y preséntalo en cartel o mural.\nParticipa en un laboratorio de ideas grupal, generando propuestas de acción social, y presenta un resumen creativo (mapa mental, infografía o historieta) que conecte valores y objetivos.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Liderazgo positivo y servicio comunitario",
+      "conceptual": "Perfil y Cualidades del liderazgo ético.\nExperiencias de voluntariado y servicio desde la escuela.",
+      "procedimental": "Demostración efectiva de los mecanismos de liderazgo efectivo que llevan al éxito a una persona y que contribuyan al desarrollo personal y profesional, demostrando habilidades para influir positivamente en su entorno.\nPlanificación de un proyecto de servicio o voluntariado, identificando una necesidad real en la comunidad escolar o local y proponiendo acciones concretas para contribuir a su solución.",
+      "actitudinal": "Valoración del liderazgo activo como herramienta para el crecimiento personal, la toma de decisiones responsables y la transformación positiva de su comunidad.\nEmpatía y solidaridad hacia las personas o grupos vulnerables, participando activamente en acciones que promuevan su bienestar y fortaleciendo el compromiso con la responsabilidad social.",
+      "indicadores": "Aplica habilidades de liderazgo ético en situaciones prácticas, evaluando mecanismos efectivos que promuevan el éxito personal y grupal, y proponiendo estrategias para la mejora continua del trabajo colaborativo.\nRedacta reflexiones críticas que evidencien la valoración del liderazgo activo y responsable como herramienta para el desarrollo personal, la toma de decisiones éticas y la transformación positiva del entorno profesional.\nAnaliza necesidades reales en la escuela o comunidad local y planifica un proyecto de voluntariado o servicio comunitario que proponga acciones concretas para atenderlas.\nDemuestra empatía y solidaridad hacia grupos vulnerables, participando activamente en acciones que promuevan el bienestar comunitario y reflejen compromiso con la responsabilidad social.",
+      "actividades": "Organiza un “reto de liderazgo” en equipos donde cada grupo debe resolver un problema comunitario simulado aplicando principios éticos, y registra las decisiones en un portafolio.\nRealiza un collage visual o mural con ejemplos de líderes que aplican valores éticos y sus impactos positivos.\nElabora el proyecto personal de vida estableciendo metas a corto, mediano y largo plazo.\nDiseña un recorrido dentro de la escuela en el que se expresa agradecimiento a distintas personas (docentes, administrativos, conserjes, bibliotecarios).\nOrganizan un proyecto interdisciplinario sobre una actividad cultural o deportiva donde presentan sus talentos (música, baile, poesía, deporte), pero con entrada simbólica en especie (alimentos no perecederos, útiles escolares) para donación a comunidades necesitadas.",
+      "obj": [
+       3
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Historia de Panamá",
+  "grado": "11°",
+  "horas": "3",
+  "bachiller": "Humanidades",
+  "programa": "Historia de Panamá 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Social y ciudadana",
+   "Tratamiento de la información y competencia digital",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Surgimiento de la sociedad panameña",
+    "objetivos": "Identifica los procesos que dieron origen al surgimiento de la sociedad panameña, estableciendo los patrones de poblamiento y asentamiento, con la finalidad de destacar las consecuencias étnicas y ecológicas en el ámbito local.\nAnaliza el proceso de conquista y colonización del Istmo de Panamá, al asociar los elementos vinculantes, con la finalidad de distinguir la estructura de la sociedad colonial.\nEvalúa la vida social y las actividades económicas que se dieron en el Istmo, tomando en cuenta la conformación de los modelos sociales, políticos y económicos de la época, con la finalidad de evidenciar el desarrollo de los mismos.\nValora el papel de los grupos humanos durante la Colonia, por sus aportes e influencias, para fundamentar la conformación de la sociedad panameña.",
+    "temas": [
+     {
+      "tema": "Origen de la sociedad panameña y poblamiento del Istmo",
+      "conceptual": "Origen de la sociedad panameña.\nSociedades Prehispánicas (~11,000 a.C. – 1501).\nPoblamiento inicial.\nEl poblamiento del Istmo de Panamá.\nLos Cuevas (otros).\nÁreas culturales (Región Occidental o Gran Chiriquí, Región Central o Gran Coclé y Región Oriental o Gran Darién).\nActividades económicas de subsistencia.",
+      "procedimental": "Explicación de la evolución del poblamiento del Istmo a partir de los patrones de asentamientos poblacionales.\nInterpretación de la organización social de los primeros pobladores del Istmo, según áreas culturales.\nIdentificación de las actividades económicas de subsistencia de los primeros pobladores (recolección, caza, pesca y agricultura).",
+      "actitudinal": "Reflexión sobre la importancia de los inicios de nuestras primeras formas de subsistencia en el Istmo.\nToma conciencia de la importancia de la organización social de los primeros pobladores del Istmo de Panamá.\nInterés por comparar las actividades económicas de subsistencia de los primeros pobladores con las actuales, para emitir juicios sobre los habitantes de nuestro país.",
+      "indicadores": "Ordena lógicamente el proceso de poblamiento en el Istmo.\nDescribe claramente los patrones de asentamientos poblacionales en el istmo.\nAnaliza las formas de organización social de los primeros pobladores y determina su importancia.\nContrasta objetivamente las actividades de subsistencia de los primeros pobladores con las actuales.",
+      "actividades": "Realiza una síntesis sobre los patrones de asentamiento en el istmo con la ayuda de un organizador gráfico.\nDescribe la organización social de los primeros pobladores por región del Istmo, por medio de un organizador gráfico y la sustenta.\nHace un cuadro comparativo de las actividades económicas de los primeros pobladores con las actuales.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Exploración, conquista y colonización del Istmo",
+      "conceptual": "Periodo Hispánico o Colonial (1501-1821).\nAvistamiento del Mar del Sur y del Imperio del Sur por Vasco Núñez de Balboa.\nProceso de exploración, conquista y colonización del Istmo de Panamá.",
+      "procedimental": "Descripción de las rutas seguidas por Bastidas y Colón en su recorrido por las costas del Caribe del Istmo de Panamá.\nExplicación de la importancia de Cémaco, Ponca, Comagre, Panquiaco y otros líderes originarios en el proceso de avistamiento del Mar del Sur.\nComparación del papel y la función de Balboa y Pedrarias en el proceso de conquista.\nCaracterización del proceso de exploración, conquista y colonización del istmo de Panamá.",
+      "actitudinal": "Interés por reconocer el avistamiento del Istmo como fecha de inicio del Periodo Colonial.\nRespeto por la posición asumida por los indígenas ante el avistamiento.\nEspíritu crítico por el papel de Balboa y la función encomendada a Pedrarias en el proceso de conquista.\nInterés por conocer los procesos de exploración, conquista y colonización del istmo de Panamá.",
+      "indicadores": "Contrasta claramente el recorrido de Bastidas con el de Colón que dieron inicio al Periodo Colonial.\nDestaca el papel determinante de los indígenas en el avistamiento del Mar del Sur y la posterior llegada al Imperio del Sur.\nComprende el origen de las contradicciones entre Pedrarias y Balboa.\nDestaca objetivamente el proceso de conquista, colonización y las consecuencias políticas, sociales, económicas y culturales.",
+      "actividades": "Debate sobre la influencia en el Istmo de los recorridos de Bastidas y Colón.\nDebate sobre la posición asumida por los grupos originarios en el proceso de avistamiento y realiza una síntesis del mismo.\nDramatización basada en los argumentos de Balboa y Pedrarias y presenta conclusiones.\nBreve ensayo de las características y consecuencias del proceso de exploración, conquista y colonización del istmo de Panamá.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "La economía en la sociedad colonial",
+      "conceptual": "La economía en la sociedad colonial del istmo de Panamá.\nActividades económicas: minería, extracción de perlas, agricultura, ganadería y Las Ferias de Portobello y Nombre de Dios.",
+      "procedimental": "Análisis de las actividades económicas durante la época colonial del istmo de Panamá.",
+      "actitudinal": "Interés por cada una de las actividades económicas practicadas en el Istmo durante la Colonia.",
+      "indicadores": "Evalúa las actividades económicas que se dieron en el Istmo durante la Colonia para compararlo con las actuales.",
+      "actividades": "Mesa redonda para analizar las actividades económicas en el Istmo durante la Colonia, destacando la Feria de Portobello y presenta un resumen ejecutivo.\nSíntesis sobre las consecuencias del decaimiento de las actividades económicas transitistas del Istmo.",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "Cultura y sociedad colonial",
+      "conceptual": "Manifestaciones religiosas de los grupos originarios, españoles y negros.\nTradiciones: música, vestido, danza, juegos y gastronomía.\nEducación.\nArte.\nSituación social de los grupos humanos durante la Colonia.\nOriginarios.\nEspañoles.\nNegroides: Esclavitud, Cimarronaje, Líderes Cimarrones en Panamá.",
+      "procedimental": "Análisis de la fusión de las culturas originarias, española, y negroide en el istmo de Panamá.\nComparación de las culturas originarias, española y negroide.\nExplicación de la situación social de los originarios, españoles y negroides.",
+      "actitudinal": "Respeto por las tradiciones culturales heredadas de la Época Colonial.\nApreciación de la identidad étnica de los grupos coloniales.\nValoración de las rebeliones de los originarios y negroides, como muestra del rechazo al sistema de explotación.",
+      "indicadores": "Destaca los aspectos sobresalientes de las culturas originarias, españolas y negroides.\nContrasta los aportes de los grupos coloniales con las tradiciones, la cultura y el arte actual en Panamá.\nIlustra la vivencia de los grupos originarios y negroides durante la Colonia.",
+      "actividades": "Sustentación oral de uno de los siguientes procesos: evangelización, sincretismo, transculturación, aculturación e inculturación en el istmo de Panamá.\nEscenifica una manifestación cultural (canto, baile, música) de uno de los grupos coloniales y lo relaciona con la actualidad.\nConversatorio acerca de los aportes e influencias de las etnias en la conformación de la identidad panameña y publica sus conclusiones en un mural.",
+      "obj": [
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. De la emancipación de las colonias a la separación de Colombia",
+    "objetivos": "Conoce la independencia del Istmo, por medio de sus antecedentes y causas, con la finalidad de comprender los acontecimientos acaecidos en 1821.\nExamina las consecuencias fundamentales de la Unión de Panamá a la Gran Colombia, mediante el análisis de las causas de este hecho histórico, con la finalidad de argumentar la importancia de los movimientos separatistas a lo largo del período departamental.\nAnaliza la importancia del Estado Federal de Panamá, en la propuesta política colombiana desde 1855 a 1885, para deducir los intereses panameños.\nAnaliza la realidad sociopolítica del Istmo, mediante el estudio del interés de las potencias mundiales y la repercusión de la Guerra de los Mil Días, para valorar la importancia de dichas situaciones en la formación de la República.\nEvalúa la gesta separatista, considerando las aspiraciones de los panameños y los intereses norteamericanos, para medir el impacto de las continuas intervenciones norteamericanas en el periodo republicano.",
+    "temas": [
+     {
+      "tema": "Antecedentes de la independencia del Istmo",
+      "conceptual": "Las Reformas Borbónicas, siglo XVIII.\nLa Ilustración.\nLa Revolución Norteamericana.\nLa Revolución Francesa.\nLa Independencia de Haití.",
+      "procedimental": "Investigación de los ideales que motivaron a las colonias hispanoamericanas a iniciar un movimiento independentista.",
+      "actitudinal": "Interés por las repercusiones en Hispanoamérica de las diversas revoluciones y pensamientos de la época.",
+      "indicadores": "Explica claramente las repercusiones de las revoluciones de la época en el proceso emancipador de las colonias hispanoamericanas.",
+      "actividades": "Presenta un informe sobre las repercusiones de las revoluciones de la época en el proceso emancipador de las colonias hispanoamericanas.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "La independencia de Panamá de España",
+      "conceptual": "Causas: Internas y externas.\nEl Grito de la Villa de Los Santos.\n28 de noviembre de 1821.\nPersonajes destacados en el proceso independentista.",
+      "procedimental": "Descripción de los motivos que tuvo Panamá para independizarse de España.\nExplicación de las razones por las que el movimiento independentista se inicia en el interior del país.\nAnálisis del Acta de Independencia del Istmo de Panamá del 10 y 28 de noviembre de 1821.\nAnálisis de la gestión de los personajes destacados en el movimiento independentista.",
+      "actitudinal": "Reflexiona las causas políticas, sociales y económicas que motivaron la independencia de Panamá de España.\nComparte ideas sobre la importancia del 10 de noviembre en la Villa de los Santos y los personajes destacados.\nInterés por conocer el contenido del Acta de Independencia de Panamá en 1821.\nValoración de la intervención de los personajes que participaron en el movimiento independentista.",
+      "indicadores": "Formula juicios de manera objetiva sobre las causas políticas, sociales y económicas que impulsaron el movimiento independentista de Panamá de España.\nIdentifica objetivamente las causas que impulsaron a los interioranos a iniciar el movimiento independentista y los personajes que participaron en la gesta.\nEvalúa el contenido del Acta de Independencia del istmo de Panamá de España.\nContrasta la forma en que participaron los interioranos y capitalinos en el movimiento independentista.",
+      "actividades": "Elabora un cuadro comparativo de las causas de la independencia de Panamá de España.\nElabora un organizador gráfico donde destaque las causas que impulsaron a los interioranos a llevar a cabo el movimiento independentista.\nPresenta una exposición oral de los sucesos del 10 y 28 de noviembre de 1821, en base al Acta de Independencia.\nPresenta un informe comparativo de las ideas que inspiran la gestión de los personajes que participaron en el movimiento independentista en 1821.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "La unión a la Gran Colombia y el Congreso Anfictiónico",
+      "conceptual": "Causas para anexarse a la Gran Colombia en 1821.\nEl Congreso Anfictiónico de Panamá en 1826.",
+      "procedimental": "Análisis del documento con el que Bolívar responde a la solicitud de anexión a la Gran Colombia en 1821 y la Carta de Jamaica.\nExplicación del ideal Bolivariano que fomenta la integración Latinoamericana.",
+      "actitudinal": "Reflexión sobre las razones que llevaron a Panamá a unirse a la Gran Colombia.\nValoración del surgimiento de la doctrina Bolivariana y el Panamericanismo.",
+      "indicadores": "Distingue objetivamente a Panamá como nación libre que se une al sueño Bolivariano.\nSustenta objetivamente la importancia del Congreso Bolivariano en la formación de una conciencia Latinoamericanista.",
+      "actividades": "Mesa redonda basada en el análisis y reflexión de la lectura del Acta de Independencia y el Acta de Anexión a la Gran Colombia.\nForo sobre la lectura de la carta de Jamaica, en el cual se extraerán conclusiones en torno al papel de Panamá en la integración latinoamericana, según Bolívar.\nBreve ensayo de la importancia del Congreso Anfictiónico.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Movimientos separatistas y el Estado Federal de Panamá",
+      "conceptual": "Intentos separatistas o autonomistas en Panamá durante la primera mitad del siglo XIX.\nConstrucción del Ferrocarril Transístmico.\nEl Estado Federal de Panamá: el Dr. Justo Arosemena y la neutralidad del istmo (1855-1885).",
+      "procedimental": "Análisis de la situación socioeconómica del istmo en 1830, 1831 y 1840 que provocaron los intentos separatistas.\nAnálisis del modelo federalista planteado por Justo Arosemena.",
+      "actitudinal": "Interés por los ideales de cada uno de los dirigentes en los movimientos separatistas y el por qué no se logran.\nConcienciación en torno al valor del Estado Federal en la formación nacionalista.",
+      "indicadores": "Formula objetivamente las razones que motivaron a cada dirigente a tomar la decisión de separar al Istmo de Colombia.\nDistingue el Estado Federal de los otros movimientos separatistas para la autonomía del Istmo de Panamá.",
+      "actividades": "Realiza un conversatorio acerca de los diferentes intentos separatistas, las situaciones que motivaron a tomar las decisiones y presenta conclusiones.\nCírculo de la lectura sobre El Estado Federal de Panamá, en el cual se presentan conclusiones orales, escritas, en mapas o cuadros mediante preguntas guía.",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "La Guerra de los Mil Días",
+      "conceptual": "La Guerra de los Mil Días (1899-1902).",
+      "procedimental": "Investigación de los antecedentes de la Guerra de los Mil Días.\nAnálisis de las causas y consecuencias de la Guerra de los Mil Días en Panamá.\nCaracterización de la injerencia de Estados Unidos en la Guerra de los Mil Días en Panamá.",
+      "actitudinal": "Interés por conocer los antecedentes de la Guerra de los Mil Días.\nActitud crítica y reflexiva por las repercusiones de la Guerra de los Mil Días en Panamá y la injerencia de Estados Unidos.\nReflexión crítica sobre la injerencia de Estados Unidos de América en la Guerra de los Mil Días en Panamá.",
+      "indicadores": "Critica objetivamente el papel que juegan los partidos políticos en la Guerra de los Mil Días.\nAnaliza las consecuencias de la victoria del Partido Conservador en la Guerra de los Mil Días para Panamá.\nJuzga objetivamente la injerencia de los Estados Unidos en el desenlace de la Guerra de los Mil Días.",
+      "actividades": "Elabora un ensayo sobre el papel de los partidos, conservador y liberal en la Guerra de los Mil Días, destacando sus principales figuras.\nElabora un cuadro sinóptico o un PNI (positivo, negativo e interesante) sobre las etapas de la Guerra de los Mil Días.\nPresentación de un panel en el cual se expone el desenlace de la Guerra de los Mil Días.",
+      "obj": [
+       3
+      ]
+     },
+     {
+      "tema": "La separación de Panamá de Colombia",
+      "conceptual": "La Separación del istmo de Panamá de Colombia (1903).\nCausas y consecuencias.",
+      "procedimental": "Investigación de las causas de la separación del istmo de Panamá de Colombia.\nSíntesis de los hechos acaecidos en la Separación de Panamá de Colombia y sus consecuencias.",
+      "actitudinal": "Interés por conocer la realidad política, social y económica que impulsó a los istmeños a separarse de Colombia.\nValoración de la separación de Panamá de Colombia como un hecho fundamental de la historia panameña.",
+      "indicadores": "Formula juicios que justifican el proceso de la separación del istmo de Panamá de Colombia.\nEvalúa objetivamente la separación de Panamá de Colombia como un hecho fundamental de la historia panameña.",
+      "actividades": "Sustenta las causas del proceso de separación del istmo de Panamá de Colombia.\nRealiza un estudio de caso en base a la separación de Panamá de Colombia puntualizando sus hechos y consecuencias.",
+      "obj": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. La República",
+    "objetivos": "Comprende la primera etapa histórico-política de la República, al resaltar la importancia de los diferentes acontecimientos de la primera mitad del siglo XX, para establecer sus consecuencias en la vida social, política y económica de los panameños.\nAnaliza los hechos históricos relevantes de las décadas de los años 50, 60 y 70, mediante la clasificación de dichos acontecimientos con la finalidad de distinguir las causas y relacionarlo a la vida actual.\nDocumenta el proceso de reversión del Canal de Panamá, en base a las etapas desarrolladas, para establecer su importancia en la vida nacional.\nConsidera las causas de las crisis de los años 80 y la consecuente invasión militar estadounidense a Panamá, mediante análisis guiado, con la finalidad de emitir juicios sobre los derechos humanos y políticos.\nEvalúa los acontecimientos ocurridos en los periodos de gobierno a partir de 1990, al establecer los logros y las dificultades, con la finalidad de analizar la proyección de la nación.",
+    "temas": [
+     {
+      "tema": "Organización del Estado panameño y construcción del Canal",
+      "conceptual": "Organización del Estado panameño.\nEl Canal de Panamá: surgimiento y construcción.",
+      "procedimental": "Análisis de los acontecimientos que dieron origen a la formación del Estado panameño.\nInvestigación de los tratados previos al surgimiento del Canal de Panamá.\nInvestigación sobre la construcción del Canal y la lucha para sanear el área donde se construiría.\nInvestigación del aporte que realizan los diversos grupos étnicos en la construcción del Canal de Panamá.",
+      "actitudinal": "Interés por conocer la conformación del Estado panameño.\nValoración del proceso de los diferentes tratados realizados para la construcción del Canal de Panamá.\nInterés por conocer la construcción del Canal.\nSe interesa por conocer el aporte de los grupos étnicos que participaron en la construcción del Canal de Panamá.",
+      "indicadores": "Juzga objetivamente los acontecimientos que permiten la organización del Estado panameño.\nExplica con claridad los aspectos socioeconómicos, políticos y jurídicos, considerados para la construcción del Canal de Panamá.\nAnaliza la construcción del Canal en el Istmo de Panamá para establecer su impacto en la vida sociopolítica panameña.\nValora objetivamente el aporte de los diferentes grupos étnicos a la cultura panameña.",
+      "actividades": "Panel de discusión sobre los diferentes acontecimientos, las decisiones y las acciones que contribuyeron a la organización del Estado panameño.\nElabora un cuadro comparativo de los diferentes tratados relacionados a las negociaciones para la construcción del Canal.\nDebate del impacto de la construcción del Canal de Panamá sobre la vida sociopolítica en Panamá.\nElabora un cuadro comparativo que refleje los aportes de cada uno de esos grupos étnicos a la cultura panameña.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Belisario Porras y la delimitación de las fronteras",
+      "conceptual": "Belisario Porras y la modernización del Estado panameño.\nAdministración de gobierno: 1912, 1916 y 1920.\nDelimitación de las fronteras panameñas.",
+      "procedimental": "Descripción de las acciones realizadas por la administración de Belisario Porras para la modernización del Estado panameño.\nDescripción de los diversos acuerdos en la delimitación de Panamá-Costa Rica y Panamá-Colombia.",
+      "actitudinal": "Valoración de la estructuración institucional del Estado panameño en los primeros 25 años de vida republicana.\nReflexión de los conflictos que tuvo Panamá en la delimitación de sus fronteras, destacando la Guerra de Coto.",
+      "indicadores": "Estima las obras y logros de los diferentes periodos gubernamentales de Belisario Porras y que aún están presentes.\nEstablece la relación entre los hechos y las consecuencias para Panamá en la delimitación de las fronteras.",
+      "actividades": "Presenta por diversos medios visuales una cronología de las obras y la modernización del Estado panameño, desarrolladas en la administración del presidente Porras.\nElabora individualmente una línea de tiempo sobre el proceso de la delimitación de las fronteras de Panamá-Costa Rica, Panamá-Colombia.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Movimientos sociales y educación en la primera mitad del siglo XX",
+      "conceptual": "Movimientos sociales y políticos en Panamá durante las décadas del veinte, treinta y cuarenta, siglo XX.\nLa Revolución de Tule (1925).\nMovimiento Inquilinario.\nGolpe de Estado a Florencio Arosemena por Acción Comunal.\nGolpe de Estado de 1941.\nEl papel de la mujer a partir de la década del 40.\nEducación en Panamá y su influencia en la vida nacional.",
+      "procedimental": "Clasificación de los acontecimientos que motivaron los movimientos sociales y políticos en la primera mitad del siglo XX.\nOrganización de los sucesos históricos que evidencian la importancia de la educación nacional y su influencia en el desarrollo del país.",
+      "actitudinal": "Toma conciencia con respecto a los movimientos sociales que motivaron las luchas reivindicativas en la primera mitad del siglo XX.\nEs consciente de la influencia e importancia de la educación en el desarrollo del país y la formación de la conciencia nacional.",
+      "indicadores": "Reconoce objetivamente las diversas luchas reivindicativas que ocurrieron en la primera mitad del Siglo XX.\nValora críticamente la influencia de la educación media y superior en desarrollo del país y la formación de la conciencia nacional.",
+      "actividades": "Presentación esquemática y cronológica de las luchas reivindicativas durante la primera mitad del Siglo XX.\nInvestiga la influencia de la Universidad de Panamá y el Instituto Nacional en el desarrollo del país y la formación de la conciencia nacional para presentar una síntesis.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Las décadas del 50 y 60 y el 9 de enero de 1964",
+      "conceptual": "Movimientos sociopolíticos y económicos en la década del 50 y 60.\nGolpes de Estado.\nConvenio y tratados con los Estados Unidos de América.\nLa Constitución Política de 1946.\nCreación de la Zona Libre.\nOperación siembra de banderas.\nMovimiento estudiantil del 9 de Enero de 1964 y la lucha por la soberanía nacional.",
+      "procedimental": "Análisis de los acontecimientos socio-políticos de las décadas del 50 y 60.\nAnálisis de las causas que generaron los acontecimientos del 9 de enero de 1964.",
+      "actitudinal": "Toma conciencia del valor de los acontecimientos socio-políticos y su importancia en los procesos de estructuración nacional.\nValoración de los acontecimientos que se desarrollaron el 9 de enero de 1964, como corolario de las luchas por la soberanía nacional.",
+      "indicadores": "Valora los movimientos sociopolíticos destacando su importancia en los procesos de estructuración nacional.\nJuzga críticamente el alcance de los sucesos del 9 de enero de 1964.",
+      "actividades": "Organiza un foro sobre la importancia de los movimientos sociopolíticos en los procesos de estructuración nacional.\nOrganiza un cine foro relacionado con los sucesos del 9 de enero de 1964.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "El golpe de Estado de 1968 y la dictadura militar",
+      "conceptual": "Golpe de Estado de 1968: antecedentes, causas y consecuencias.\nInstauración de la Dictadura Militar: Gobierno del General Torrijos.",
+      "procedimental": "Análisis de la crisis socioeconómica y política previa al golpe de Estado del 1968 y sus consecuencias.\nIdentificación de las políticas de Estado, bajo la dictadura militar.",
+      "actitudinal": "Se interesa por conocer los antecedentes, causas, hechos y consecuencias del Golpe de Estado de 1968.\nToma conciencia de la forma en la que se desenvuelve el Estado panameño bajo el régimen militar.",
+      "indicadores": "Establece la relación entre la profesionalización de la Policía Nacional y la política de gobierno del Dr. Arnulfo Arias y evalúa la repercusión del Golpe de Estado de 1968.\nIdentifica objetivamente las características del gobierno militar.",
+      "actividades": "Confecciona un cuadro comparativo de los antecedentes, causas y consecuencias del Golpe de Estado de 1968.\nDesarrollo de investigación de campo por medio de entrevista, encuesta con las personas que hayan vivido en los inicios de la dictadura militar y elabora un ensayo.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Los tratados del Canal de Panamá de 1977",
+      "conceptual": "Los tratados del Canal de Panamá de 1977.",
+      "procedimental": "Análisis de los tratados del canal de 1977, el proceso de negociación y puesta en vigencia.",
+      "actitudinal": "Se interesa por comprender el proceso de negociación, firma y puesta en vigencia de los tratados de 1977.",
+      "indicadores": "Describe con claridad el proceso de negociación, firma y puesta en vigencia de los tratados de 1977, para comprender su importancia en la vida nacional.",
+      "actividades": "Círculo de lectura y exposición analítica resaltando los acontecimientos más importantes.\nElabora una cronología desde los antecedentes, desarrollo y consecuencias de los tratados del Canal de 1977.\nPresenta un cuadro sinóptico del inicio del proceso de reversión y transferencia del Canal de Panamá.",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "La crisis de los años 80 y la invasión de 1989",
+      "conceptual": "Crisis política, económica y social en la década del ’80.\nPostrimerías del gobierno militar.\nLa invasión de los Estados Unidos a Panamá en 1989: antecedentes, causas y consecuencias.",
+      "procedimental": "Descripción de la crisis de las postrimerías del gobierno militar y del papel que juega la Cruzada Civilista.\nInvestigación de los antecedentes, causas y consecuencias de la invasión de los Estados Unidos a Panamá.",
+      "actitudinal": "Toma conciencia de los problemas sociales, económicos y políticos de la época y el respeto a los derechos humanos.\nReflexiona en torno a las consecuencias de la invasión norteamericana a Panamá.",
+      "indicadores": "Formula juicios de la situación social, económica y política en la década del ‘80 en Panamá para comprender el origen, desarrollo y fin de la crisis.\nCritica objetivamente los efectos en lo político, social y económico de la invasión de los Estados Unidos a Panamá.",
+      "actividades": "Exposición de exhibidores (stands) con temas referentes a la crisis social, económica y política en Panamá en la década de los ‘80.\nOrganiza cine foro relacionado al tema y elabora conclusiones.\nPrepara una oratoria relacionada a los antecedentes, causas y consecuencias de la invasión de los Estados Unidos a Panamá.",
+      "obj": [
+       3
+      ]
+     },
+     {
+      "tema": "Panamá desde 1990 y la ampliación del Canal",
+      "conceptual": "Panamá, a fines del siglo XX y durante el XXI.\nLos gobiernos de Panamá a partir de la década del ’90 hasta la actualidad.\nAdministración panameña del canal: Ampliación del Canal de Panamá.",
+      "procedimental": "Formulación de los aspectos planteados en los diferentes gobiernos: planes, ejecución y resultados.\nDescripción del proceso de modernización y ampliación del Canal de Panamá.",
+      "actitudinal": "Asume con actitud crítica los aspectos relevantes de cada periodo de gobierno.\nValoración del proceso de modernización del Canal de Panamá y su influencia en el desarrollo nacional.",
+      "indicadores": "Establece objetivamente las dificultades y logros económicos, políticos, sociales y culturales de cada periodo gubernamental a partir de 1990.\nEvalúa objetivamente el valor histórico del Canal de Panamá para los panameños y el resto del mundo.",
+      "actividades": "Debate sobre los resultados económicos, políticos, sociales y culturales de los diferentes gobiernos democráticos.\nVisita guiada a museos y centro de visitantes del Canal de Panamá.",
+      "obj": [
+       4
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Español",
+  "grado": "11°",
+  "horas": "6",
+  "bachiller": "Humanidades",
+  "programa": "Español 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Comunicativa",
+   "Tratamiento de la información y competencia digital",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Comunicación oral y escrita",
+    "objetivos": "Incorpora las tecnologías de la información y la comunicación, al participar en actividades académicas y sociales de búsqueda, análisis y producción de información, con el fin de obtener datos y expresar ideas de manera clara y pertinente.\nExpresa con corrección sus ideas, opiniones y emociones, en ambientes formales e informales, para lograr una comunicación efectiva y respetuosa tanto de manera oral como escrita.\nAplica diversas estrategias comunicativas, según el tipo de interlocutor, el contexto y los objetivos de la interacción, para garantizar la correcta interpretación y efectividad del mensaje.\nArgumenta su postura personal de manera crítica y reflexiva, al debatir temas de interés general y contrastar distintos puntos de vista, con el propósito de enriquecer la comunicación y mejorar la relación interpersonal.\nCultiva relaciones interpersonales y hábitos comunicativos, al interactuar en su entorno social y académico, para favorecer su desarrollo humano y el de quienes lo rodean.",
+    "temas": [
+     {
+      "tema": "Comunicación oral y barreras del discurso",
+      "conceptual": "Análisis de barreras en discursos y situaciones reales.\nVicios de dicción.\nConcepto, tipos (articulatorios, prosódicos) y ejemplos.\nProfundización en cualidades: flexibilidad, agudeza, receptividad, preparación cuidadosa, uso estratégico del silencio.\nMáximas conversacionales y principio de cooperación.\nRelación entre funciones del lenguaje y tipo de texto.\nCorrección y prevención de vicios del lenguaje.\nEjemplos y recursos para mantener atención y cohesión del discurso oral.",
+      "procedimental": "Identificación de las barreras comunicativas y alternativas para superarlas.\nAplicación de las máximas conversacionales en debates y exposiciones.\nCorrección de vicios de dicción y prácticas de técnicas de claridad oral.",
+      "actitudinal": "Escucha con receptividad y respeto a los interlocutores.\nUtilización del lenguaje oral con responsabilidad para mejorar la comunicación.",
+      "indicadores": "Identifica vicios de dicción y barreras de comunicación en muestras de habla real.\nUtiliza las máximas de cantidad, cualidad, relación y modo para producir discursos orales eficaces.\nManifiesta receptividad y respeto hacia los interlocutores en situaciones comunicativas, mediante el uso responsable del lenguaje oral para fortalecer la interacción.",
+      "actividades": "Elabora una infografía en Canva u otra herramienta digital sobre las barreras y vicios del lenguaje.\nIncluye un código QR que dirija a discursos reales (videos, podcasts o noticias) donde se evidencian ejemplos auténticos de estas manifestaciones lingüísticas.\nGraba, en pequeños grupos, un podcast de 3 a 5 minutos que represente un diálogo en el que se aplique de manera explícita las máximas conversacionales de Grice. Posteriormente, comparte el episodio en un Padlet, donde los compañeros ofrecerán retroalimentación sobre la receptividad y respeto en la interacción.\nAnaliza la frecuencia de vicios de lenguaje en corpus reales de distintas áreas disciplinares mediante el programa AntConc o una lista manual. Socializa los hallazgos en clase para discutir patrones, causas y efectos en la comprensión del discurso.\nParticipa en un debate con la moción: “El emprendimiento debe promoverse desde la educación básica como una competencia esencial para el desarrollo personal y social”. La actividad se desarrollará durante las ferias o exposiciones de emprendimientos y evidenciará el uso adecuado de estrategias de cohesión en el discurso oral.",
+      "obj": [
+       1,
+       2,
+       4
+      ]
+     },
+     {
+      "tema": "El texto y el proceso de producción textual",
+      "conceptual": "El texto como unidad comunicativa.\nConcepto.\nElementos de textualidad (coherencia, cohesión, adecuación, intención).\nDiferencia entre texto y discurso.\nProceso de producción textual.\nPlanificación del texto: mapas conceptuales, torbellino de ideas, escritura libre.\nRedacción del texto: estructura, coherencia, cohesión.\nCorrección y revisión del texto.\nEstrategias para superar barreras en la escritura.\nAnálisis de casos de incomunicación en medios y entornos académicos.",
+      "procedimental": "Planificación de un texto mediante esquemas y estrategias de organización de ideas.\nRedacción de textos coherentes y cohesionados.\nRevisión y corrección de producciones escritas.",
+      "actitudinal": "Valoración crítica de la importancia de la revisión en la escritura.\nDisposición para mejorar los propios textos a partir de la retroalimentación.",
+      "indicadores": "Explica el concepto de texto y sus elementos de textualidad al establecer con precisión su diferencia con el discurso.\nRedacta textos bien estructurados, coherentes y cohesionados a partir de una planificación previa mediante mapas conceptuales, torbellino de ideas y escritura libre.\nIncorpora las sugerencias de mejora recibidas en la fase de revisión para transformar borradores en versiones finales que cumplan con los estándares de claridad académica.",
+      "actividades": "Dibuja un cuadro comparativo en Canva o Genially, o de forma manuscrita, donde se insertan imágenes, íconos y ejemplos multimedia (fragmentos de discursos, artículos, narraciones).\nIncluye hipervínculos o videos para mostrar ejemplos de textualidad en contexto real.\nProduce un texto breve (ensayo, artículo o narración) a partir de un mapa conceptual, en MindMeister, seguido de un proceso de revisión y corrección.\nEl borrador se comparte en Google Drive para recibir comentarios en tiempo real del docente y compañeros.\nParticipa en un taller de revisión en pares: intercambio de borradores, subidos a Padlet, para retroalimentarse sobre los posibles casos de incomunicación en entornos académicos, mediante una lista de cotejo.",
+      "obj": [
+       0,
+       2
+      ]
+     },
+     {
+      "tema": "Coherencia, cohesión y ortografía en el párrafo",
+      "conceptual": "Mecanismos de cohesión y coherencia.\nIntegración de cualidades con los mecanismos de coherencia y cohesión.\nCualidades de un párrafo: unidad, coherencia, cohesión.\nUbicación y estructura del párrafo según finalidad.\nLos conectores en la coherencia textual.\nCorrección ortográfica en textos académicos y administrativos.\nAcentuación ortográfica desde una perspectiva comunicativa.\nValor fonético, semántico y pragmático de la puntuación.",
+      "procedimental": "Redacción de párrafos con uso adecuado de conectores y coherencia textual.\nAplicación de reglas ortográficas y de acentuación en textos formales.\nUso correcto de los signos de puntuación en la redacción de oraciones y párrafos.",
+      "actitudinal": "Valoración de la ortografía como parte esencial de la comunicación eficaz.\nDisposición para la utilización de la escritura con responsabilidad en contextos académicos y sociales.",
+      "indicadores": "Identifica conectores en fragmentos de textos mediante preguntas gamificadas.\nRedacta párrafos académicos que evidencien la aplicación de conectores adecuados, corrección ortográfica y uso pertinente de la puntuación para lograr coherencia y cohesión.\nEjecuta procesos de revisión y edición textual mediante el uso de herramientas digitales y la autocrítica, para eliminar imprecisiones y errores normativos.",
+      "actividades": "Analiza fragmentos de textos mediante preguntas gamificadas, donde identifica conectores y justifica cómo aportan a la coherencia y cohesión de textos.\nProduce párrafos escritos con un propósito específico (expositivo, argumentativo) y utiliza herramientas de corrección automática (Grammarly, LanguageTool) para apoyar la revisión ortográfica y de puntuación.\nIntegra un portafolio de escritura donde evidencia la revisión y mejora progresiva de sus textos, acompañado de autoevaluación.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Textos especializados y multimodales",
+      "conceptual": "Intención comunicativa, modelos y elementos lingüísticos de los textos.\nAspectos semánticos, morfológicos y sintácticos en la redacción.\nFunciones lingüísticas en textos informativos, administrativos y científicos.\nTipos de resúmenes: indicativos, informativos y analíticos.\nLa descripción en textos científicos, literarios y técnicos.\nTécnicas narrativas en textos multimodales.",
+      "procedimental": "Elaboración de resúmenes de distintos tipos de textos.\nRedacción de informes y descripciones con aplicación de normas lingüísticas.\nCreación de textos multimodales con integración de recursos narrativos, gráficos y digitales.",
+      "actitudinal": "Apreciación de la importancia de los textos especializados en la vida académica y profesional.\nApertura hacia nuevas formas de expresión multimodal.",
+      "indicadores": "Explica la intención comunicativa, los modelos y los elementos lingüísticos que caracterizan a los textos especializados y multimodales.\nRedacta resúmenes y textos multimodales que evidencian el uso de descripciones, funciones lingüísticas y técnicas narrativas según su finalidad comunicativa.\nAplica criterios de legibilidad y diseño multimodal para evaluar la eficacia comunicativa de textos especializados, utilizando instrumentos de evaluación creados de forma colaborativa.",
+      "actividades": "Confecciona un cuadro sinóptico en Canva o de forma manuscrita donde se organicen los tipos de textos (informativos, administrativos, científicos, técnicos, literarios) con sus características y funciones lingüísticas.\nProduce un resumen analítico (manuscrito o digital) y un texto multimodal (ejemplo: presentación digital, cartel o infografía) sobre liderazgo emprendedor para presentarlo en la feria de emprendimiento.\nDiseña una rúbrica de coevaluación en la que valore la claridad, precisión y adecuación de sus producciones y las de sus compañeros.",
+      "obj": [
+       0,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Estructura de la lengua",
+    "objetivos": "Establece la concordancia gramatical en diversos intercambios lingüísticos, al participar en situaciones comunicativas reales, para transmitir mensajes de manera clara y efectiva.\nDistingue las relaciones sintácticas de coordinación y subordinación en un texto, al analizar su estructura, para comprender los procedimientos sintácticos utilizados al organizar la información.\nClasifica las diferentes clases de oraciones compuestas según su contenido semántico, al relacionarlas con los significados del texto, con el fin de interpretar correctamente el mensaje.\nElabora mensajes coherentes y cohesionados, al aplicar los diferentes recursos de la lengua, con el propósito de comunicar sus pensamientos e ideas en distintas situaciones comunicativas.\nValora el uso de recursos lingüísticos, gramaticales y ortográficos, al redactar textos escritos y orales, para asegurar la correcta comunicación y presentación de ideas.",
+    "temas": [
+     {
+      "tema": "Diferencia entre oración gramatical y enunciado en el texto",
+      "conceptual": "Enunciado, oración y coherencia.\nLa oración nuclear del enunciado.\nCoherencia global y lineal; coherencia e incoherencia.\nMecanismos de coherencia y cohesión: léxicos, gramaticales, semánticos.\nProgresión temática: continua, en cadena, derivada de hipertema, convergente.",
+      "procedimental": "Discriminación entre enunciados y oraciones en textos reales.\nIdentificación de la oración nuclear dentro de un enunciado.\nAnálisis de la coherencia y progresión temática en fragmentos de texto.",
+      "actitudinal": "Valoración de la importancia de la coherencia para la comprensión de mensajes.\nDemostración de la utilidad de los mecanismos de cohesión en la producción textual.",
+      "indicadores": "Diferencia la oración gramatical del enunciado en distintos ejemplos de textos.\nConstruye párrafos utilizando modelos de progresión temática y mecanismos de cohesión para asegurar la unidad del texto.\nValora la importancia de la revisión de la coherencia y cohesión en la construcción de sus producciones escritas.",
+      "actividades": "Analiza fragmentos de textos sobre la resiliencia para identificar la oración nuclear, las proposiciones, los enunciados y los mecanismos de cohesión.\nRedacta un párrafo expositivo sobre el perfil del emprendedor, que tenga coherencia global y lineal, y progresión temática específica para comentarlo en clase.\nRealiza una presentación oral mediante un Voki, en la que explica cómo ha mejorado la coherencia de sus escritos a partir de la retroalimentación recibida.",
+      "obj": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "tema": "Análisis de oraciones compuestas en textos reales",
+      "conceptual": "Estructura y análisis de oraciones subordinadas: explicativas y especificativas.\nDiagramas arbóreos para oraciones compuestas.\nAnálisis de nexos y funciones en oraciones compuestas.\nPronombres relativos en oraciones subordinadas adjetivas.",
+      "procedimental": "Construcción de diagramas arbóreos para representar la estructura de oraciones compuestas.\nAnálisis de nexos y funciones en oraciones compuestas.\nRedacción de oraciones subordinadas aplicando correctamente los pronombres relativos.",
+      "actitudinal": "Presentación de una actitud crítica frente a errores de construcción sintáctica.\nDemostración de responsabilidad en la aplicación del análisis sintáctico durante la producción de textos.",
+      "indicadores": "Explica la estructura de las oraciones compuestas, a partir de la identificación de los nexos y sus funciones en textos reales.\nRepresenta mediante diagramas arbóreos la estructura de oraciones compuestas.\nAplica correctamente los pronombres relativos en oraciones subordinadas adjetivas.",
+      "actividades": "Analiza párrafos de textos académicos sobre la empatía, la amistad y la resiliencia.\nSubraya las oraciones compuestas y clasifica sus nexos según la función sintáctica.\nConstruye diagramas arbóreos de oraciones simples y redacta oraciones subordinadas adjetivas con pronombres relativos.\nParticipa en un taller colaborativo sobre las oraciones compuestas relacionadas con los valores humanos para discutirlo en el aula.",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "Ortografía y puntuación en la cohesión textual",
+      "conceptual": "La coma en estructuras sintácticas complejas.\nOrtografía y puntuación según el género textual: ensayo académico, carta formal, textos periodísticos, informes.\nReglas de acentuación aplicadas a redacción y edición de textos.\nUso de puntuación para cohesión y estilo.",
+      "procedimental": "Aplicación del uso correcto de la coma en oraciones complejas.\nCorrección de errores ortográficos en textos académicos y formales.\nUtilización de la puntuación para dar cohesión y estilo a la escritura.",
+      "actitudinal": "Reconocimiento de la ortografía como elemento fundamental en la comunicación formal.\nValoración de la puntuación como recurso para mejorar la claridad de los textos.",
+      "indicadores": "Diferencia los tipos de coma (incidental, vocativa, elíptica) y las reglas de acentuación en estructuras sintácticas complejas.\nAplica correctamente las reglas de acentuación y la puntuación en la redacción y edición de textos, que garantice la cohesión y el estilo.\nCorrige la ortografía y puntuación de sus propios textos, utilizando criterios normativos para asegurar la calidad académica del producto final.",
+      "actividades": "Compara fragmentos de textos literarios, académicos y periodísticos, que permita identificar los usos correctos e incorrectos de la coma y la acentuación.\nRedacta un texto expositivo donde se apliquen las reglas ortográficas y de puntuación y se evidencien mejoras en la cohesión.\nPresenta un portafolio de las prácticas ortográficas realizadas, acompañado de una autoevaluación de sus avances.",
+      "obj": [
+       4
+      ]
+     },
+     {
+      "tema": "Léxico y signo lingüístico",
+      "conceptual": "Análisis del signo lingüístico: significado y significante en contextos comunicativos.\nEnriquecimiento léxico: sinonimia, antonimia, polisemia, etc.\nCorrección y prevención de errores en producción oral y escrita.",
+      "procedimental": "Análisis del signo lingüístico en textos orales y escritos.\nAmpliación del vocabulario mediante ejercicios de interrelaciones léxicas.\nRevisión de producciones propias para corregir imprecisiones léxicas.",
+      "actitudinal": "Disposición para enriquecer el vocabulario personal.\nUtilización del léxico con responsabilidad para evitar ambigüedades en la comunicación.",
+      "indicadores": "Explica la dicotomía del signo lingüístico y su naturaleza arbitraria mediante el análisis de mensajes de su entorno.\nEnriquece su léxico mediante el uso de sinónimos, antónimos y palabras polisémicas en la producción oral y escrita.\nDetecta y corrige vicios del lenguaje o imprecisiones léxicas en sus propias producciones, utilizando un registro de autoobservación para mejorar la calidad comunicativa.",
+      "actividades": "Elabora un mapa conceptual sobre el signo lingüístico con ejemplos de su aplicación en mensajes cotidianos y académicos.\nRealiza un taller de redacción y oralidad en el que sustituye palabras por sinónimos o antónimos para mejorar la precisión del mensaje.\nIntegra una lista de autoobservación en la que registra y corrige los errores léxicos frecuentes en sus intervenciones orales y escritas.",
+      "obj": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Comprensión lectora",
+    "objetivos": "Distingue la estructura y organización de un texto, al aplicar estrategias de análisis de los principios de organización, para captar los distintos significados del texto.\nAnaliza diversos tipos de textos, al aplicar conocimientos y habilidades técnicas de lectura, con el propósito de comprender cabalmente los significados subyacentes.\nDesarrolla el pensamiento crítico, a través de la lectura y la reflexión sobre los textos, para valorar de manera fundamentada los mensajes literarios y no literarios.\nProduce sus propios textos, a partir de la lectura y análisis de modelos literarios y no literarios, con el fin de desarrollar sus potencialidades creativas y expresivas.\nDisfruta y valora la lectura, al interactuar con diversos textos y reflexionar sobre su contenido, como medio para interpretar el mundo y enriquecer su conocimiento a través del lenguaje.",
+    "temas": [
+     {
+      "tema": "Tipos de textos no literarios",
+      "conceptual": "Tipología de textos no literarios.\nTextos normativos: manuales, instructivos, recetas, leyes.\nTextos informativos: noticias, cartas formales e informales, autobiografía.\nEstructura y análisis de cada tipo de texto.\nMarcadores del discurso propios de cada patrón.",
+      "procedimental": "Identificación de la estructura de diferentes textos normativos e informativos.\nUtilización de marcadores discursivos adecuados según el tipo de texto.\nRedacción de textos normativos e informativos con coherencia y cohesión.",
+      "actitudinal": "Interés por las convenciones de cada tipo de texto en la comunicación.\nValoración de la función social de los textos normativos e informativos.",
+      "indicadores": "Clasifica diversos géneros de textos no literarios a partir de su intención comunicativa y rasgos lingüísticos.\nProduce textos no literarios empleando con precisión la silueta textual correspondiente y marcadores discursivos que aseguren la progresión temática.\nAdecúa el registro lingüístico y el léxico del texto a la situación comunicativa y al perfil del destinatario, garantizando la precisión técnica.",
+      "actividades": "Analiza fragmentos de textos normativos e informativos y elabora un cuadro comparativo en el que señala estructura y marcadores discursivos.\nProduce un manual o instructivo y una noticia o carta formal, que evidencie el uso de la estructura y marcadores apropiados; se revisa con rúbrica de evaluación.\nParticipa en un taller de coevaluación utilizando una matriz de adecuación, donde verifica si el texto de su compañero cumple con el propósito comunicativo y el nivel de formalidad requerido.",
+      "obj": [
+       3
+      ]
+     },
+     {
+      "tema": "Comprensión lectora y papel del lector",
+      "conceptual": "Papel del lector en la interpretación.\nCaracterísticas del lector competente.\nEvaluación de niveles de competencia lectora en diferentes contextos.\nUso de conocimientos previos en interpretación de textos especializados.",
+      "procedimental": "Relación de conocimientos previos con el contenido de textos académicos.\nEvaluación del nivel de competencia lectora en situaciones reales.\nInterpretación de textos especializados a partir de estrategias de comprensión.",
+      "actitudinal": "Reconocimiento de la importancia del papel activo del lector en la construcción del sentido.\nValoración de la lectura como medio de crecimiento académico y personal.",
+      "indicadores": "Reconoce las características de un lector competente en distintos contextos.\nDescribe el papel del lector en la interpretación de diversos textos.\nAplica, de manera pertinente y eficiente, los conocimientos previos y las estrategias de lectura para interpretar textos especializados en distintos contextos.",
+      "actividades": "Elabora un cuadro con las características del lector competente y ejemplifica cómo se aplican en distintos tipos de textos especializados.\nResuelve un ejercicio de lectura guiada en el que identifique ideas principales y secundarias de textos académicos o informativos para luego discutirlo en clase.\nRegistra en un diario de lectura la comprensión de textos relacionados con las dificultades y estrategias utilizadas para mejorar la interpretación.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Procesamiento y análisis de la información textual",
+      "conceptual": "Profundización: jerarquización de ideas, inferencias, elaboración de resúmenes y paráfrasis.\nProcesamiento de la información textual:\nMacrorreglas (supresión, generalización, construcción).\nProgresión temática en textos académicos.\nMatrices y herramientas gráficas para análisis textual.",
+      "procedimental": "Elaboración de resúmenes y paráfrasis de textos académicos.\nJerarquización de ideas y elaboración de inferencias para mejorar la comprensión.\nRepresentación de la información en esquemas, matrices y organizadores gráficos.",
+      "actitudinal": "Valoración crítica de la importancia de organizar la información para facilitar el aprendizaje.\nDisposición para mejorar la comprensión a través de estrategias de procesamiento textual.",
+      "indicadores": "Aplica las macrorreglas textuales para sintetizar el contenido de textos académicos sin perder el sentido original.\nAplica herramientas gráficas y técnicas de resumen y paráfrasis para procesar y organizar la información textual de manera coherente.\nJustifica la selección y organización de la información mediante un registro reflexivo que explique la utilidad de las estrategias aplicadas para mejorar la claridad textual.",
+      "actividades": "Analiza fragmentos de textos académicos mediante el reconocimiento de ideas principales y secundarias, inferencias y reducciones semánticas aplicadas.\nElabora un resumen y un esquema gráfico de un texto académico, que evidencie la jerarquización de ideas y la coherencia en la presentación de la información.\nRegistra en un cuaderno de análisis textual sus estrategias y reflexiones sobre cómo organizar la información de manera clara y coherente.",
+      "obj": [
+       0,
+       3
+      ]
+     },
+     {
+      "tema": "Análisis narratológico y literario",
+      "conceptual": "Niveles lingüísticos: fonético, morfosintáctico, semántico.\nDimensiones de lectura: paratextualidad e intertextualidad.\nConceptos narrativos/semióticos: cronotopo, isotopías.\nAnálisis narrativo en obras representativas.\nRecursos estilísticos en poesía: figuras de dicción, pensamiento, métrica y ritmo.",
+      "procedimental": "Análisis de obras narrativas desde sus diferentes niveles narratológicos.\nIdentificación de recursos estilísticos en poemas.\nInterpretación de los elementos de intertextualidad y paratextualidad en textos literarios.",
+      "actitudinal": "Apreciación de la literatura como un espacio para la reflexión crítica.\nReconocimiento de la diversidad de recursos que enriquecen el discurso literario.",
+      "indicadores": "Distingue los niveles de análisis narratológico y los recursos estilísticos en obras literarias.\nAplica técnicas de análisis narrativo y literario para identificar elementos estilísticos y estructurales de manera coherente.\nSustenta interpretaciones críticas sobre el sentido global de la obra, contrastando su perspectiva con las de sus compañeros en un entorno de debate respetuoso.",
+      "actividades": "Confecciona un cuadro de análisis narratológico de una obra literaria representativa, que muestre niveles de análisis y recursos estilísticos identificados.\nRealiza un informe de análisis narrativo sobre un cuento o novela corta, que considere los niveles de análisis y los recursos estilísticos abordados en clases.\nParticipa en un taller de lectura y discusión literaria, donde se compartan sus interpretaciones y se respeten las opiniones de sus compañeros.",
+      "obj": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Textos argumentativos y académicos",
+      "conceptual": "Tipología de textos argumentativos: ensayo, artículo de opinión.\nEstructura: tesis, desarrollo, conclusión.\nTextos académicos: informe, monografía y textos de divulgación.",
+      "procedimental": "Identificación de la tipología de textos argumentativos y académicos.\nElaboración de un texto argumentativo siguiendo la estructura: tesis, desarrollo y conclusión.\nRedacción de un informe académico aplicando normas de coherencia, cohesión y uso adecuado de fuentes.",
+      "actitudinal": "Exposición de opiniones propias con respeto y fundamentación.\nReconocimiento de la importancia de la argumentación para la participación ciudadana y académica.",
+      "indicadores": "Reconoce, con exactitud y eficiencia, la estructura de los textos argumentativos.\nRedacta textos argumentativos y académicos, a partir de la estructura adecuada y la argumentación coherente.\nEvalúa la solidez y coherencia de textos argumentativos ajenos, identificando falacias o vacíos de información y proponiendo mejoras estructurales.",
+      "actividades": "Analiza ejemplos de ensayos y artículos de opinión, sobre la economía circular y negocios verdes, para identificar la tesis, los argumentos y la conclusión. Los clasifica y los presenta en un cuadro resumen.\nProduce, con claridad y coherencia, un ensayo o artículo de opinión sobre un tema académico, que considere la estructura de tesis, desarrollo y conclusión de este tipo de texto.\nParticipa en un taller de coevaluación en el que analiza la argumentación y la estructura de los textos de sus compañeros y ofrece retroalimentación con una lista de cotejo que contribuya a mejorar sus escritos.",
+      "obj": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Estrategias de interpretación crítica",
+      "conceptual": "Método de preguntas: poderosas, generadoras, inferenciales (léxicas, causales, comparativas, macroestructurales).",
+      "procedimental": "Formulación de preguntas inferenciales y críticas para analizar un texto.\nAplicación del método de preguntas en la interpretación de obras y artículos.\nProposición de discusiones a partir de preguntas generadoras.",
+      "actitudinal": "Disposición flexible, crítica y receptiva frente a distintas interpretaciones de un texto.\nEstimulación del pensamiento crítico a través de la formulación de preguntas.",
+      "indicadores": "Reconoce los distintos tipos de preguntas y su función en la interpretación crítica de textos.\nAplica el método de preguntas para profundizar en la interpretación de distintos textos.\nEvalúa diversas perspectivas sobre un tema mediante la formulación de preguntas que cuestionen premisas y contrasten interpretaciones de sus pares.",
+      "actividades": "Presenta durante los talleres de redacción, un cuadro de clasificación de preguntas aplicadas a un texto académico, que evidencien el tipo de pregunta y su propósito interpretativo.\nRealiza un ejercicio de lectura crítica donde formula y responde preguntas inferenciales sobre un texto académico, que muestre inferencias y análisis de ideas.\nDesarrolla un taller de discusión grupal, que incluya la formulación de preguntas críticas y la reflexión de las interpretaciones de sus compañeros relacionados con el papel de la inteligencia artificial en la creación de empresas.",
+      "obj": [
+       0,
+       1,
+       2,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 4. Apreciación y creación literaria",
+    "objetivos": "Relaciona la literatura con la vida cotidiana, al analizar y comentar distintos textos literarios, con la finalidad de reconocer la literatura como una manifestación artística que recrea el mundo.\nCompara los distintos periodos de la literatura hispanoamericana, al estudiar autores, obras y corrientes literarias, para evaluar la evolución hacia una literatura autónoma con rasgos propios.\nExtrapola mensajes valiosos extraídos de las obras leídas, al interpretarlos en diversos contextos culturales y sociales, con el propósito de verificar la universalidad de temas y mensajes.\nValora la importancia de los períodos literarios, al relacionarlos con la vida social, política, cultural y lingüística de cada época, para comprender su influencia en la sociedad y la lengua.",
+    "temas": [
+     {
+      "tema": "Características de la literatura hispanoamericana",
+      "conceptual": "Generalidades de la literatura hispanoamericana.",
+      "procedimental": "Identificación de las características de distintos periodos literarios.\nAnálisis de obras representativas según su contexto histórico.",
+      "actitudinal": "Apreciación de la literatura como reflejo de la historia y la cultura.",
+      "indicadores": "Describe con exactitud las características de los periodos de la literatura hispanoamericana.",
+      "actividades": "Elabora un mapa mental en Canva con elementos visuales sobre la literatura universal e hispanoamericana, que distinga los periodos históricos y características principales.",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Periodos históricos de la literatura",
+      "conceptual": "Periodos históricos de la literatura.",
+      "procedimental": "Comparación de los períodos literarios universales y latinoamericanos.",
+      "actitudinal": "Reconocimiento de la diversidad de las expresiones literarias.",
+      "indicadores": "Analiza con claridad textos representativos de distintos periodos históricos de la literatura hispanoamericana.\nEvalúa sistemáticamente los aportes de la literatura hispanoamericana para la literatura universal.",
+      "actividades": "Escribe un ensayo comparativo sobre dos textos de diferentes periodos históricos, para identificar las similitudes, diferencias y contextos culturales.\nPuede presentar los resultados en un blog escolar o Microsoft Sway.\nSustenta mediante un taller de lectura grupal, las características que identifican a una obra como parte de un periodo histórico de la literatura.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Literatura precolombina",
+      "conceptual": "Universo mítico y mágico de los pueblos precolombinos.\nTextos representativos:\nPopol Vuh, Rabinal Achí, Chilam Balam, Ollantay.",
+      "procedimental": "Análisis de mitos y relatos precolombinos para identificar su estructura y simbolismo.\nComparación de los universos míticos de diferentes culturas precolombinas.\nElaboración de esquemas, que organizan la información histórica y literaria de las culturas precolombinas.",
+      "actitudinal": "Valoración de la importancia de la tradición oral y escrita precolombina.\nApreciación por las expresiones culturales indígenas como patrimonio literario.",
+      "indicadores": "Describe con exactitud y eficiencia el universo mítico y mágico de los pueblos precolombinos.\nCompara los elementos míticos y culturales presentes en los textos precolombinos.\nArgumenta la vigencia de los valores y símbolos de la literatura precolombina en la identidad cultural actual, mediante la reflexión crítica en espacios de debate.",
+      "actividades": "Diseña un cuadro comparativo de los textos precolombinos, que destaque su contenido, mensaje y elementos míticos o mágicos.\nRedacta un informe de interpretación de un texto precolombino, para identificar los elementos míticos, culturales y simbólicos.\nDiscute de manera grupal o en un foro de reflexión, ideas sobre los textos y respeta las interpretaciones de sus compañeros.",
+      "obj": [
+       0,
+       1,
+       3
+      ]
+     },
+     {
+      "tema": "Literatura del descubrimiento y la conquista",
+      "conceptual": "Crónica histórica-literaria.\nCronistas y colonizadores.\nMito y fantasía en la literatura colonial.\nEncuentro de dos mundos: choque cultural y literario.",
+      "procedimental": "Análisis de crónicas y relatos coloniales para identificar elementos históricos y literarios.\nRelación de mitos y fantasía con la interpretación de la realidad colonial.\nComparación de la perspectiva de cronistas europeos e indígenas.",
+      "actitudinal": "Interés por la literatura como testimonio histórico y cultural.\nValoración de la diversidad de voces y perspectivas en los textos coloniales.",
+      "indicadores": "Identifica con propiedad autores, características y función de la crónica en la literatura de encuentro, conquista y colonia.\nAnaliza textos de la literatura colonial para interpretar el encuentro de dos mundos y el choque cultural y literario.\nArgumenta cómo el encuentro cultural transformó la narrativa y la visión del mundo en la época.",
+      "actividades": "Diseña un cuadro sinóptico sobre cronistas, obras representativas y elementos de mito y fantasía en la literatura colonial.\nRedacta una reseña académica de un texto colonial durante las horas de literatura que permita el registro de evidencias del choque cultural y literario y relacionarlas con la época.\nParticipa en una mesa redonda sobre las crónicas históricas y literarias para ejercitar la capacidad de interpretación de textos y el respeto de las ideas de sus compañeros.",
+      "obj": [
+       0,
+       1,
+       3
+      ]
+     },
+     {
+      "tema": "Literatura hispanoamericana contemporánea",
+      "conceptual": "Nueva novela latinoamericana.\nCorrientes poéticas y narrativas actuales.\nAutores y obras representativas del siglo XX y XXI.",
+      "procedimental": "Análisis de obras narrativas y poéticas contemporáneas de Hispanoamérica.\nIdentificación de las tendencias y corrientes literarias en autores actuales.\nComparación de la literatura hispanoamericana con corrientes internacionales contemporáneas.",
+      "actitudinal": "Apreciación de la literatura contemporánea como reflejo de la sociedad actual.\nExpresión de actitud crítica hacia la apertura de nuevas formas narrativas y poéticas.",
+      "indicadores": "Describe las corrientes poéticas y narrativas actuales y reconoce autores y obras representativas del siglo XX y XXI.\nAnaliza textos de la nueva novela latinoamericana aplicando criterios de interpretación crítica y comparativa con obras clásicas.\nValora la importancia de la literatura contemporánea, reconociendo su relevancia cultural y literaria.",
+      "actividades": "Confecciona una línea de tiempo digital con autores, obras y corrientes poéticas y narrativas contemporáneas de Latinoamérica. Incluye imágenes, fragmentos de textos en audio/video, e hipervínculos a entrevistas o lecturas.\nProduce un ensayo comparativo entre un texto contemporáneo y un texto clásico, para hallar similitudes y diferencias en estilo, tema y estructura.\nDebate de manera digital en Padlet o Classroom acerca de las corrientes poéticas y narrativas actuales.",
+      "obj": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Bellas Artes",
+  "grado": "11°",
+  "horas": "2",
+  "bachiller": "Humanidades",
+  "programa": "Bellas Artes 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Cultural y artística",
+   "Comunicativa",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Lenguaje musical",
+    "objetivos": "Produce ideas y emociones mediante el uso de la voz o instrumentos musicales, en contextos de interpretación individual y grupal para ampliar la capacidad comunicativa.\nInnova las experiencias de escucha activa de melodías tradicionales y contemporáneas, reflexionando críticamente en nuestra diversidad cultural para enriquecer el lenguaje expresivo del estudiante.\nInterpreta grupalmente repertorios corales de variados estilos, para fomentar la armonía de nuestra destacada herencia cultural dentro de la música latinoamericana y establecer relaciones colaborativas, armónicas, melódicas y disciplina.",
+    "temas": [
+     {
+      "tema": "El canon y el repertorio coral",
+      "conceptual": "El canon:\nHistoria y aplicación del canon a 4 voces.\nRepertorio de obras corales:\nCanto religioso.\nCanto popular.\nCanto folclórico.",
+      "procedimental": "Investiga la historia del uso de los cánones en el desarrollo del trabajo coral.\nAplica la estructura del canon a 4 voces.\nRecopila el repertorio musical sugerido.\nInterpretación coral de los géneros religioso, popular y folclórico.\nAdaptación de la técnica vocal aplicada al repertorio sugerido.\nCoordinación de las voces en el conjunto coral para interpretar la obra.",
+      "actitudinal": "Estimación del uso del canon como recurso del trabajo colectivo coral.\nValoración de la diversidad musical y obras corales del patrimonio musical universal.\nSensibilización estética y expresión de las obras en la interpretación.\nValoración de la excelencia artística como estándar de estudio y trabajo colaborativo.",
+      "indicadores": "Aplica la estructura del canon como forma de imitación melódica escalonada.\nCompila obras corales sugeridas en una carpeta repertorio.\nInterpreta correctamente obras de cada género estudiado.",
+      "actividades": "Presenta un video corto sobre la historia del canon musical y sus beneficios.\nCanta con sus compañeros diferentes cánones musicales.\nDocumenta su repertorio de manera creativa e ilustrada en un minilibro.\nInterpreta obras de género religioso, popular y folclórico.\nEnsamble grupal del repertorio.",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "Instituciones musicales de Panamá",
+      "conceptual": "Las instituciones culturales musicales de nuestro país:\nOrquesta Sinfónica Nacional.\nInstituto Nacional de Música.\nRed Nacional de Orquestas y Coros Juveniles de Panamá.",
+      "procedimental": "Documentar por medio de un video la historia, aportes y características de las instituciones musicales de nuestro país.\nExpone las características de cada institución y sus aportes a la evolución de la identidad musical panameña.\nPresenta un mapa conceptual ilustrado sobre las instituciones musicales de Panamá.",
+      "actitudinal": "Interés y profundo respeto por el patrimonio musical panameño.",
+      "indicadores": "Crea video sobre una institución musical panameña y socializa en las redes.\nExpone los aportes relevantes de cada institución musical panameña.\nIdentifica repertorios, proyectos formativos y actividades artísticas impulsadas por las instituciones.",
+      "actividades": "Presenta un mapa conceptual sobre las instituciones musicales de Panamá.\nCrea video informativo de las instituciones musicales panameñas.\nPresenta su video a sus compañeros.\nExpone sus hallazgos en periódico mural de manera colectiva.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Producción musical en Panamá",
+      "conceptual": "Repertorio de obras de Compositores Nacionales para Orquesta y Música de Cámara.\nMúsica Popular.\nRepertorio de música folclórica vocal.\nEl Derecho de Autor.",
+      "procedimental": "Investigación sobre antecedentes, biografías de compositores y obras musicales panameñas de cámara y orquesta.\nEjecución de la clasificación y contextualización de obras musicales según género y época.\nAplicación de criterios legales básicos sobre el derecho de autor en la producción y difusión de obras musicales, incentivando el fortalecimiento de una actitud ética y responsable frente a la propiedad intelectual.",
+      "actitudinal": "Fomento del respeto y el orgullo por la diversidad musical panameña.\nPromoción del compromiso con la legalidad y el respeto a los creadores.",
+      "indicadores": "Identifica géneros, autores y contextos históricos en producciones orquestales, populares y folclóricas.\nAplica principios legales sobre el derecho de autor en la elaboración y difusión de proyectos musicales, evidenciando respeto por la propiedad intelectual.",
+      "actividades": "Crea de manera colaborativa un mural sonoro o instalación artística donde cada estudiante selecciona una obra panameña (popular, folclórica o académica) y la representa visualmente con símbolos, colores y palabras clave.\nOrganiza una feria donde los estudiantes presentan propuestas de emprendimiento musical (producción, difusión, gestión cultural), integrando repertorio nacional y aplicando principios de derecho de autor.\nEjecuta pequeñas escenas teatrales que representan conflictos reales o ficticios sobre el uso indebido de obras musicales, seguidas de debates reflexivos.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Cultura musical",
+      "conceptual": "Géneros musicales:\nTípico, merengue, salsa, bachata, vallenato, cumbia, jazz, reggae, rock, pop, hip hop.",
+      "procedimental": "Confección en equipo de un mapa sobre el origen sonoro de los diferentes géneros musicales.\nPreparación de una línea del tiempo con los orígenes sonoros de cada género estudiado.\nExploración de características rítmicas, melódicas y expresivas de los géneros sugeridos.\nIdentificación de elementos sonoros y estéticos de géneros internacionales como jazz, reggae, rock, pop y hip hop en cuadro comparativo.\nAplicación de secuencias rítmicas y vocales propias de diversos géneros mediante actividades de interpretación musical, movimiento y creación colectiva.",
+      "actitudinal": "Valoración de los géneros musicales como expresiones de identidad, memoria cultural y emoción compartida entre generaciones y territorios.\nDisposición para participar con sensibilidad y apertura en dinámicas musicales grupales, reconociendo el poder expresivo de cada género.",
+      "indicadores": "Reconoce los rasgos estilísticos, rítmicos y culturales de al menos cinco géneros musicales distintos.\nParticipa en actividades musicales interpretando ritmos, melodías o movimientos corporales representativos de diferentes géneros.\nDemuestra la diferencia de ritmos a través del cuerpo.\nCanta secuencias rítmicas vocales según el género.",
+      "actividades": "Presenta un mapa del origen sonoro de los géneros musicales.\nConstruye una línea del tiempo por medio de un recurso digital sobre el surgimiento de los géneros musicales.\nExhibe un cuadro comparativo de las características rítmicas de los géneros musicales.\nDemuestra la habilidad rítmica y expresiva del cuerpo según el género.\nPresenta ejecución vocal según el género de su agrado individual o colectivamente.",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Montaje y presentación del conjunto coral",
+      "conceptual": "Repertorio de obras corales:\nCanto religioso.\nCanto popular.\nCanto folclórico.\nEnsayo y ejecución de técnicas de calentamiento, vocalización y respiración.",
+      "procedimental": "Ejecución técnica y expresiva del repertorio coral en ensambles grupales.\nOrganización de ensayos, arreglos y presentaciones corales con participación activa.",
+      "actitudinal": "Promoción del respeto, la empatía y el sentido de pertenencia a través del canto.\nFomento del compromiso, la escucha activa y la sensibilidad artística.",
+      "indicadores": "Demuestra dominio técnico y expresivo en la interpretación de obras corales religiosas, populares y folclóricas, respetando sus características estilísticas y culturales.\nParticipa activamente en procesos colaborativos de ensayo y presentación coral, evidenciando responsabilidad, respeto y sentido comunitario.",
+      "actividades": "Realiza una intervención artística donde el conjunto coral interpreta repertorio folclórico y popular en plazas, patios escolares o centros comunitarios, integrando elementos visuales, narrativos y escénicos.\nProduce grabaciones breves donde cada obra coral es acompañada por una narración sobre su origen, significado y contexto, realizadas por los propios estudiantes.\nOrganiza un evento institucional donde el conjunto coral interpreta repertorio religioso, popular y folclórico, acompañado por danza, poesía y visuales creados por estudiantes de otras áreas.\nRealiza cápsulas de video para las redes sobre los diferentes tipos de conjuntos corales.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Creatividad y artes visuales",
+    "objetivos": "Experimenta con materiales, formatos y conceptos propios del arte contemporáneo y actual mediante ejercicios plásticos y compositivos que estimulen el pensamiento crítico y simbólico.\nAplica procesos creativos urbanos como el grafiti, intervención, instalación efímera, mediante propuestas colaborativas en espacios escolares o comunitarios con enfoque contextual.\nExplora la fotografía en blanco y negro mediante prácticas de captura digital y edición básica, reconociendo el rol de la luz, sombra y textura como elementos expresivos.",
+    "temas": [
+     {
+      "tema": "La ficha artística",
+      "conceptual": "¿Qué es una ficha técnica de obra? Importancia.\n¿Cómo se confecciona una ficha artística?",
+      "procedimental": "Observación de recurso visual sobre la importancia de una ficha técnica en la obra y cómo se hace.\nAplicación de la estructura de una ficha artística.\nConfecciona fichas técnicas de obras de artistas contemporáneos panameños.",
+      "actitudinal": "Reconocimiento de la importancia de una ficha técnica de obra visual.",
+      "indicadores": "Presenta una ficha técnica de obra sugerida.\nElabora ficha técnica de una obra de un artista panameño contemporáneo.",
+      "actividades": "Presenta la estructura de una ficha técnica de obra de arte visual.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Arte contemporáneo y arte actual",
+      "conceptual": "Concepto de arte contemporáneo:\nExpresiones artísticas actuales: land art, bioarte, video arte, performance, arte urbano.\nArtistas nacionales contemporáneos: Donna Conlon, Humberto Vélez, Olga Sinclair, Cisco Merel, Andrea Santos, otros.",
+      "procedimental": "Confección de un cuadro comparativo con las diferentes expresiones de arte contemporáneo.\nInterpretación de imágenes de arte contemporáneo.\nVisita exposiciones virtuales de arte contemporáneo.\nPresenta un tríptico sobre el land art.\nCreación colectiva de una obra efímera de land art.\nDebate sobre el arte tradicional versus el contemporáneo.",
+      "actitudinal": "Valoración de la diversidad de lenguajes y medios del arte contemporáneo como formas de expresión estética, política y espiritual.\nInterpretación crítica de obras actuales que promueven la participación del espectador.\nRespeto por la naturaleza como recurso de creación visual.",
+      "indicadores": "Analiza las características de las expresiones contemporáneas.\nExpone con claridad los aportes de un artista nacional contemporáneo y su relevancia sociocultural.\nDebate sobre las expresiones artísticas actuales y las tradicionales.\nCrea una obra de land art con sus pares.",
+      "actividades": "Investiga y confecciona una presentación visual sobre un artista contemporáneo panameño.\nDiseña un cuadro comparativo sobre las diferentes expresiones de arte contemporáneo.\nInfiere sus ideas al observar imágenes de expresiones artísticas contemporáneas.\nPresenta un tríptico sobre el land art y lo comparte en su comunidad.\nRealiza una obra colectiva de land art.\nGraba en video el proceso de confección de su obra colectiva y confecciona su ficha técnica (dimensión, título de obra, recursos utilizados, composición, mensaje e impacto, etc.).\nDebate en su aula sobre el arte tradicional versus el contemporáneo.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Artistas plásticos panameños por décadas",
+      "conceptual": "1900–1910: Roberto Lewis, Rubén Villaláz, Tomás Cabal Barros.\n1910–1920: Manuel Amador, Humberto Ivaldi, Melitón Castro, Trixie Briceño.\n1920–1930: Epifanio Garay; desarrollo de la pintura académica panameña.\n1930–1940: Guillermo Trujillo, Alberto Dutary.\n1940–1950: consolidación de la pintura moderna en Panamá; Olga Sinclair.\n1950–1960: Coqui Calderón y Antonio Alvarado.\n1960–1970: Alicia Viteri, Carlos Chong Neto, Arlene Lachman.\n1970–1980: Isabel de Obaldía y Manuel Cedeño.\n1980–1990: Humberto Vélez, Jeanine, Teresa Icaza, Jaime Ingram.\n1990–2000: Adán Vallecillo; artistas emergentes; bienales del MAC; Brooke Alfaro (videoarte y pintura), José Braithwaite.\n2000–2010: colectivos Estudio Nuboso y Diálogo Abierto.\n2010–2020: Donna Conlon, Jonathan Harker.",
+      "procedimental": "Sistematización de información por décadas, estilos y aportes estéticos con alguna técnica sugerida.\nEjecución de análisis visuales y comparaciones entre periodos artísticos.\nComparación de los estilos y épocas de la evolución de la pintura panameña.",
+      "actitudinal": "Admiración por las obras de arte panameñas que han marcado la historia de la cultura nacional.\nFomento del respeto por la diversidad expresiva y el legado artístico nacional.\nPromoción de la empatía, la curiosidad y el diálogo intercultural a través del arte.",
+      "indicadores": "Organiza cronológicamente artistas y movimientos del arte panameño, identificando sus características estilísticas y contextos históricos con claridad.\nInterpreta obras de arte panameñas desde una perspectiva crítica, valorando su impacto cultural y su relación con la identidad nacional.",
+      "actividades": "Realiza una exposición performática donde los estudiantes representan a artistas panameños por décadas, integrando vestuario, citas, obras emblemáticas y música de época.\nElaboración de un mural colectivo o mapa interactivo donde se ubiquen artistas, estilos y obras según regiones, décadas y corrientes estéticas.\nCreación de videos breves donde los estudiantes narran la evolución del arte panameño, destacando artistas, técnicas y contextos sociopolíticos.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Técnicas de impresión",
+      "conceptual": "Exploración de técnicas tradicionales:\nSerigrafía, linografía, grabado en relieve, monotipo.\nAplicación de técnicas contemporáneas.\nTransferencias digitales, impresión sobre textiles, técnicas mixtas.\nUso de herramientas tecnológicas y ecológicas.\nDiseño de productos impresos con fines emprendedores.\nCreación de camisetas, afiches, postales, empaques artesanales.\nBranding, identidad visual y comercialización.\nReflexión sobre el arte impreso como medio de expresión y negocio.\nDerechos de autor, ética en la reproducción, sostenibilidad.",
+      "procedimental": "Ejecución de técnicas como serigrafía, linografía y transferencias.\nDesarrollo de productos impresos con diseño propio.\nCreación de su marca personal.\nRealización de pruebas de impresión sobre papel, tela, cartón y otros materiales, promoviendo el descubrimiento de texturas, efectos y posibilidades expresivas.\nElaboración de diseños impresos que integren elementos visuales, tipográficos y simbólicos, aplicando principios de composición, contraste y armonía.",
+      "actitudinal": "Fomento de la iniciativa, la perseverancia y la valoración del trabajo manual.\nPromoción del respeto por la propiedad intelectual y la sostenibilidad.\nValoración de la entrega final del producto y manejo del marketing.",
+      "indicadores": "Desarrollo del emprendimiento artístico y la apropiación cultural.\nPromoción de la autonomía, la comunicación y la visión empresarial.\nFortalecimiento del pensamiento crítico y la metacognición.",
+      "actividades": "Produce camisetas, bolsas o postales utilizando técnicas como serigrafía o linografía, con diseños originales inspirados en la identidad cultural panameña.\nPresenta y comercializa productos impresos elaborados por los estudiantes, acompañados de una explicación del proceso técnico y creativo.\nElabora un portafolio visual que registre paso a paso las técnicas utilizadas, materiales, errores y aprendizajes, acompañado de reflexiones personales.\nConfecciona videos y campaña promocional de sus productos.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Aplicación artística",
+      "conceptual": "Interpretaciones creativas individuales de grandes obras de arte con técnicas húmedas sobre papel como acrílico, guache y acuarela.\nCreación urbana colectiva, tipo mural, con temas de actualidad.\nConfección de su boceto, maqueta y paleta de colores.\nUso de pinturas industriales.\nEstudio de impacto de su creación colectiva.",
+      "procedimental": "Interpretación de grandes obras de arte mediante análisis visual y conceptual, reconociendo elementos estilísticos, simbólicos y técnicos.\nCreación personal a partir de bocetos, explorando la armonía, composición y técnicas mixtas.\nElaboración de murales colectivos con temas de actualidad.\nDocumentación visual de su proceso.\nEvaluación del impacto cultural, social y estético de la creación colectiva con la herramienta digital Google Forms y presentación de resultados.",
+      "actitudinal": "Apreciación del proceso artístico como vía para explorar ideas, emociones y narrativas personales y comunitarias.\nDisposición y compromiso con la expresión artística como herramienta de transformación y participación ciudadana.",
+      "indicadores": "Interpreta visual y simbólicamente una obra de arte reconocida.\nProduce obras originales aplicando técnicas y criterios de composición visual.\nParticipa en la creación colectiva de un mural que refleje problemáticas actuales, integrando reflexión e impacto.",
+      "actividades": "Documenta el análisis técnico e interpretación artística de una obra pictórica sugerida.\nCrea la interpretación gráfica de la obra en estudio.\nPresenta un anteproyecto de creación urbana: objetivo, justificación, ubicación, bocetos propuestos, maqueta, paleta de colores.\nDibuja y pinta la obra de creación urbana tipo mural.\nPresenta bitácora de su proceso colectivo y expone los resultados del impacto de su creación.\nConfecciona ficha técnica.\nRealiza un estudio de impacto por medio de un formulario que presenta por código QR.\nExpone los datos estadísticos producto de la encuesta de impacto.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Técnicas de expresión visual plástica",
+      "conceptual": "Conceptos básicos:\nEsfumar, proporción, boceto.\nCaracterísticas de los medios pictóricos: óleo, acrílico, tiza pastel, acuarelas, guache, rotuladores.\nProyecto de Pintura individual:\nPreparación del lienzo.\nBoceto de obra.\nGrisalla.\nPrimera mancha.\nSegunda mancha.\nAcabados.",
+      "procedimental": "Exploración de las características técnicas, texturales y cromáticas de medios pictóricos como óleo, acrílico, tiza pastel, acuarela, guache y rotuladores, mediante ejercicios comparativos y compositivos en diversos soportes.\nAplicación de técnicas plásticas pictóricas en un proyecto individual.",
+      "actitudinal": "Apreciación del proceso pictórico como medio expresivo personal, técnico y emocional, fomentando la búsqueda de estilo propio y sensibilidad estética.",
+      "indicadores": "Identifica y compara características de al menos cuatro medios pictóricos en términos de textura, opacidad, tiempo de secado y uso expresivo.\nAplica con criterio técnico y expresivo un medio pictórico seleccionado en la elaboración de una obra original.",
+      "actividades": "Confecciona un cuadro comparativo mediante un recurso visual, con las diferencias y beneficios de las técnicas de expresión visual.\nCrea una obra individual de técnica mixta con diferentes técnicas pictóricas.\nPresenta un mapa mental sobre el proceso de confección de una obra en lienzo con la técnica de acrílico.\nDibuja y pinta un boceto para su proyecto pictórico individual.\nDocumenta con imágenes el proceso pictórico y de ejecución de su obra individual.\nExpone su obra pictórica terminada.",
+      "obj": [
+       0,
+       2
+      ]
+     },
+     {
+      "tema": "Fotografía en blanco y negro",
+      "conceptual": "La ausencia de color como herramienta de narrativa y emoción.\nContraste, grises intermedios y luz natural.\nTécnicas de edición en apps móviles (Snapseed, Lightroom, VSCO).\nProyecto fotográfico:\nRetrato y Cotidianidad.\nCaptura de escenas significativas del entorno (familia, comunidad, escuela).\nTrabajo en series: mínimo 3 fotos que cuenten una historia.\nReflexión escrita sobre intención, técnica y emociones.\nReferentes contemporáneos:\nBrandon Stanton (Humans of New York), Richard Koci Hernández y Flora Borsi.",
+      "procedimental": "Exploración de la ausencia de color como recurso expresivo y narrativo, mediante el análisis de contraste, escala de grises, luz natural y composición.\nAplicación de técnicas de edición móvil (Snapseed, Lightroom, VSCO) para potenciar la expresividad de imágenes en blanco y negro.\nProducción de una serie fotográfica compuesta por mínimo tres imágenes, centrada en el retrato y escenas de la cotidianidad, destacando emocionalidad, simbolismo y contexto.",
+      "actitudinal": "Sensibilización hacia las historias cotidianas del entorno familiar, comunitario o escolar, reconociendo su potencial para generar empatía y reflexión crítica.\nConcientización en el uso responsable de imágenes.\nValoración de los parámetros del derecho de autor.",
+      "indicadores": "Reconoce el valor narrativo de la fotografía en blanco y negro a partir del análisis técnico de luz, contraste y escala tonal.\nUtiliza herramientas de edición móvil para optimizar sus imágenes con enfoque narrativo y emocional.\nDesarrolla una serie fotográfica coherente que relate una historia visual con sensibilidad estética y técnica.",
+      "actividades": "Analiza las imágenes de fotografías de diferentes referentes contemporáneos por medio de un cuadro comparativo.\nSerie fotográfica “Retrato y cotidianidad”.\nAplicación de edición en apps móviles y análisis de cómo cada ajuste contribuye al tono emocional de la serie.\nRelato crítico del proceso creativo: elección temática, técnica aplicada, emociones provocadas, dificultades y hallazgos.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Lenguaje corporal en la danza y expresión teatral",
+    "objetivos": "Percibe su conciencia corporal y habilidades expresivas a través de la práctica escénica y dancística, integrando técnicas interpretativas y elementos del lenguaje corporal como herramienta de comunicación personal y colectiva.\nValora el arte escénico y la danza como espacios de bienestar emocional e identidad cultural, incorporando referentes simbólicos y ceremoniales en sus creaciones para enriquecer su conexión consigo mismo y con su comunidad.",
+    "temas": [
+     {
+      "tema": "Técnica y composición corporal",
+      "conceptual": "Fraseo, energía, espacio, tiempo.\nTécnicas de expresión vocal.\nTécnicas de expresión corporal.\nCaracterización.",
+      "procedimental": "Exploración de los elementos compositivos de improvisación y secuencias coreográficas.\nAplicación de técnicas vocales y corporales como medios de expresión escénica.\nCaracterización y construcción de personajes a través del análisis físico, emocional y gestual, enfocado en narrativas variadas.",
+      "actitudinal": "Valoración del cuerpo como herramienta de comunicación y narración.\nRespeto por la diversidad expresiva.",
+      "indicadores": "Emplea elementos del lenguaje corporal en composiciones físicas estructuradas.\nAplica técnicas vocales adecuadas a la intención escénica, modulando tono, ritmo y proyección.\nConstruye una caracterización coherente en función de un personaje o emoción, integrando voz, gesto y movimiento.\nParticipa activamente en ejercicios grupales.",
+      "actividades": "Secuencia corporal consciente con acompañamiento musical.\nEjercicio de expresión vocal.\nLaboratorio de caracterización de personaje.\nIntervención performática grupal.\nRegistro del proceso personal (dibujos, palabras, mapas del cuerpo) que expresen vivencias y aprendizajes.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Danza como narrativa cultural",
+      "conceptual": "Danzas ceremoniales, interpretación simbólica e identidad.\nVestuarios según el tipo de danza.\nTipos de danzas étnicas: negroides o indígenas.\nTipos de danza: moderna y tradicional.\nBailes latinoamericanos:\nBachata, Merengue, Salsa, Soca y calipso.",
+      "procedimental": "Confección de un esquema visual con las características y conceptos clave de la danza.\nExposición de un cuadro comparativo de danzas indígenas y negroides.\nRepresentación corporal de danzas latinoamericanas y étnicas.",
+      "actitudinal": "Valoración de la danza como práctica de bienestar emocional y construcción comunitaria, fomentando el respeto por la diversidad cultural y los rituales dancísticos.",
+      "indicadores": "Identifica y describe los elementos simbólicos de los diferentes tipos de danza cultural.\nExpone las diferencias y similitudes de las danzas negroides e indígenas.\nEjecuta secuencias corporales utilizando técnicas representativas de danzas tradicionales y latinoamericanas.",
+      "actividades": "Esquema Visual ilustrado.\nExposición sobre diferencias y similitudes de las danzas negroides e indígenas.\nPresenta danzas negroides e indígenas con vestuarios creativos y de fantasía.\nPresenta secuencias grupales con bailes latinoamericanos.\nActividad oral o escrita donde se analiza cómo diferentes tipos de danza promueven la conexión comunitaria y emocional.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "El Teatro",
+      "conceptual": "Concepto e importancia.\nTipos:\nTeatro clásico.\nTeatro dramático, de comedia, de tragedia y musical.\nTeatro infantil, de títeres, mímico y pedagógico.\nTeatro de inmersión, del absurdo, experimental y físico.\nTeatro callejero, comunitario, documental y contemporáneo.",
+      "procedimental": "Investigación del concepto e importancia del teatro a través de los tiempos.\nPresentación de una línea del tiempo sobre la historia y evolución del teatro.\nRealiza un cuadro comparativo sobre los tipos de teatro.",
+      "actitudinal": "Valoración del teatro como recurso de aprendizaje y desarrollo del ser humano.\nReconoce la importancia del teatro en la formación integral como estudiante y sus beneficios en el desarrollo de las habilidades de expresión y comunicación.",
+      "indicadores": "Comparte experiencias y conocimientos sobre el teatro en plenaria a partir del concepto y la importancia.\nInterpreta personajes de obras clásicas con claridad en la voz y coherencia en la gestualidad, evidenciando comprensión del estilo teatral.\nColabora en la creación de una obra comunitaria transmitiendo un mensaje social claro y demostrando compromiso con su entorno.",
+      "actividades": "Expone en foro el concepto y la importancia del teatro.\nPresenta la línea del tiempo sobre la evolución del teatro.\nLee y representa fragmentos de obras clásicas.\nCrea y dramatiza diálogos breves con situaciones ilógicas.\nOrganiza una representación colectiva sobre una problemática social local (ejemplo: cuidado ambiental, identidad cultural), integrando elementos visuales y corporales.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Lenguaje teatral y dramaturgia del cuerpo",
+      "conceptual": "Subtexto, conflicto, escena.\nTécnicas teatrales.\nEscenografía y maquillaje.\nObras representativas de dramaturgos extranjeros: Romeo y Julieta de Shakespeare, La Casa de Bernarda Alba de Federico García Lorca, El diario de Ana Frank de Frances Goodrich y Albert Hackett.",
+      "procedimental": "Comprensión del lenguaje teatral como medio expresivo y narrativo, reconociendo conceptos básicos y su presencia en obras clásicas representativas.\nConstrucción de escenas teatrales originales mediante la escritura colectiva de guiones breves que integren conflicto, subtexto y caracterización corporal.",
+      "actitudinal": "Apreciación del teatro como canal de expresión personal y colectiva con respeto, la empatía y la reflexión crítica.",
+      "indicadores": "Participa activamente en procesos creativos escénicos de escenografía y maquillaje.\nPresenta fragmentos de obra teatral de dramaturgos extranjeros.",
+      "actividades": "Caracterización de un personaje.\nAnteproyecto de obra teatral: bocetos de escenario, vestuarios y guion.\nMuestra teatral de dramaturgos extranjeros.\nDocumenta su presentación con un collage de fotos del proceso o una bitácora.",
+      "obj": [
+       0
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Ciencias Naturales Integradas",
+  "grado": "11°",
+  "horas": "3",
+  "bachiller": "",
+  "programa": "Ciencias Naturales Integradas 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Conocimiento e interacción con el mundo físico",
+   "Tratamiento de la información y competencia digital",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Método científico y mediciones",
+    "objetivos": "Aplica el método científico de forma eficaz para la resolución de problemas del entorno y se apoya en la IA para mejorar su desarrollo.\nUtiliza programas estadísticos como una herramienta que le permite representar números enteros y decimales al recolectar e interpretar datos.\nRepresenta en forma gráfica un conjunto de datos producto de las mediciones y utiliza las TIC para su elaboración.",
+    "temas": [
+     {
+      "tema": "El Método Científico y Mediciones",
+      "conceptual": "Método Científico.\nRecolección e interpretación de datos.\nConfección de informes.\nNotación Científica.",
+      "procedimental": "Aplicación de los pasos del método científico para la resolución de problemas cotidianos.\nRecolección de datos de su entorno aplicando los criterios de notación científica y estadísticas para interpretarlos.\nRedacción de informes científicos, con base en las mediciones obtenidas durante la recolección de datos.\nCreación de cartel digital mediante el uso de herramientas de inteligencia artificial con la información de los informes elaborados.",
+      "actitudinal": "Maneja y aplica los pasos del método científico para resolver problemas cotidianos de su entorno.\nDemuestra interés por la aplicación de criterios de notación científica y la estadística.",
+      "indicadores": "Aplica la metodología científica para resolver problemas que identifican en su entorno.\nDemuestra interés en la aplicación del método científico y la estadística.\nAplica la notación científica para representar números grandes y pequeños.",
+      "actividades": "Diseña proyectos de investigación donde aplica los pasos del método científico y se apoya en modelos de IA para predecir patrones de datos.\nRealiza taller sobre notación científica y la forma de representarla.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Estadística",
+      "conceptual": "Valor Promedio.\nModa.\nMediana.",
+      "procedimental": "Aplicación del valor promedio (media aritmética) a partir de conjuntos de datos obtenidos de situaciones reales o simuladas, aplicando los pasos del procedimiento de forma organizada.\nIdentificación del valor de la moda en conjuntos de datos, interpretando su significado en contextos sociales, escolares o familiares.\nIdentificación de los datos cuantitativos para calcular la mediana y analiza su utilidad como medida representativa en situaciones prácticas.",
+      "actitudinal": "Valora la importancia del uso del valor promedio como herramienta para tomar decisiones justas y equitativas en situaciones cotidianas.\nManifiesta el uso de la moda como representación de las preferencias o necesidades más frecuentes de un grupo.\nReconoce el valor de la mediana como medida que equilibra y representa adecuadamente una población, fomentando el pensamiento crítico y el respeto hacia los distintos niveles de desempeño o condiciones dentro de un grupo.",
+      "indicadores": "Calcula e interpreta el valor promedio, la moda y la mediana en conjuntos de datos obtenidos de situaciones reales, explicando la utilidad de cada medida de tendencia central según el contexto del problema.\nAnaliza y compara resultados estadísticos utilizando promedio, moda y mediana, determinando cuál medida representa mejor la información en diferentes escenarios y justificando su elección con argumentos matemáticos claros.\nExplica las medidas de tendencia central con la ayuda de programas estadísticos.",
+      "actividades": "Utiliza programas estadísticos como Microsoft Excel, Geogebra, SPSS u otros mecanismos de IA para analizar los datos recolectados.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Control de variables y gráficos",
+      "conceptual": "Tipos de gráficos.\nLineales.\nEstablecimiento de las pendientes.\nFunción lineal.\nBarras.\nCirculares.",
+      "procedimental": "Elaboración de gráficos a partir de datos recolectados en mediciones o base de datos digitales.\nAnálisis y descripción de las representaciones gráficas elaboradas con los datos de los resultados obtenidos de las mediciones.",
+      "actitudinal": "Muestra interés en la interpretación de datos mediante el uso de gráficos.\nPresta atención al análisis de gráficos para la comprensión de datos.",
+      "indicadores": "Emplea diferentes tipos de gráficos para representar datos.\nRelaciona la función lineal para explicar el comportamiento y la relación entre variables de estudio.",
+      "actividades": "Conforma talleres con la ayuda de IA para crear figuras sobre tipos de gráficos y visualizar los datos esperados de forma precisa y lógica.\nEstudios de casos sobre investigación en el aula.\nInterpretación de gráficos de barras y circulares en estudios de casos.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Los seres vivos y sus funciones",
+    "objetivos": "Diferencia las principales características de los tipos de reproducción en los organismos.\nReflexiona acerca de la importancia de la reproducción como mecanismo de continuidad de las especies.\nReconoce los principios, procedimientos y aplicaciones éticas de la fecundación in vitro y la inseminación artificial como técnicas de reproducción asistida, valorando su contribución a la salud reproductiva y a la calidad de vida de las personas.",
+    "temas": [
+     {
+      "tema": "Reproducción asexual y sexual",
+      "conceptual": "Asexual.\nOrganismos unicelulares.\nOrganismos pluricelulares.\nSexual.",
+      "procedimental": "Distinción de los tipos de reproducción en los organismos vivos.\nClasificación de organismos que se reproducen de forma asexual y sexual.",
+      "actitudinal": "Valoración de la reproducción como mecanismo de continuidad de las especies.",
+      "indicadores": "Diferencia los tipos de reproducción asexual y sexual de los organismos por sus características.",
+      "actividades": "Elabora un cuadro comparativo de los tipos de reproducción sexual y asexual.\nConfecciona carteles (mamparas y/o cartulinas) de organismos que se reproducen en forma asexual y sexual.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Tipos especiales de reproducción",
+      "conceptual": "Poliembrionía.\nFecundación in vitro.\nInseminación artificial.",
+      "procedimental": "Análisis de las características de los tipos especiales de reproducción.\nAnaliza el fenómeno de la poliembrionía mediante casos reales o simulados, valorando su impacto en la dinámica familiar, social y emocional de quienes experimentan embarazos múltiples. Puede usar la IA para simulaciones.\nAnaliza el proceso de la fecundación in vitro mediante esquemas, diagramas o textos informativos, identificando sus etapas, implicaciones científicas y aplicaciones médicas.\nAnaliza el procedimiento de la inseminación artificial con otros métodos de reproducción asistida, destacando sus usos, ventajas y limitaciones en el contexto humano.",
+      "actitudinal": "Reflexión acerca de la aplicación de los tipos especiales de reproducción.",
+      "indicadores": "Recopila información de las características de los tipos especiales de reproducción.",
+      "actividades": "Investiga los tipos especiales de reproducción y elabora una presentación digital (PowerPoint, Canva u otra herramienta) que incluya: definición de cada tipo, ejemplos de organismos donde se presentan e imágenes o esquemas ilustrativos.\nRealiza talleres de sensibilización sobre dinámica familiar, social y emocional acerca de los resultados de la poliembrionía, la fecundación in vitro y la inseminación artificial.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Los seres vivos y su ambiente",
+    "objetivos": "Explica las características de los laboratorios de cultivo, invernaderos y sistemas de riego y sus beneficios en la agricultura y la investigación científica.\nToma conciencia del uso de los invernaderos, los sistemas de riego y sus beneficios para la población encaminados al control del clima y aumento de la productividad.\nValora la importancia de la educación ambiental para promover la conciencia y la acción sobre los problemas ambientales que enfrenta nuestro planeta.",
+    "temas": [
+     {
+      "tema": "Biotecnología",
+      "conceptual": "Concepto.\nAplicaciones.\nOrganismos genéticamente modificados (OGM).\nClonación.\nADN recombinante.\nCRISPR.",
+      "procedimental": "Diseño de una línea de tiempo de los principales aportes de la biotecnología en la salud, agricultura y el ambiente.\nAnaliza el uso de organismos genéticamente modificados (OGM) y sus implicaciones (clonación, ADN recombinante, CRISPR, etc.).",
+      "actitudinal": "Toma conciencia de los beneficios y riesgos de la biotecnología en los distintos campos.\nSensibilización por las ventajas y desventajas en el uso de organismos genéticamente modificados (OGM), dentro de las diferentes áreas de aplicación de esta técnica.",
+      "indicadores": "Establece las consecuencias del uso de la biotecnología y sus aplicaciones.\nDescribe las características de los organismos genéticamente modificados.\nExplica los efectos positivos y negativos de la clonación y la aplicación de la biotecnología.",
+      "actividades": "Prepara y expone en formato digital o visual (cartulina, mampara u otros) sobre las aplicaciones de la biotecnología.\nElabora una línea de tiempo referentes a la clonación y organismos genéticamente modificados.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Laboratorios de cultivo, invernaderos y sistemas de riego",
+      "conceptual": "Laboratorio de cultivo de especies.\nInvernaderos.\nSistemas de riego.",
+      "procedimental": "Diferenciación de las técnicas de aplicación en los laboratorios de cultivo de especies.\nIdentificación de las ventajas y desventajas de los invernaderos (uso y aplicación).\nAplicación de sistemas de riego de acuerdo al entorno en que se encuentra.",
+      "actitudinal": "Se interesa en la aplicación de técnicas de cultivos de especies.\nToma conciencia acerca del uso de los invernaderos y sistemas de riego y su impacto en el ambiente.",
+      "indicadores": "Identifica las mejores técnicas de cultivo en el laboratorio para los productos alimenticios tradicionales y no tradicionales.\nAnaliza el impacto del uso de invernaderos y sistemas de riego como técnicas de cultivo frente a los impactos ambientales.",
+      "actividades": "Investiga las principales características de las técnicas aplicadas en los laboratorios de cultivo de especies.\nElabora maquetas sobre invernaderos y sistemas de riego considerando ventajas y desventajas en el medio.\nConfecciona un cuadro de positivo, negativo e interesante (PNI) sobre los invernaderos y sistemas de riego.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Educación ambiental",
+      "conceptual": "Concepto de educación ambiental.\nTipos.\nFormal.\nNo formal.\nRecursos naturales de Panamá y su relación con el desarrollo sostenible.\nAgua.\nBosques.\nSuelos.\nBiodiversidad.\nProblemas ambientales locales y globales.\nPrincipales problemas ambientales en Panamá:\nDeforestación.\nContaminación del agua.\nPérdida de biodiversidad.\nManejo inadecuado de residuos sólidos.\nDerechos y deberes ciudadanos frente a la protección del ambiente según la legislación panameña (Ley 41 General de Ambiente y sus modificaciones de 2015, entre otras).\nRol de la comunidad educativa en la conservación del ambiente y su sostenibilidad.\nParticipación activa.\nReciclaje y gestión de residuos.\nReforestación y recuperación de espacios verdes.\nUso responsable de los recursos naturales.",
+      "procedimental": "Analiza el concepto de educación ambiental como un proceso formativo, identificando su aplicación en la comprensión y búsqueda de soluciones a problemas ambientales que afectan su entorno local y global.\nIndaga los principales problemas ambientales que enfrenta Panamá, relacionándolos con los derechos y deberes ciudadanos establecidos en la legislación ambiental, proponiendo acciones concretas de protección y conservación del entorno.\nParticipación en acciones de conservación ambiental dentro del entorno escolar y comunitario, como el reciclaje, la reforestación y el uso responsable de los recursos, demostrando compromiso con la protección del ambiente.",
+      "actitudinal": "Valoración de la educación ambiental como un proceso formativo que permite desarrollar conciencia crítica, compromiso y responsabilidad en la búsqueda de soluciones a los problemas ambientales que afectan su entorno local y global.\nDisposición de una actitud crítica y proactiva frente a los problemas ambientales que enfrenta Panamá, respetando la legislación ambiental y promoviendo acciones individuales y colectivas para la conservación del entorno.\nParticipación con responsabilidad, creatividad y sentido emprendedor en actividades de conservación ambiental como el reciclaje, la reforestación y el uso responsable de los recursos, promoviendo iniciativas sostenibles dentro del entorno escolar y comunitario.",
+      "indicadores": "Valora la importancia de la educación ambiental en el desarrollo sostenible para lograr cambios de comportamiento y soluciones innovadoras.\nIdentifica problemas ambientales en Panamá y las leyes que amparan los problemas ambientales.",
+      "actividades": "Realiza giras de campo para identificar problemas ambientales locales y socializa en actividades como ferias científicas y exposiciones comunitarias, orientadas a la concienciación de las comunidades.\nGenera campañas de limpieza de playas, jornadas de reciclaje, siembra de árboles, entre otras donde se integre a la comunidad educativa para fortalecer la conciencia de la importancia del ambiente sano.\nOrganiza foros acerca de legislación ambiental, para discutir las leyes que protegen el ambiente en Panamá.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 4. Aspectos generales de la química",
+    "objetivos": "Distingue las principales propiedades físicas y químicas de la materia para interpretar fenómenos naturales mediante actividades experimentales o simuladas con recursos digitales o físicos disponibles en el entorno educativo.\nDescribe los principales cambios físicos y químicos que experimenta la materia para comunicar sus observaciones de forma clara, usando recursos visuales, tecnológicos y del entorno.\nAnaliza la funcionalidad de las leyes que rigen la conservación de la materia y la energía para interpretar, comprender y resolver fenómenos del entorno en situaciones reales o simuladas.",
+    "temas": [
+     {
+      "tema": "Propiedades de la Materia",
+      "conceptual": "Propiedades físicas.\nEstados de la materia (Teoría Cinética Molecular).",
+      "procedimental": "Identificación de las propiedades físicas y los cambios de estados de la materia.",
+      "actitudinal": "Interés por interpretar los fenómenos de la naturaleza en función de las propiedades y cambios de la materia.",
+      "indicadores": "Identifica las principales propiedades físicas de la materia para entender el comportamiento de los objetos.\nDiferencia los estados de la materia según la Teoría Cinética Molecular, para el desarrollo de tecnologías y productos que mejoran nuestra calidad de vida.",
+      "actividades": "Realiza experiencias de laboratorio donde identifique las propiedades físicas de la materia.\nConfecciona un cuadro comparativo sobre los estados de la materia.\nUtiliza simuladores (PHET) para modelar el comportamiento de las partículas en diferentes estados de la materia.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Cambios de la Materia",
+      "conceptual": "Físicos.\nQuímicos.",
+      "procedimental": "Distinción de los cambios físicos y químicos de la materia.",
+      "actitudinal": "Curiosidad por explorar los fenómenos naturales para distinguir los cambios físicos y químicos que ocurren en la materia.",
+      "indicadores": "Distingue los cambios de la materia con ayuda de experimentos propuestos en el aula de clase.",
+      "actividades": "Realiza actividades prácticas y de investigación, con la ayuda de simuladores o juegos de roles donde el estudiante pueda discutir en grupo sobre aplicaciones prácticas de los cambios de la materia en la vida cotidiana.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Leyes que rigen la conservación de la materia y la energía",
+      "conceptual": "Ley de la Conservación de la Materia.\nLey de la Conservación de la Energía.",
+      "procedimental": "Demostración de la funcionalidad de las leyes que rigen la materia y la energía.",
+      "actitudinal": "Aceptación de la funcionalidad de las leyes de la materia y la energía.",
+      "indicadores": "Comprende las leyes que rigen la conservación de la materia y la energía que son fundamentales para entender el comportamiento de los sistemas físicos y químicos.",
+      "actividades": "Realiza experimentos donde se compruebe la conservación de la materia y la energía, reforzado con investigaciones y con la utilización de programas que lleven al estudiante a comprender y aplicar estas leyes en diferentes contextos.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 5. Salud, tecnología y sociedad",
+    "objetivos": "Reconoce los diferentes tipos de drogas según la legalidad y efectos en el organismo.\nToma conciencia de la prevención del uso de las drogas en los jóvenes y el daño que puede causar en su desarrollo físico y mental.\nEstablece hábitos saludables para mejorar la salud física, mental, reducir el estrés y las relaciones interpersonales en nuestro diario vivir.",
+    "temas": [
+     {
+      "tema": "Las Drogas",
+      "conceptual": "Concepto.\nClasificación.\nPor legalidad.\nPor efectos.\nPrevención.",
+      "procedimental": "Comprensión del concepto droga.\nClasificación de las diferentes drogas según su tipo, legalidad y efecto.\nPrevención mediante actividades que promuevan valores y estilos de vida saludables, para reducir el impacto del uso de drogas.",
+      "actitudinal": "Conciencia por la prevención del uso de las drogas.\nReflexión de las consecuencias del consumo de drogas y de sus impactos en la salud, así como en las relaciones personales.",
+      "indicadores": "Discrimina las diferencias entre las drogas según su legalidad y efectos producidos al organismo.\nEjecuta actividades de prevención del uso de las drogas.",
+      "actividades": "Investiga y confecciona un álbum sobre las clases de drogas según su legalidad y según sus efectos.\nParticipa en conversatorio acerca de las drogas legales y no legales.\nConfecciona carteles, mamparas, cartulinas y panfletos con mensajes, para la prevención del uso de drogas.\nOrganiza campañas de prevención del uso de las drogas en el ambiente áulico, del centro educativo o de la comunidad.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Estilos de vida saludable",
+      "conceptual": "Actividad física.\nDescanso y sueño.\nGestión del estrés.",
+      "procedimental": "Creación de rutinas diarias de ejercicios físicos, técnicas de relajación, de sueño y otras técnicas para reducir el estrés.",
+      "actitudinal": "Concienciación sobre el uso de dispositivos digitales o metodológicos para apoyar las prácticas de estilos de vida saludable.",
+      "indicadores": "Elabora y practica rutinas diarias que promuevan un mejor estilo de vida más saludable.",
+      "actividades": "Utiliza aplicaciones móviles que le ayuden a cuidar su salud y bienestar como Google Fit, Sleep Cycle, Headspace entre muchas otras.",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "Salud mental",
+      "conceptual": "Bienestar emocional.\nRelaciones interpersonales.",
+      "procedimental": "Formulación de grupos donde se realicen proyectos y dinámicas para fortalecer bienestar emocional y prácticas de relaciones interpersonales.",
+      "actitudinal": "Resiliencia ante situaciones difíciles o cambios emocionales.\nSensibilización dirigida a la mejora de relaciones interpersonales con familiares, amigos, compañeros de escuela.",
+      "indicadores": "Confecciona estrategias para mejorar el bienestar emocional y las relaciones interpersonales.",
+      "actividades": "Elabora talleres o debates enfocados en la práctica de inteligencia emocional, cultivo de la gratitud, prácticas de meditación para aumentar el bienestar emocional.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Matemática",
+  "grado": "11°",
+  "horas": "",
+  "bachiller": "Ciencias",
+  "programa": "Matemática 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Razonamiento lógico-matemático",
+   "Tratamiento de la información y competencia digital",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Trigonometría",
+    "objetivos": "Utiliza la forma trigonométrica o polar de los números complejos para resolver problemas, aplicando conceptos trigonométricos.\nResuelve triángulos oblicuángulos mediante la aplicación de las leyes, interpretando situaciones geométricas del entorno.\nDemuestra identidades trigonométricas mediante el uso de transformaciones algebraicas y las propiedades de las funciones trigonométricas, fortaleciendo el pensamiento lógico y la argumentación matemática.\nAplica las fórmulas de ángulos compuestos en situaciones geométricas para resolver problemas que involucren relaciones trigonométricas.\nResuelve ecuaciones trigonométricas aplicando identidades y analiza sus soluciones en contextos matemáticos.",
+    "temas": [
+     {
+      "tema": "Aplicaciones de la trigonometría",
+      "conceptual": "Forma trigonométrica o polar de un número complejo.",
+      "procedimental": "Conversión de un número complejo de forma binómica o rectangular a la forma polar.",
+      "actitudinal": "Seguridad para convertir un número complejo de forma binómica a forma polar.",
+      "indicadores": "Determina el módulo y argumento de un número complejo a partir de su forma rectangular.\nConvierte con precisión números complejos de su forma rectangular a su forma polar.",
+      "actividades": "Transforma números complejos de su forma rectangular a trigonométrica, en equipos de trabajo.",
+      "obj": [
+       0,
+       3,
+       4
+      ]
+     },
+     {
+      "tema": "Triángulos oblicuángulos",
+      "conceptual": "Ley del seno.\nLey del coseno.\nTeorema de la altura.",
+      "procedimental": "Representación gráfica del triángulo oblicuángulo y sus elementos.\nAplicación de las leyes del seno, coseno y el teorema de altura para la resolución de triángulos oblicuángulos.",
+      "actitudinal": "Conciencia de la importancia de los elementos de un triángulo oblicuángulo.\nConfianza para aplicar las leyes del seno, coseno y teorema de altura para la resolución de triángulos oblicuángulos.",
+      "indicadores": "Resuelve situaciones reales sobre triángulos oblicuángulos y discute el proceso utilizado.",
+      "actividades": "Desarrolla ejercicios de aplicación de triángulos oblicuángulos utilizando la ley del seno y coseno.\nConstruye un clinómetro o sextante para la solución de problemas de altura dentro del colegio.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Identidades trigonométricas",
+      "conceptual": "Concepto.\nTipos de identidades.\nRecíprocas.\nPor cociente.\nPitagóricas.\nÁngulos compuestos.\nEl doble del ángulo.\nLa mitad del ángulo.\nSuma y resta de ángulos.",
+      "procedimental": "Deducción de las identidades trigonométricas fundamentales a partir de las razones trigonométricas.\nDemostración de identidades trigonométricas, aplicando identidades recíprocas, por cociente y/o pitagóricas.\nVerificación de identidades de ángulos compuestos de seno, coseno y tangente.",
+      "actitudinal": "Valoración de los errores y obstáculos para resolver identidades trigonométricas a fin de lograr confianza y validación de resultados.\nArgumentación de las demostraciones de identidades trigonométricas.\nVerificación de resultados obtenidos entre pares en la solución de identidades trigonométricas de ángulos compuestos.",
+      "indicadores": "Deduce las identidades trigonométricas fundamentales, aplicando razones trigonométricas, con precisión.\nDemuestra identidades trigonométricas aplicando procesos algebraicos.\nDetermina la solución de ejercicios, utilizando las identidades de ángulos compuestos, ángulos especiales y ángulos cuadrantes, mostrando actitud crítica.",
+      "actividades": "Elabora un hexágono trigonométrico para deducir las identidades trigonométricas en recíprocas, cocientes y pitagóricas.\nEn grupos colaborativos, realiza demostraciones aplicando las identidades fundamentales, recíprocas, cocientes y pitagóricas.\nRealiza demostraciones aplicando las identidades de ángulos compuestos, de manera individual.",
+      "obj": [
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "tema": "Ecuaciones trigonométricas",
+      "conceptual": "Concepto.\nTipos de ecuaciones.\nElemental.\nUna función trigonométrica.\nNo elemental.\nDos o más funciones trigonométricas.\nSolución.\nLineal.\nCuadrática.",
+      "procedimental": "Clasificación de las ecuaciones trigonométricas.\nAplicación de las propiedades trigonométricas en la solución de ecuaciones lineales y cuadráticas.",
+      "actitudinal": "Muestra interés por resolver las ecuaciones trigonométricas aplicando sus propiedades.",
+      "indicadores": "Identifica los diferentes tipos de ecuaciones trigonométricas, a partir de sus características.\nResuelve ecuaciones trigonométricas, aplicando los algoritmos de la resolución de ecuaciones elementales y no elementales.\nDetermina la solución de una ecuación trigonométrica lineal o cuadrática aplicando productos notables, factorización e identidades trigonométricas.",
+      "actividades": "Resuelve ecuaciones trigonométricas elementales y no elementales en equipos de trabajo.\nResuelve ecuaciones trigonométricas lineales y cuadráticas en el aula de clase, aplicando identidades trigonométricas, productos notables y factorización, en equipos de trabajo.\nDesarrolla asignaciones prácticas en casa para reforzar lo aprendido y aclara dudas al resolver en el tablero.",
+      "obj": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Geometría analítica",
+    "objetivos": "Aplica procedimientos algebraicos y geométricos para resolver problemas de la ecuación de la recta.\nDeduce las ecuaciones y elementos de las cónicas, utilizando su representación gráfica para comprender su comportamiento en el plano cartesiano.\nConstruye la gráfica de las cónicas, determinando sus elementos a partir de la ecuación general.\nUtiliza herramientas tecnológicas para modelar gráficamente la recta y las cónicas.",
+    "temas": [
+     {
+      "tema": "La recta",
+      "conceptual": "Concepto.\nFórmulas de la recta.\nPendiente.\nDistancia entre dos puntos.\nDistancia de un punto a una recta.\nPunto medio.\nPunto de razón.\nFormas de la ecuación de la recta.\nForma general.\nPendiente y ordenada en el origen.\nRectas paralelas y perpendiculares.\nPunto pendiente.\nForma normal.\nGráficas.",
+      "procedimental": "Resolución de ejercicios utilizando las fórmulas de la recta.\nDeterminación de las diferentes formas de la ecuación de la recta según las condiciones dadas.\nIdentificación de la pendiente en las rectas paralelas y perpendiculares.\nRepresentación gráfica de problemas del entorno utilizando la recta.",
+      "actitudinal": "Confianza para utilizar fórmulas de la recta.\nInterés por resolver ejercicios utilizando las fórmulas de la ecuación de la recta.\nOrden en la elaboración de la gráfica de la línea recta.",
+      "indicadores": "Determina la pendiente y la distancia entre dos puntos en el plano cartesiano.\nCalcula el punto medio y la distancia de un punto a una recta en situaciones geométricas.\nEncuentra la ecuación de la recta a partir de los datos dados y verifica su representación gráfica.",
+      "actividades": "Participa de un conversatorio sobre el origen y aplicación de la geometría analítica.\nResuelve un taller grupal con ejercicios que involucren fórmulas de la recta.\nDetermina individualmente la ecuación de la recta en cualquiera de sus formas.\nUtiliza herramientas tecnológicas como GeoGebra y otras aplicaciones para representar las diferentes formas de la recta.\nAplica los conceptos de distancia, punto medio y punto de razón en la resolución de situaciones reales, graficando y clasificando los polígonos según sus lados, trazando medianas y determinando el punto de razón de cada lado como parte de la asignación propuesta.",
+      "obj": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Las secciones cónicas",
+      "conceptual": "Concepto.\nClasificación:\nCircunferencia.\nParábola.\nElipse.\nHipérbola.\nElementos, según la cónica.\nFoco.\nDirectriz.\nLado recto.\nEje de simetría.\nEje mayor.\nEje menor.\nVértice.\nCentro.\nExcentricidad.\nForma de la ecuación canónica y ecuación general.\nGráficas.",
+      "procedimental": "Determinación de los elementos de las cónicas a partir de su ecuación.\nDeducción de la ecuación ordinaria y general de cada una de las cónicas, conociendo algunos de sus elementos.\nConstrucción gráfica de las cónicas.\nResolución de situaciones reales que involucren las cónicas.",
+      "actitudinal": "Confianza para determinar los elementos de las cónicas a partir de su ecuación o viceversa.\nCompromiso en la construcción de las gráficas de las cónicas.\nDemostración de seguridad al resolver ejercicios con las cónicas.\nPerseverancia ante las dificultades encontradas en la resolución de ejercicios de aplicación de las cónicas.\nDisposición para aplicar conceptos geométricos en la comprensión y cuidado del entorno natural.",
+      "indicadores": "Diferencia entre las distintas cónicas a partir de su definición, su ecuación general y elementos.\nDetermina la ecuación de las cónicas, conociendo algunos de sus elementos.\nUbica en el plano cartesiano los elementos de cada cónica.\nResuelve problemas que involucren situaciones cotidianas aplicando las cónicas.",
+      "actividades": "Construye una superficie cónica de revolución para demostrar las cónicas de manera colaborativa.\nElabora un cuadro comparativo de las cónicas con nombre, formas de ecuación, elementos y la representación gráfica.\nDetermina los elementos de cada una de las cónicas conociendo su ecuación y viceversa, en un taller colaborativo.\nUtiliza programas libres que permitan variar los parámetros en cada una de las cónicas para visualizar y analizar el comportamiento de la gráfica.\nElabora, en equipo, un proyecto educativo en el que se solicita que investiguen dónde aparecen las cónicas en la naturaleza o en tecnologías sostenibles.",
+      "obj": [
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Álgebra",
+    "objetivos": "Aplica operaciones básicas con matrices en la resolución de problemas contextualizados.\nResuelve sistemas de ecuaciones lineales utilizando matrices y determinantes.",
+    "temas": [
+     {
+      "tema": "Matrices y operaciones con matrices",
+      "conceptual": "Concepto y dimensión de matrices.\nTipos de matrices.\nMatriz fila.\nMatriz columna.\nMatriz nula.\nMatriz ortogonal.\nMatriz invertible.\nMatriz simétrica.\nMatriz triangular.\nMatriz cuadrada.\nMatriz traspuesta.\nOperaciones con matrices.\nSuma.\nResta.\nMultiplicación.\nProducto de una matriz por un escalar.\nInversa.",
+      "procedimental": "Identificación de los tipos de matrices.\nResolución de ejercicios aplicando las operaciones con matrices.",
+      "actitudinal": "Confianza para identificar los tipos de matrices según sus dimensiones.\nInterés por resolver operaciones con matrices.",
+      "indicadores": "Identifica los tipos de matrices, según sus características.\nResuelve operaciones con matrices aplicando sus propiedades.",
+      "actividades": "Elabora un diagrama con los tipos de matrices.\nResuelve ejercicios de operaciones con matrices.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Determinantes y sistemas de ecuaciones",
+      "conceptual": "Determinante de orden 3×3.\nDefinición.\nPropiedades.\nAlgoritmos.\nSistemas de ecuaciones de primer grado con tres incógnitas.\nEscalonamiento de Gauss-Jordan.\nDeterminantes.\nSarrus.\nCramer.",
+      "procedimental": "Aplicación de las propiedades del determinante de orden 3×3.\nResolución de sistemas de ecuaciones utilizando matrices y determinantes.",
+      "actitudinal": "Participación colaborativa en la solución de sistemas de ecuaciones.",
+      "indicadores": "Identifica los elementos de un determinante.\nResuelve problemas aplicando determinantes.\nAplica con precisión el escalonamiento de Gauss-Jordan para resolver una matriz.",
+      "actividades": "Participa en una lluvia de ideas sobre la interpretación de un sistema de ecuaciones a su forma matricial y según su dimensión.\nRepresenta un sistema de ecuaciones en su forma rectangular y aplica el método apropiado, en equipos colaborativos.\nBusca información sobre la aplicación de los sistemas de ecuaciones para resolver situaciones reales.",
+      "obj": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Física",
+  "grado": "11°",
+  "horas": "5",
+  "bachiller": "Ciencias",
+  "programa": "Física 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Conocimiento e interacción con el mundo físico",
+   "Razonamiento lógico-matemático",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Fuerza e interacción: causas del cambio en el movimiento",
+    "objetivos": "Identifica las interacciones presentes en fenómenos naturales, mediante el análisis de situaciones reales y experimentales, para determinar las fuerzas que actúan sobre los cuerpos.\nAplica las leyes de Newton en el análisis causal de los cambios de movimiento, estableciendo las relaciones entre fuerza y movimiento, con el fin de comprender su relevancia en la vida diaria.\nExplica la rotación de los cuerpos rígidos sometidos a fuerzas coplanares y constantes, empleando modelos gráficos, matemáticos o experimentales, para interpretar y predecir su comportamiento dinámico.\nReconoce la importancia de la mecánica newtoniana en el desarrollo científico y tecnológico, analizando ejemplos de su aplicación en la vida diaria, para valorar su aporte en la mejora de la calidad de vida.",
+    "temas": [
+     {
+      "tema": "Conceptos fundamentales",
+      "conceptual": "Inercia.\nFuerza.\nFuerzas fundamentales y no fundamentales.",
+      "procedimental": "Identificación y representación de las fuerzas que actúan sobre masas puntuales.",
+      "actitudinal": "Valoración del trabajo experimental como medio para comprender los principios del movimiento y la interacción entre fuerzas.",
+      "indicadores": "Identifica las fuerzas que intervienen en fenómenos naturales y experimentales representándolas mediante la elaboración de diagramas de cuerpo libre.",
+      "actividades": "Realiza una comparación de distintas fuentes para presentar un resumen gráfico de la evolución histórica del concepto de movimiento hasta Newton.\nElabora diagramas de cuerpo libre de situaciones reales, presentando un póster o maqueta manual o digital.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Leyes del movimiento de Newton",
+      "conceptual": "Primera ley de Newton (Ley de la inercia).\nSegunda ley de Newton (Dinámica de una partícula).\nTercera ley de Newton (Acción y reacción).",
+      "procedimental": "Comprobación experimental del equilibrio de traslación de una masa puntual.\nDeducción experimental de la relación entre la aceleración y la fuerza aplicada a una masa puntual.\nDemostración del principio de acción y reacción mediante experiencias prácticas.",
+      "actitudinal": "Interés por el uso de modelos físicos, gráficos y tecnológicos para interpretar fenómenos mecánicos en distintos contextos.",
+      "indicadores": "Aplica las leyes de Newton para analizar situaciones de equilibrio y movimiento, mediante diagramas de cuerpo libre y resolución fundamentada de problemas.\nVerifica experimentalmente las leyes del movimiento, analizando la relación entre fuerza, masa y aceleración a partir de datos y representaciones gráficas.\nIntegra modelo teórico y evidencia experimental para explicar con rigor científico fenómenos asociados a fuerza e interacciones.",
+      "actividades": "Elabora un informe manual o digital de experiencias reales o simuladas, relacionadas con la aplicación de las leyes del movimiento.\nIndividualmente o en pequeños grupos presenta portafolio de evidencias y sustenta las soluciones de las asignaciones prácticas relacionadas con fuerza e interacciones.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Aplicaciones de las leyes de Newton",
+      "conceptual": "Equilibrio traslacional de una masa puntual.\nDinámica del movimiento circular uniforme.\nCurvas en carreteras: sin peralte y peraltadas.",
+      "procedimental": "Aplicación de las leyes de Newton en el análisis del movimiento de sistemas mecánicos, a partir de ejemplos experimentales y representaciones vectoriales.",
+      "actitudinal": "Conciencia de la importancia de aplicar las leyes de Newton con rigor y sentido crítico en situaciones reales y tecnológicas.\nDisposición para el trabajo colaborativo y el respeto de roles en actividades de aula.",
+      "indicadores": "Aplica las leyes de Newton para analizar y explicar el movimiento de los cuerpos en situaciones cotidianas, experimentales o tecnológicas.",
+      "actividades": "Presenta de forma oral o a través de un video educativo la aplicabilidad de las leyes de Newton en diferentes contextos.",
+      "obj": [
+       1,
+       3
+      ]
+     },
+     {
+      "tema": "Mecánica de los sólidos rígidos",
+      "conceptual": "Concepto de sólido rígido.\nCentro de masa y centro de gravedad.\nTraslación y rotación de cuerpos rígidos.\nMomento de una fuerza.\nEquilibrio rotacional.",
+      "procedimental": "Aplicación de la segunda condición de equilibrio a sistemas de fuerzas coplanares en sólidos rígidos.",
+      "actitudinal": "Compromiso con la seguridad y el cuidado de los materiales durante la realización de experimentos de laboratorio.\nValoración del razonamiento lógico y el pensamiento científico como herramientas para analizar fenómenos del entorno.",
+      "indicadores": "Modela la rotación de cuerpos rígidos sometidos a fuerzas coplanares y constantes, utilizando esquemas o simulaciones, e identifica las variables que influyen en su comportamiento dinámico.",
+      "actividades": "Construye un modelo físico o digital (con materiales accesibles o software de simulación) que muestre el equilibrio rotacional de un cuerpo rígido.\nRealiza experimentos sencillos o simulados, representando la rotación de un sólido rígido mediante esquemas gráficos que incluyan las variables que influyen en su comportamiento dinámico.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Energía, trabajo y gravitación",
+    "objetivos": "Aplica los conceptos de trabajo, energía, su principio de conservación y potencia mecánica, para resolver situaciones de la vida diaria, desde criterios energéticos que mejoran la calidad de vida.\nExplica las leyes fundamentales que rigen el movimiento de los cuerpos celestes y la interacción gravitatoria entre ellos, mediante el análisis de modelos matemáticos y representaciones gráficas, para comprender la descripción de órbitas planetarias y predecir el comportamiento de los cuerpos en el espacio.\nValora las implicaciones de la obtención de energía a partir de diferentes fuentes, mediante la comparación de sus repercusiones ambientales y sociales, para reflexionar críticamente sobre su uso responsable y sostenible en el desarrollo de la sociedad.",
+    "temas": [
+     {
+      "tema": "Introducción al concepto de energía en la naturaleza",
+      "conceptual": "Manifestaciones de la energía y su medición en distintos contextos.",
+      "procedimental": "Identificación de manifestaciones de energía mecánica en situaciones naturales y tecnológicas.",
+      "actitudinal": "Interés por comprender las manifestaciones energéticas en los fenómenos naturales y tecnológicos.",
+      "indicadores": "Identifica las distintas formas de energía presentes en fenómenos naturales y tecnológicos, reconociendo sus manifestaciones.",
+      "actividades": "Elabora un mural con ejemplos de manifestaciones de energía en sistemas naturales y tecnológicos.\nParticipa en una discusión guiada o presentación oral sobre la energía como principio unificador de los fenómenos físicos.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Trabajo mecánico y su relación con la energía",
+      "conceptual": "Concepto.\nEnergía mecánica y sus formas.\nEnergía cinética.\nEnergía potencial: gravitatoria y elástica.",
+      "procedimental": "Aplicación de las operaciones escalares y vectoriales de los conceptos de trabajo y energía mecánica.\nDeterminación experimental del trabajo realizado por fuerzas constantes y variables.\nCálculo e interpretación del trabajo como medida de transferencia de energía.",
+      "actitudinal": "Asume una actitud crítica y reflexiva frente a los resultados experimentales, considerando la medición e interpretación de datos como base para validar modelos físicos.\nDisposición para el trabajo colaborativo en la resolución de situaciones experimentales relacionados con la energía y la gravitación.",
+      "indicadores": "Explica la relación entre trabajo y energía utilizando representaciones matemáticas y gráficas en situaciones reales o simuladas.\nEmplea los principios de trabajo, energía y potencia mecánica para interpretar fenómenos naturales y evaluar la eficiencia energética de máquinas y sistemas tecnológicos.",
+      "actividades": "Elabora un organizador gráfico relacionado con los conceptos de trabajo y energía mecánica.\nElabora un informe de laboratorio con datos, cálculos, gráficas e interpretación de resultados relacionados con el trabajo y las formas de energía mecánica.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Principio de conservación de la Energía",
+      "conceptual": "Trabajo de las fuerzas conservativas y no conservativas.\nTransformaciones de energía.\nConservación y transferencia de energía en sistemas naturales y tecnológicos.",
+      "procedimental": "Representación gráfica de la variación de la energía cinética y potencial en sistemas mecánicos simples.\nAnálisis de la conservación de la energía mecánica en experiencias reales o simuladas.",
+      "actitudinal": "Valoración del principio de conservación de la energía como fundamento unificador de los fenómenos físicos.\nConcientización de la utilidad de los principios energéticos y del uso de la energía en la sostenibilidad ambiental y el bienestar social.\nDisposición para analizar con rigor científico las transformaciones energéticas en sistemas naturales y tecnológicos.",
+      "indicadores": "Representa gráficamente la variación de energía cinética y potencial en sistemas mecánicos simples, interpretando la conservación de la energía mecánica.\nAnaliza situaciones reales o simuladas donde intervienen fuerzas conservativas y no conservativas, diferenciando su efecto sobre la energía del sistema.\nExplica, mediante argumentos científicos, la relación entre conservación de la energía y sostenibilidad ambiental.",
+      "actividades": "Elabora una reflexión escrita o cápsula audiovisual sobre cómo la conservación de la energía se relaciona con la sostenibilidad.\nParticipa en un debate o foro escolar sobre el impacto social y ambiental del consumo energético en el entorno nacional y global.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Potencia mecánica y rendimiento energético",
+      "conceptual": "Potencia como ritmo de transformación de energía.\nAplicaciones tecnológicas.",
+      "procedimental": "Aplicación de la potencia mecánica para comparar el rendimiento energético de diferentes sistemas o máquinas y su impacto en el medio ambiente.",
+      "actitudinal": "Interés por evaluar la eficiencia energética de dispositivos y máquinas en función de su impacto ambiental.\nResponsabilidad frente al uso racional de la energía en actividades cotidianas.\nValoración del análisis cuantitativo como herramienta para la toma de decisiones tecnológicas sostenibles.\nDisposición de participación responsable en actividades de aula que promuevan el respeto del entorno y de las normas del trabajo colaborativo en la indagación científica.",
+      "indicadores": "Calcula la potencia mecánica en sistemas reales o simulados, interpretando su significado físico.\nCompara el rendimiento energético de diferentes dispositivos utilizando criterios cuantitativos y argumentación científica.\nAnaliza críticamente el impacto social y ambiental asociado al consumo energético de máquinas y sistemas tecnológicos.",
+      "actividades": "Mide y estima la potencia generada por una máquina simple o dispositivo cotidiano.\nInvestiga dos tecnologías con el mismo propósito de uso y compara sus rendimientos energético mediante cálculos y argumentos científicos.",
+      "obj": [
+       0,
+       2
+      ]
+     },
+     {
+      "tema": "Interacción gravitatoria y energía potencial gravitatoria",
+      "conceptual": "Ley de gravitación universal de Newton.\nLeyes de Kepler y energía en el movimiento orbital.",
+      "procedimental": "Aplicación de la ley de gravitación universal de Newton y las leyes de Kepler en el movimiento de los cuerpos celestes.",
+      "actitudinal": "Curiosidad científica frente a los modelos que explican el movimiento de los cuerpos celestes.\nValoración del desarrollo histórico de la gravitación como hito en la construcción del conocimiento científico.\nDisposición para utilizar modelos matemáticos y simulaciones digitales en el análisis de fenómenos astronómicos.",
+      "indicadores": "Modela la interacción gravitatoria entre cuerpos, interpretando su relación con la energía potencial y las leyes de Kepler.\nExplica la relación entre energía potencial gravitatoria y movimiento orbital en sistemas planetarios.",
+      "actividades": "Presenta en equipo los hallazgos obtenidos de simulaciones o modelos a escala con las evidencias que relacionen las leyes de Kepler con la gravitación universal.\nAnaliza diversos casos de estudio que involucren interacción gravitatoria entre dos o más cuerpos y argumenta la validez del modelo utilizado.",
+      "obj": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Impulso y cantidad de movimiento",
+    "objetivos": "Relaciona los conceptos de impulso, cantidad de movimiento lineal y el principio de conservación de la cantidad de movimiento, mediante el análisis de fenómenos físicos cotidianos y experimentales, para describir e interpretar las interacciones entre cuerpos en sistemas aislados.\nAnaliza situaciones reales o experimentales, utilizando el principio de conservación de la cantidad de movimiento lineal en colisiones elásticas e inelásticas en una o dos dimensiones, para predecir el comportamiento de los cuerpos antes y después del impacto.",
+    "temas": [
+     {
+      "tema": "Introducción: el cambio en el movimiento y las interacciones",
+      "conceptual": "Introducción: el cambio en el movimiento y las interacciones.",
+      "procedimental": "Descripción de situaciones cotidianas donde la fuerza actúa durante un intervalo de tiempo.",
+      "actitudinal": "Reconoce la presencia y efectos de las fuerzas impulsivas en su entorno cotidiano, relacionándolas con situaciones de transporte, deporte, seguridad vial y prevención de accidentes.",
+      "indicadores": "Analiza situaciones cotidianas que involucren fuerzas impulsivas, explicando la relación entre impulso y cambio en la cantidad de movimiento mediante argumentación científica fundamentada.",
+      "actividades": "Elabora en pequeños grupos un organizador gráfico con ejemplos cotidianos (deportes, choques, rebotes) y discute la relación entre impulso y el cambio en la cantidad de movimiento.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Impulso y cantidad de movimiento lineal",
+      "conceptual": "Conceptos fundamentales.\nRelación entre impulso y variación de la cantidad de movimiento lineal.",
+      "procedimental": "Interpretación del concepto de impulso generado por fuerzas constantes y variables, a partir del análisis de gráficas de fuerza en función del tiempo.\nAplicación operativa del concepto de impulso y su relación con la variación de la cantidad de movimiento.",
+      "actitudinal": "Valoración del uso de modelos matemáticos para describir el movimiento de cuerpos en interacción.\nPrecisión en el manejo de magnitudes vectoriales asociadas al momento lineal.\nAsume responsabilidad en el análisis de resultados obtenidos en experiencias experimentales.",
+      "indicadores": "Emplea los conceptos de impulso y cantidad de movimiento lineal para describir fenómenos físicos con interacciones breves en sistemas aislados.\nAplica el concepto de cantidad de movimiento e impulso para resolver situaciones relacionadas con cambios de velocidad y fuerzas en intervalos de tiempo.",
+      "actividades": "Construcción e interpretación de representaciones vectoriales del momento lineal en diferentes situaciones físicas.\nPortafolio de evidencias de prácticas experimentales o simuladas donde compare masa y velocidad como factores determinantes del momento lineal.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Ley de conservación de la cantidad de movimiento lineal",
+      "conceptual": "Colisiones elásticas e inelásticas.\nUnidimensional.\nBidimensional.\nAplicaciones tecnológicas y naturales.",
+      "procedimental": "Comprobación experimental del principio de conservación de la cantidad de movimiento lineal desde el análisis de colisiones.\nModelación de colisiones elásticas e inelásticas en una y dos dimensiones, mediante representaciones vectoriales, simulaciones o experimentos.\nInterpretación de situaciones tecnológicas y naturales (cohetes, deportes, choques de vehículos) aplicando la conservación del momento lineal.",
+      "actitudinal": "Manifiesta interés por explorar colisiones reales o simuladas, valorando el análisis reflexivo como parte del quehacer científico.\nConciencia de la importancia de la conservación de la cantidad de movimiento en la explicación de fenómenos naturales y en el diseño de tecnologías seguras.\nValoración del principio de conservación de la cantidad de movimiento como una herramienta útil para interpretar fenómenos físicos en su entorno.",
+      "indicadores": "Aplica el principio de conservación de la cantidad de movimiento lineal en colisiones elásticas e inelásticas en una o dos dimensiones.\nInterpreta fenómenos naturales y tecnológicos, a partir de la conservación de la cantidad de movimiento lineal.",
+      "actividades": "Determina la conservación de la cantidad de movimiento en colisiones, mediante casos reales, experiencias simuladas o con carritos dinámicos hechos con material reciclado.\nPrepara una puesta en común grupal donde se presenta el análisis de un accidente de tránsito, mediante esquemas o videos cortos.\nIndividualmente o en pequeños grupos presenta portafolio de evidencias y sustenta las soluciones a las asignaciones prácticas relacionadas con impulso y cantidad de movimiento.",
+      "obj": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 4. Mecánica de fluidos",
+    "objetivos": "Identifica las diferencias entre presión absoluta, atmosférica y manométrica, mediante el análisis de situaciones reales o simuladas, para aplicarlas en el estudio y funcionamiento de mecanismos hidráulicos.\nConstruye modelos experimentales y explicativos que representen el comportamiento de los líquidos en equilibrio, mediante el uso de materiales accesibles o herramientas digitales, con el fin de valorar sus aplicaciones en la sociedad actual.\nReconoce la importancia de los principios de Arquímedes y Pascal en aplicaciones tecnológicas modernas, mediante el análisis de ejemplos o demostraciones experimentales, para valorar su aporte en el diseño y funcionamiento de embarcaciones y sistemas hidráulicos.\nAnaliza la dinámica de fluidos empleando la ecuación de continuidad y el principio de Bernoulli, comprendiendo su relación con aplicaciones tecnológicas y fenómenos de la vida cotidiana.",
+    "temas": [
+     {
+      "tema": "Estática de fluidos",
+      "conceptual": "Definición y características.\nConcepto de presión.\nPrincipio de Pascal.\nPrincipio de Arquímedes.",
+      "procedimental": "Observación de fenómenos naturales y tecnológicos relacionados con el comportamiento de los fluidos.\nRelación de la presión ejercida por un fluido y la profundidad, mediante representaciones gráficas.\nComprobación del principio de Pascal mediante situaciones experimentales o simuladas.\nDeterminación del empuje y la flotabilidad de cuerpos sumergidos para verificar el principio de Arquímedes.\nAplicación de los principios de Pascal y Arquímedes en el diseño y explicación de sistemas hidráulicos.",
+      "actitudinal": "Valoración del estudio de los fluidos para comprender fenómenos del entorno.\nReconoce la influencia de la presión de los fluidos en el comportamiento de fenómenos naturales y tecnológicos.\nValoración del uso del modelo matemático para explicar la variación de presión con la profundidad.\nMuestra rigurosidad en la interpretación de magnitudes físicas y sus unidades.",
+      "indicadores": "Describe el concepto de presión a diferentes profundidades e identifica las diferencias entre sus tipos para explicar el funcionamiento de dispositivos hidráulicos y neumáticos.\nRelaciona el comportamiento de los fluidos en reposo con fenómenos biológicos como la circulación sanguínea.",
+      "actividades": "Realiza una actividad experimental o simulación digital que muestre los cambios la presión con la profundidad en un recipiente con agua.\nPresenta en una tabla la presión con un manómetro o simulador y compara los valores absoluto, atmosférico y manométrico.\nIndividualmente o en pequeños grupos presenta portafolio de evidencias y sustenta las soluciones a las asignaciones prácticas relacionadas a la mecánica de fluidos.\nElabora una infografía que explique con ejemplos cotidianos (llantas, botellas, clima, otros) la diferencia entre los tres tipos de presión.\nDemuestra con tubos transparentes el efecto de la altura en la presión de un fluido registrando sus resultados y relacionándolo con la presión arterial.\nDiseña y comparte en grupos de trabajo un esquema visual del sistema circulatorio, destacando dónde actúa la presión hidrostática.",
+      "obj": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Dinámica de fluidos",
+      "conceptual": "Ecuación de continuidad: conservación del caudal.\nPrincipio de Bernoulli.\nAplicaciones tecnológicas y biológicas.",
+      "procedimental": "Identificación de las condiciones de continuidad para aplicar la ecuación de continuidad en situaciones reales o simuladas.\nComprobación del principio de Bernoulli mediante experimentos o simulaciones digitales.\nInterpretación de aplicaciones tecnológicas y biológicas basadas en los principios de Pascal, Arquímedes y Bernoulli.",
+      "actitudinal": "Interés por investigar y explicar fenómenos naturales y tecnológicos relacionados con el comportamiento de los fluidos.\nConciencia de la importancia del comportamiento de los fluidos para tomar decisiones en contextos de salud, transporte y aprovechamiento sostenible de recursos hídricos.\nDisposición para el trabajo colaborativo y el intercambio de ideas en la resolución de actividades experimentales y problemas aplicados.\nValoración del conocimiento científico como base para el diseño de tecnologías hidráulicas, neumáticas y sustentables.",
+      "indicadores": "Interpreta la dinámica de fluidos, aplicando la ecuación de continuidad y el principio de Bernoulli para explicar fenómenos cotidianos y tecnológicos.",
+      "actividades": "Registra el caudal de agua al variar el diámetro de un tubo y anota los datos para verificar la ecuación de continuidad.\nElabora un póster grupal que explique aplicaciones tecnológicas o biológicas de la dinámica de fluidos, compartiéndolo con la clase.",
+      "obj": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 5. Termodinámica",
+    "objetivos": "Interpreta los conceptos de temperatura, calor, equilibrio y dilatación térmica para explicar fenómenos de la vida diaria en contextos reales o simulados.\nRealiza mediciones de magnitudes termodinámicas para explicar fenómenos de la vida cotidiana mediante procedimientos experimentales y simulados.\nValora los modelos físicos como base en la construcción de instrumentos de medición termodinámica, mediante el análisis de sus usos tecnológicos, para comprender su aplicación en el entorno.",
+    "temas": [
+     {
+      "tema": "Introducción a los fenómenos térmicos",
+      "conceptual": "Calor y temperatura.\nEquilibrio térmico.",
+      "procedimental": "Observación de fenómenos térmicos en situaciones cotidianas para diferenciar el calor de la temperatura.\nAnálisis de datos experimentales sobre equilibrio térmico en situaciones cotidianas.",
+      "actitudinal": "Valoración de la aplicación del calor y la temperatura en el desarrollo de actividades diarias.\nInterés por investigar fenómenos térmicos y su aplicación en tecnologías cotidianas y sostenibles.",
+      "indicadores": "Distingue el calor de la temperatura a partir del análisis de fenómenos térmicos y situaciones cotidianas.\nDescribe el proceso de equilibrio térmico entre dos cuerpos a diferente temperatura, utilizando ejemplos cotidianos y representaciones gráficas.",
+      "actividades": "Presenta, de forma individual o grupal, una línea de tiempo sobre la evolución histórica de la termodinámica.\nRealiza una observación guiada de situaciones cotidianas (contacto entre objetos, calentamiento de agua, materiales expuestos al sol, otros) y explica la diferencia entre calor y temperatura.\nElabora en grupos una historieta digital o cartel sobre un caso cotidiano y comparte con la clase el concepto de equilibrio térmico.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Medición y escalas de temperatura",
+      "conceptual": "Concepto operativo de temperatura.\nEscalas de temperatura.",
+      "procedimental": "Medición de la temperatura mediante el uso y calibración de termómetros.\nConversión de unidades de temperatura utilizando distintas escalas.",
+      "actitudinal": "Manifiesta rigurosidad y responsabilidad en la medición y calibración de instrumentos térmicos, reconociendo la importancia de la precisión y la exactitud en la interpretación de datos experimentales.",
+      "indicadores": "Compara mediciones de temperatura en distintas escalas y valora su pertinencia en contextos científicos y cotidianos.",
+      "actividades": "Prepara en grupo una cápsula informativa donde se explique las implicaciones cotidianas del uso de las escalas de temperatura.\nElabora un prototipo con termómetros o sensores para medir temperatura en diferentes escalas.\nIndividualmente o en pequeños grupos presenta portafolio de evidencias y sustenta las soluciones a las asignaciones prácticas relacionadas con escalas de temperatura.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Dilatación térmica",
+      "conceptual": "Lineal.\nSuperficial.\nVolumétrica.",
+      "procedimental": "Determinación de variaciones dimensionales en sólidos, líquidos y gases, utilizando representaciones gráficas para comprender la dilatación térmica.",
+      "actitudinal": "Disposición para el trabajo colaborativo en la realización de experimentos y proyectos sobre dilatación térmica.",
+      "indicadores": "Analiza la dilatación térmica en materiales y estructuras, destacando su importancia en diversos contextos.",
+      "actividades": "Diseña un experimento sencillo o realiza una simulación para medir variables termodinámicas relacionadas con la dilatación lineal, superficial o volumétrica.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Leyes de la termodinámica",
+      "conceptual": "Primera ley: conservación de la energía en procesos térmicos.\nSegunda ley: dirección natural de los procesos y eficiencia energética.\nAplicaciones tecnológicas.",
+      "procedimental": "Aplicación experimental o simulada de las leyes de la termodinámica para explicar cómo se transfiere y transforma la energía en sistemas físicos y dispositivos tecnológicos.",
+      "actitudinal": "Conciencia de la importancia del uso eficiente de la energía en procesos térmicos y su impacto en el medio ambiente y la sociedad.\nValoración del conocimiento científico como herramienta para promover el desarrollo tecnológico y la sostenibilidad energética.",
+      "indicadores": "Relaciona fenómenos de la vida cotidiana con las leyes de la termodinámica para explicar procesos de transferencia, conservación de energía en sistemas simples y su impacto en el uso de la energía.",
+      "actividades": "Individualmente o en pequeños grupos presenta portafolio de evidencias y sustenta las soluciones a las asignaciones prácticas relacionadas con las leyes de la termodinámica.\nElabora proyecto interdisciplinario con fines de emprendimiento donde aplica los principios relacionados con las leyes de la termodinámica y sus aplicaciones.",
+      "obj": [
+       1,
+       2
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Química",
+  "grado": "11°",
+  "horas": "5",
+  "bachiller": "Ciencias",
+  "programa": "Química 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Conocimiento e interacción con el mundo físico",
+   "Razonamiento lógico-matemático",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Lenguaje químico y representación de los compuestos",
+    "objetivos": "Analiza la composición cuantitativa de compuestos químicos mediante el cálculo de porcentajes de composición y determinación de fórmulas empíricas y moleculares aplicando relaciones estequiométricas, para comprender la naturaleza y proporción de los elementos en las sustancias.\nIdentifica, nombra y formula compuestos utilizando las reglas de nomenclatura IUPAC, a fin de garantizar una comunicación científica precisa y estandarizada.\nAnaliza las estructuras orgánicas para identificar grupos funcionales y relacionarlos con funciones químicas presentes en compuestos del entorno y en organismos vivos, empleando una terminología estandarizada.\nValora la importancia de la nomenclatura química como base del lenguaje para la comunicación efectiva que permita la toma de decisiones en situaciones de la vida cotidiana.",
+    "temas": [
+     {
+      "tema": "Fórmulas químicas",
+      "conceptual": "Compuestos químicos.\nDefinición.\nPorcentaje de composición.\nFórmula empírica y fórmula verdadera a partir del porcentaje de composición.\nA partir del porcentaje de composición.\nA partir de datos de análisis por combustión.",
+      "procedimental": "Interpretación de fórmulas químicas según su significado simbólico.\nCálculo del porcentaje de composición a partir de la fórmula de un compuesto.\nDeterminación de la fórmula empírica y la fórmula molecular de un compuesto químico.",
+      "actitudinal": "Valoración de la exactitud en la determinación de fórmulas químicas.",
+      "indicadores": "Explica el significado de las fórmulas químicas considerando las proporciones de los elementos constituyente en ejemplos de compuestos químicos.\nResuelve ejercicios de cálculos del porcentaje de composición a partir de fórmulas de compuestos químicos.\nDetermina la fórmula empírica y molecular de un compuesto utilizando datos experimentales.\nValora la importancia de la exactitud en los cálculos químicos al reconocer la diversidad de compuestos que se pueden formar.",
+      "actividades": "Construye moléculas conocidas con legos donde utilicen la proporción correcta de bloques según la fórmula química.\nTalleres individuales y/o grupales para la resolución de ejercicios de cálculo del porcentaje de composición, además de determinación de fórmulas empíricas y moleculares de sustancias uso cotidiano, industrial, en medicina u otro.\nPrácticas experimentales sobre determinación de porcentaje de composición del agua en compuestos hidratados y también por ejemplo del proceso de combustión del caramelo.\nEstudio de caso de un problema farmacéutico para preparar un medicamento crucial proporcionándoles dos escenarios: uno con cálculos exactos y otro con errores de redondeo significativos para analizar las consecuencias de cada escenario (ej. sobredosis, inefectividad, etc.) y discutan en grupos la importancia de la precisión en la dosis.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Bases para la nomenclatura",
+      "conceptual": "Número de oxidación.\nReglas para asignar el número de oxidación.\nNomenclatura de iones (monoatómicos y poliatómicos).\nLista de cationes y aniones más comunes.\nNomenclatura según la IUPAC:\nNomenclatura por composición: incluye la forma sistemática y la que indica el número de oxidación positivo (antes Stock).\nNomenclatura por adición: usada en compuestos orgánicos.\nNomenclatura tradicional: por uso histórico en algunos compuestos.",
+      "procedimental": "Asignación y cálculo del número de oxidación de los átomos en iones poliatómicos y en compuestos.\nIdentificación de las reglas distintivas del sistema de nomenclatura IUPAC.",
+      "actitudinal": "Consideración de la aplicación correcta de las reglas de nomenclatura y formulación química inorgánica para favorecer la comunicación científica nacional e internacional.",
+      "indicadores": "Determina el número de oxidación de los elementos en compuestos inorgánicos utilizando las reglas establecidas.\nReconoce y escribe la simbología de los cationes y aniones más comunes a partir de una lista dada.\nDistingue las reglas del sistema de nomenclatura IUPAC a partir de ejemplos presentados.",
+      "actividades": "Práctica de cálculo de número de oxidación de elementos en un compuesto químico.\nUso de tarjetas con nombres y símbolos de iones monoatómicos y poliatómicos para que los estudiantes emparejen correctamente, promoviendo el aprendizaje de los cationes y aniones más comunes en química.\nElaboración de un organizador gráfico sobre la utilidad de los iones en los organismos vivos, la industria, control de contaminación, remediación, entre otros.\nDictados de iones: relacionados con el reconocimiento y escritura correcta de iones comunes en química.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Compuestos químicos inorgánicos",
+      "conceptual": "Tipos de compuestos inorgánicos: (binarios, ternarios, cuaternarios).\nFunciones químicas inorgánicas (óxidos, peróxidos, hidruros, hidrácidos, oxoácidos, hidróxidos, sales binarias, oxosales, sales de amonio, sales ácidas, sales básicas, sales hidratadas).\nFormulación química y nomenclatura de compuestos iónicos.\nNomenclatura y fórmulas de compuestos covalentes moleculares binarios y óxidos no metálicos.\nNomenclatura y fórmula de ácidos (hidrácidos y oxoácidos).",
+      "procedimental": "Clasificación de los compuestos de acuerdo al número de elementos y a su función química.\nAplicación de las reglas recomendadas por la IUPAC para nombrar y formular compuestos según el tipo (iónicos, compuestos covalentes moleculares binarios y ácidos).",
+      "actitudinal": "Valoración de la diversidad química en los materiales del entorno.",
+      "indicadores": "Clasifica los compuestos inorgánicos de acuerdo con su función química y la cantidad de elementos que los conforman, a partir de fórmulas.\nAplica las reglas de nomenclatura IUPAC para nombrar y formular ejemplos de compuestos inorgánicos de acuerdo a su tipo (iónicos, covalentes moleculares o ácidos).\nMuestra disposición para emplear un lenguaje químico claro y estandarizado en actividades académicas y experimentales.",
+      "actividades": "Talleres grupales en los que se clasifiquen las fórmulas químicas en compuestos binarios, ternarios o cuaternarios, además de la identificación de función química (óxidos metálicos, peróxidos, hidruros, entre otros).\nUso de aplicaciones o programas interactivos para la identificación de tipos de compuestos (inorgánicos y orgánicos), funciones químicas (inorgánicas y orgánicas), formulación y nomenclatura química.\nTalleres grupales en los que se identifique, formule y nombre los diversos tipos de compuestos inorgánicos.\nRecopilación de etiquetas de productos con nombres de sustancias químicas, identificación de los iones presente en la fórmula química y nombrarlos según las reglas de la IUPAC.",
+      "obj": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Nomenclatura y fórmulas de hidrocarburos",
+      "conceptual": "Alcanos.\nAlquenos.\nAlquinos.\nHidrocarburos cíclicos.\nAromáticos.",
+      "procedimental": "Aplicación de las reglas de nomenclatura de hidrocarburos según la IUPAC.\nConstrucción de fórmulas estructurales de hidrocarburos a partir de nombres IUPAC.",
+      "actitudinal": "Valora la aplicación práctica de las nomenclaturas en la vida y la industria, y demuestra respeto por la metodología científica en la construcción de conocimiento.",
+      "indicadores": "Escribe fórmulas y nombra hidrocarburos aplicando las reglas de nomenclatura del sistema IUPAC.",
+      "actividades": "Taller grupal sobre fórmulas estructurales y su nomenclatura aplicando las reglas de la IUPAC.\nConstrucción de modelos moleculares de diferentes hidrocarburos con materiales de fácil acceso.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Funciones químicas orgánicas",
+      "conceptual": "Hidrocarburos alifáticos y aromáticos.\nAlcoholes y éteres.\nAldehídos y cetonas.\nÁcidos carboxílicos y ésteres.\nAminas, amidas y nitrilos.",
+      "procedimental": "Identificación de los grupos funcionales orgánicos según su estructura.\nClasificación de funciones químicas orgánicas en compuestos presentes en sustancias de uso común y en organismos vivos.",
+      "actitudinal": "Desarrollo de la curiosidad científica hacia la diversidad molecular orgánica.",
+      "indicadores": "Identifica ejemplos de compuestos orgánicos según los grupos funcionales de las principales familias de hidrocarburos y sus derivados.\nIdentifica y clasifica funciones químicas orgánicas en compuestos de uso cotidiano y biológico mediante el análisis de sus estructuras.",
+      "actividades": "Elaboración de un organizador gráfico manual o digital (mapa conceptual, infografía y/o mapa mental) que relacione las funciones orgánicas con sus características y ejemplos reales.\nTalleres grupales a partir de estructuras moleculares en las cuales identifica y clasifica según la función química a la que pertenecen (hidrocarburos alifáticos, aromáticos, alcoholes, éteres, aldehídos, cetonas, ácidos carboxílicos, ésteres, aminas, amidas, nitrilos). Se justifica la respuesta con base en los grupos funcionales.\nSustentación oral sobre compuestos cotidianos en cada función química orgánica, presentando su importancia en la vida diaria y en la industria.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Transformaciones químicas",
+    "objetivos": "Analiza los conceptos y fundamentos de las reacciones químicas mediante el estudio de ejemplos y representaciones químicas, para comprender cómo y por qué cambia la materia.\nAplica la ley de conservación de la materia utilizando las reglas de balanceo de ecuaciones químicas, para representar de manera coherente las transformaciones químicas y sus proporciones cuantitativas.\nClasifica reacciones químicas identificando patrones de cambio y reconocimiento para predecir y comprender los cambios que ocurren en la materia en diferentes contextos naturales e industriales.\nEvalúa el impacto de las aplicaciones de las reacciones químicas en sistemas biológicos, atmosféricos e industriales a partir del análisis de casos reales, para promover una visión crítica y sostenible del papel de la química en el entorno.\nDetermina las relaciones cuantitativas entre reactivos y productos, usando cálculos estequiométricos, para predecir resultados y optimizar recursos.\nManifiesta una actitud crítica, responsable y meticulosa durante la resolución de problemas y experimentos químicos, para valorar la importancia de la precisión, la sostenibilidad y la ética en la práctica científica.",
+    "temas": [
+     {
+      "tema": "Reacciones y ecuaciones químicas",
+      "conceptual": "Reacciones químicas.\nReacción química, ecuación química, reactivos, productos, simbología de ecuaciones químicas, condiciones de reacción, evidencias de reacción.",
+      "procedimental": "Identificación de las partes de la ecuación química y de los diversos tipos de reacciones químicas.",
+      "actitudinal": "Valoración de la importancia de las reacciones químicas en procesos biológicos, industriales, atmosféricos.",
+      "indicadores": "Identifica de forma gráfica y oral, las partes de una ecuación química y los tipos de reacciones existentes utilizando los niveles representativos (macroscópico, submicroscópico y simbólico).",
+      "actividades": "Talleres sobre identificación de los tipos de reacciones químicas, la predicción de sus productos (utilizando rompecabezas o modelos moleculares) y el ajuste por tanteo de sus ecuaciones, tomando en cuenta las representaciones macroscópicas.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Balanceo de ecuaciones químicas por tanteo",
+      "conceptual": "Ley de la conservación de la materia.",
+      "procedimental": "Aplicación del método de tanteo para el balanceo de ecuaciones químicas.",
+      "actitudinal": "Conciencia de la importancia de balancear como forma de respetar la ley de la conservación de la materia.",
+      "indicadores": "Aplica el método de balanceo por tanteo verificando que se cumpla la Ley de Conservación de la Materia en ecuaciones químicas sencillas.",
+      "actividades": "Talleres de balanceo de ecuaciones por tanteo.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Tipos básicos de reacciones químicas basadas en patrones",
+      "conceptual": "Combinación o síntesis.\nDescomposición o análisis.\nSimple desplazamiento.\nDoble desplazamiento (Neutralización, precipitación).\nCombustión de hidrocarburos.",
+      "procedimental": "Clasificación de reacciones según características o patrones estructurales.\nPredicción de productos de reacciones basándose en patrones reconocidos.",
+      "actitudinal": "Valoración de las reacciones químicas como procesos fundamentales en la naturaleza y la industria.",
+      "indicadores": "Identifica ejemplos de reacciones químicas mediante experiencias en el laboratorio y la observación del entorno.\nCompleta ecuaciones químicas según los tipos de reacciones existentes y las ajusta aplicando diversos métodos de balance relacionándolo con la ley de conservación de la materia.\nReconoce la importancia de las ecuaciones químicas para la representación y comprensión de procesos biológicos, industriales, atmosféricos y otras situaciones del entorno.",
+      "actividades": "Laboratorios para identificar las evidencias de los diferentes tipos de reacciones químicas y representarlas a través de sus respectivas ecuaciones ajustadas.\nAnálisis de problemas, estudios de casos e investigaciones sobre las implicaciones de las reacciones químicas en los seres vivos y el entorno, incluyendo procesos químicos que ayuden a controlar la contaminación y minimizar los residuos u otros controles ambientales.\nLee y analiza textos, como artículos científicos, sobre reacciones químicas que ocurren en el ambiente, la industria o el cuerpo humano, y luego sustenta de forma oral el concepto de esa reacción química y su importancia.\nTalleres grupales sobre identificación de reacciones orgánicas (adición, eliminación, sustitución y reordenamiento).",
+      "obj": [
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Reacciones de oxidación-reducción",
+      "conceptual": "Conceptos de reacciones Redox: oxidación, reducción, agente oxidante, agente reductor.\nEjemplo de reacciones de oxidación (combustión de hidrocarburos, formación de óxido en los metales, reacciones de síntesis, reacciones de descomposición, entre otros).\nMétodos para el balanceo de ecuaciones:\nMétodo del número de oxidación (electrón valencia).\nMétodo del ión electrón (medio ácido y medio básico).",
+      "procedimental": "Identificación del agente oxidante (la especie que se reduce) y el agente reductor (la especie que se oxida) dentro de una reacción química.\nRepresentación de la transferencia de electrones mediante las semirreacciones de oxidación y reducción.\nAplicación de los distintos métodos químicos para el balance de ecuaciones redox.",
+      "actitudinal": "Apreciación de la relevancia de las reacciones de oxidación-reducción, tanto en fenómenos naturales como en aplicaciones industriales.",
+      "indicadores": "Analiza reacciones químicas de oxidación y reducción de interés energético, ambiental, biológico, industrial, tecnológico, etc.\nAplica los métodos para balancear ecuaciones de oxidación-reducción al identificar las sustancias oxidadas y reducidas y las semirreacciones involucradas.",
+      "actividades": "Taller grupal sobre ecuaciones químicas redox en el cual se identifique la sustancia oxidada y la que se reduce, además del agente oxidante y el agente reductor.\nUso de modelos moleculares (prefabricados o hechos con materiales de fácil acceso) o simulaciones digitales para mostrar la transferencia de electrones en las reacciones planteado desde los diferentes niveles representacionales (macroscópico, submicroscópico y simbólico).\nPrácticas sobre balanceo usando los números de oxidación.\nLaboratorios para identificar cambios y asignar reacciones de oxidación y reducción, como la reacción entre cinc y ácido clorhídrico.",
+      "obj": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Reacciones químicas aplicadas",
+      "conceptual": "Reacciones químicas de interés ambiental, biológico e industrial.",
+      "procedimental": "Descripción de procesos donde ocurren reacciones químicas con impacto ambiental, biológico o industrial.",
+      "actitudinal": "Valoración crítica y responsable del impacto de las reacciones químicas en el ambiente y la sociedad.",
+      "indicadores": "Explica el fenómeno de oxidación-reducción al realizar experiencias prácticas sencillas y cotidianas.",
+      "actividades": "Sustentación oral sobre las reacciones redox importantes en la industria (producción de energía, pilas eléctricas) y en la naturaleza (fotosíntesis, respiración).",
+      "obj": [
+       2,
+       3,
+       5
+      ]
+     },
+     {
+      "tema": "Estequiometría",
+      "conceptual": "Razones molares.\nMétodo para cálculos estequiométricos.\nAlgoritmos y factores de conversión.\nReactivo limitante y reactivo en exceso.\nRendimiento teórico, rendimiento real y porcentaje de rendimiento de una reacción.",
+      "procedimental": "Determinación de razones molares entre reactivos y productos.\nAplicación de algoritmos y factores de conversión en cálculos estequiométricos.\nIdentificación de reactivo limitante y de reactivo en exceso.\nCálculo de rendimiento teórico, rendimiento real y porcentaje de rendimiento de una reacción química.",
+      "actitudinal": "Valoración de la importancia de las cantidades de sustancias en reacciones biológicas, industriales y ambientales.",
+      "indicadores": "Relaciona los cálculos estequiométricos con fenómenos biológicos, como la respiración celular o la fotosíntesis, destacando la necesidad de cantidades precisas de reactivos para el correcto funcionamiento de los sistemas biológicos.\nResuelve ejercicios que involucren múltiples conversiones y cálculos, demostrando un dominio de los algoritmos estequiométricos.\nExplica la función del reactivo limitante en una reacción química como aquel que determina la cantidad máxima de producto que se puede formar.\nArgumenta la importancia de la estequiometría en la vida cotidiana, la industria y el ambiente, proporcionando ejemplos concretos.",
+      "actividades": "Mapa conceptual para conectar los conceptos aprendidos que incluya ejemplos y fórmulas.\nSimulador para la determinación de proporciones en química construyendo sándwiches moleculares y predice las cantidades iniciales de reactivo, dada la cantidad de productos y sobras usando el concepto de reactivo limitante.\nTaller de resolución de problemas en el que los estudiantes trabajan en equipo para completar problemas complejos con múltiples pasos, como cálculos de reactivo limitante y rendimiento porcentual.\nLaboratorio donde los estudiantes actúan como químicos industriales para optimizar la producción considerando reactivos limitantes y porcentajes de rendimientos.\nAnálisis de casos en la que los estudiantes exploren escenarios hipotéticos de la ley de la conservación de la masa en sistemas biológicos.",
+      "obj": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Estados de agregación y sistemas materiales",
+    "objetivos": "Explica el comportamiento de los gases basándose en los postulados de la teoría cinético-molecular, para resolver problemas y predecir las relaciones entre sus propiedades macroscópicas.\nAplica las leyes de los gases y la ecuación del gas ideal, mediante cálculos y representaciones gráficas, para resolver problemas relacionados con el comportamiento de los gases en diferentes contextos.\nValora la importancia de los gases en la vida, la industria y el ambiente, asumiendo una actitud responsable frente a la contaminación atmosférica.",
+    "temas": [
+     {
+      "tema": "Aspectos generales del estado gaseoso",
+      "conceptual": "Estado gaseoso:\nCaracterística de los gases.\nForma y volumen no definido.\nAlta compresibilidad y expansibilidad.\nMiscibilidad.\nBajas densidades.\nSustancias que existen como gases.\nLa atmósfera terrestre y su composición.",
+      "procedimental": "Diferenciación de las características del estado gaseoso frente a otros estados de la materia.",
+      "actitudinal": "Conciencia sobre la importancia de la atmósfera y su composición para el desarrollo de los seres vivos.",
+      "indicadores": "Describe las características de los gases considerando ejemplos del entorno y su presencia en la atmósfera terrestre.",
+      "actividades": "Lectura guiada sobre la atmósfera terrestre que permita reconocer su composición y la importancia de sus gases principales.",
+      "obj": [
+       2
+      ]
+     },
+     {
+      "tema": "Teoría cinética molecular de los gases",
+      "conceptual": "Teoría cinética molecular de los gases.",
+      "procedimental": "Interpretación del comportamiento de los gases en función de la teoría cinética molecular.",
+      "actitudinal": "Actitud reflexiva ante el uso de modelos científicos para explicar la materia.",
+      "indicadores": "Utiliza los términos y conceptos relacionados con la teoría cinética de los gases, de forma oral y escrita, para modelizar (describir, explicar y representar) el comportamiento de los gases.",
+      "actividades": "Construcción de modelos sencillos que representen el movimiento y separación de las partículas en el estado gaseoso.\nUso de una simulación o recurso audiovisual para interpretar el comportamiento de las partículas según la teoría cinética molecular.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Relación entre las propiedades de los gases",
+      "conceptual": "Presión de un gas.\nUnidades de presión.\nPresión atmosférica y presión atmosférica estándar.\nVolumen, temperatura y cantidad de gas y sus unidades.\nDensidad de los gases.",
+      "procedimental": "Conversión y manejo de unidades de presión, volumen, temperatura y cantidad de sustancia en las relaciones entre las propiedades de los gases.",
+      "actitudinal": "Reconocimiento de la importancia de los gases en función de su utilidad para la vida, la industria y sus repercusiones en el ambiente.",
+      "indicadores": "Relaciona la aplicación de las propiedades de los gases con situaciones propias del entorno.",
+      "actividades": "Análisis de lectura científica donde se discutan las propiedades de los gases.\nEstudio de caso donde se apliquen las propiedades de los gases en beneficio del ser humano y/o del entorno.\nResolución de ejercicios de conversión de unidades de presión, temperatura y volumen.\nProyecto de investigación donde se evidencie la aplicación de las propiedades de los gases, el cambio químico, la densidad y la flotabilidad al resolver el reto de elaborar un chaleco salvavidas.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Leyes de los Gases",
+      "conceptual": "Relación presión volumen (Ley de Boyle-Mariotte).\nRelación volumen temperatura (Ley de Charles).\nRelación presión temperatura (ley de Gay-Lussac).\nRelación de cantidad de gas y volumen (Ley de Avogadro).\nLey Combinada.\nEcuación de los gases Ideales.\nLey de Dalton (presiones parciales).\nLey de Graham (efusión del gas).",
+      "procedimental": "Resolución de problemas de aplicación de las leyes de los gases.\nRepresentación gráfica del comportamiento de los gases.",
+      "actitudinal": "Sensibilización sobre los problemas atmosféricos que se derivan de la emisión de gases contaminantes.",
+      "indicadores": "Resuelve problemas aplicando las leyes de los gases mediante prácticas individuales y grupales, experiencias de laboratorio simulaciones a través de software.\nRelaciona la aplicación de las propiedades y las leyes de los gases con situaciones propias del entorno.",
+      "actividades": "Prácticas sobre problemas de aplicación de las leyes de los gases.\nElaboración e interpretación de gráficos que representen la relación entre variables en las leyes de los gases.\nLaboratorios prácticos y/o virtuales donde se apliquen y expliquen las leyes de los gases.\nSustentación oral sobre la aplicación de los gases en el entorno, cuerpo humano, industria (intercambio gaseoso en los alvéolos, contaminación atmosférica, gases refrigerantes en aires acondicionados, refrigeradora, uso de nitrógeno en la cocina, uso de gases a nivel hospitalario, entre otros).",
+      "obj": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Biología",
+  "grado": "11°",
+  "horas": "5",
+  "bachiller": "Ciencias",
+  "programa": "Biología 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Conocimiento e interacción con el mundo físico",
+   "Tratamiento de la información y competencia digital",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Organización de la vida: bioenergética",
+    "objetivos": "Explica la relación entre las leyes de la termodinámica y los procesos metabólicos celulares, a través de modelos científicos, para comprender su impacto en la bioenergética.\nFormula explicaciones científicas mediante la práctica y el análisis de datos experimentales que sustentan cómo los procesos metabólicos contribuyen a la continuidad de los seres vivos.\nCompara los procesos de anabolismo y catabolismo para reconocer su importancia en la energía celular y su relación con la sostenibilidad ambiental, mediante cuadros comparativos, análisis de datos experimentales y estudios de caso.",
+    "temas": [
+     {
+      "tema": "Termodinámica aplicada a la Biología",
+      "conceptual": "¿Qué es la energía?\nTipos de energía:\nEnergía Potencial y Cinética (Energía Química sostiene la vida).\nLeyes de la termodinámica.\nPrimera y Segunda Ley de la Termodinámica.\nAportes de la termodinámica a la Biología (Carnot, Clausius, etc.).\nLa energía se transforma durante las reacciones químicas.\nIntroducción a las reacciones endergónicas y exergónicas y su energía de activación.",
+      "procedimental": "Diferencia entre ejemplos cotidianos de conservación y transformación de la energía mediante esquemas y comparaciones.\nAplicación de las leyes que tratan sobre energía y sus transformaciones.\nConstrucción de línea de tiempo con los aportes de diversos científicos al estudio de la termodinámica en procesos bioquímicos.\nIdentificación de reacciones exergónicas y endergónicas cotidianas a través de la observación de cambios de temperatura en el entorno.\nConstrucción e interpretación de esquemas/gráficos de distintas reacciones para diferenciar el estado inicial (reactivos) del estado final (productos) y el complejo activado.",
+      "actitudinal": "Valoración de la importancia de las leyes físicas en la comprensión de la biología, mostrando respeto por el rigor científico.\nInterés por conocer cómo el organismo obtiene la energía que necesita.\nMuestra interés y respeto por la historia de la ciencia y sus protagonistas.\nReconocimiento de la importancia de las reacciones que absorben y liberan energía en procesos de la vida diaria.\nDisposición para utilizar datos cuantitativos y modelos científicos al explicar fenómenos biológicos complejo con rigor y objetividad científica.",
+      "indicadores": "Analiza la transformación de energía en procesos químicos sencillos como base para entender procesos del metabolismo celular.\nUtiliza adecuadamente el equipo de laboratorio para comprender los procesos metabólicos.\nRelaciona las leyes de la termodinámica con el metabolismo celular.\nExplica con claridad cómo los aportes de científicos han influido en la evolución del conocimiento bioenergético y del campo de la ciencia y de la física.\nDiferencia con precisión las reacciones exergónicas de las endergónicas mediante el cálculo o interpretación de cambio en la energía libre.\nExplica el rol de la energía de activación como una barrera energética y cómo las enzimas facilitan los procesos vitales al reducir dicha barrera.",
+      "actividades": "Experimenta el flujo de energía utilizando un calorímetro casero para interpretar que los procesos biológicos liberan energía en forma de calor.\nElabora informes protocolares de las actividades (laboratorios, talleres, etc), sobre la energía.\nAnálisis de los espacios temporales en que ocurrieron los aportes de la termodinámica a la biología.\nExplica el perfil energético de una reacción (ej. combustión de glucosa) identificando reactivos, productos y evidencia del tipo de reacción.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Metabolismo celular",
+      "conceptual": "Anabolismo (Reacciones endergónicas).\nCatabolismo (Reacciones Exergónicas).\nSíntesis de ATP como moneda energética de la célula.\nReacciones acopladas y sus intermediarios.\nContribuciones de Hans Krebs, Fritz Lipman y otros científicos a la historia de la conceptualización del metabolismo celular.",
+      "procedimental": "Comparación entre tipos de metabolismo y el papel de la síntesis de ATP utilizando modelos (diagramas, esquemas, cuadros comparativos, etc), para analizar las reacciones acopladas.\nInfiere la relación de las leyes de la termodinámica con el metabolismo celular estableciendo relaciones.\nCaptación y tratamiento matemático de datos experimentales simulado o real.\nIntegración de las contribuciones de Hans Krebs y Fritz Lipman y otros científicos al desarrollo del conocimiento del metabolismo celular en cuadros comparativos.",
+      "actitudinal": "Valoración de la complementariedad de los procesos metabólicos en el mantenimiento de la vida y la salud.\nValora la importancia de la energía y el metabolismo celular en la vida, mantenimiento de la salud y prevención de enfermedades.\nDesarrolla una actitud crítica y reflexiva frente a la investigación científica sobre energía y metabolismo celular, considerando sus limitaciones.\nReconoce las contribuciones de científicos en el estudio del metabolismo celular y su impacto en la comprensión de la biología y la medicina.",
+      "indicadores": "Diferencia con precisión los procesos del metabolismo celular relacionándolos con la síntesis de ATP a partir de datos experimentales o simulados.\nExpone, con claridad, coherencia y precisión las contribuciones de los científicos al estudio del metabolismo celular, comparando sus aportes e impacto al campo disciplinar.",
+      "actividades": "Elabora un artículo periodístico donde explique cómo la energía se transforma durante las reacciones químicas utilizando lenguaje, objetividad y rigor científico.\nAnaliza modelos de las rutas metabólicas como recurso para sustentar ideas, elaborar preguntas e hipótesis.\nInvestiga acerca de la causa metabólica de distintas enfermedades y su control para mejor calidad de vida.\nRedacta informe de laboratorio según lineamientos científicos y con normativa APA para interpretar y comunicar sus datos experimentales y socializarlos en clase.\nElabora un cuadro comparativo en el que identifica y analiza los aportes de al menos tres científicos relevantes. (Pasteur, Krebs, Lipman y Mitchell).",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Factores que afectan la acción enzimática",
+      "conceptual": "Influencia de la temperatura, pH, concentración de sustrato, concentración de enzima, toxinas, medicamentos.",
+      "procedimental": "Argumenta a partir de datos experimentales los diversos factores fisicoquímicos que afectan la acción enzimática.",
+      "actitudinal": "Disposición para trabajar disciplinadam ente en equipo según normas de bioseguridad y convivencia.\nObserva la toma de datos experimentales con rigor científico y ética.",
+      "indicadores": "Interpreta, críticamente, los resultados de experimentos que evidencian la actividad enzimática, demostrando comprensión y análisis crítico.\nExplica con claridad el flujo de energía en un modelo o diagrama, identificando el papel de las enzimas como catalizadores y la función del ATP como una molécula clave en las reacciones acopladas.\nEvalúa críticamente los resultados de experimentos sobre actividad enzimática, estableciendo conclusiones fundamentadas y pertinentes.",
+      "actividades": "Desarrolla experimentos para observar cómo varían las reacciones enzimáticas bajo diferentes condiciones.\nRedacta y sustenta reportes de laboratorio, haciendo énfasis en las habilidades de pensamiento científico y uso de las herramientas matemáticas para comunicar sus datos experimentales.\nDesarrolla un experimento, donde se observe el efecto de diversos factores sobre la actividad de una enzima.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Fotosíntesis",
+      "conceptual": "Fotosíntesis  Desarrollo histórico del concepto de fotosíntesis: De Van Helmont a Rudolph Marcus.\nLa fotosíntesis como proceso captador de la energía que entra al planeta y como proceso transformador de la energía lumínica en química.\nEstructuras fotosintéticas (hoja, cloroplasto, pigmentos fotosintéticos).\nReacciones dependientes de la luz y no dependientes de la luz.\nMoléculas transportadoras de electrones.\nProductos fotosintéticos.\nFotosíntesis como principal proceso biológico que secuestra el carbono de la atmósfera y cambio climático.\nFactores que afectan la fotosíntesis.\nEl calentamiento global como un fenómeno natural a través del tiempo.",
+      "procedimental": "Argumentación de la dinámica del proceso que permite la transformación de la energía luminosa en energía química en organismos fotosintéticos.\nExperimentación para conocer y analizar los componentes fotosintéticos, producción de glucosa y oxígeno.\nAnálisis de la ruta fotosintética en diversos escenarios para realizar predicciones e inferencias.\nParticipación en debates sobre el papel de la fotosíntesis en los paradigmas de cambio climático actual.\nAnálisis de datos históricos sobre el calentamiento global (gráficos, simuladores, etc.).\nInterpretación de datos históricos de fluctuaciones de temperatura desde las eras antiguas hasta nuestra época para realizar hipótesis sobre el cambio climático.\nEstimación de la “huella de carbono”, para calcular las emisiones personales, por aula y por colegio, y demostrar el desequilibrio entre el CO₂ que emitimos y el que absorbe la naturaleza.",
+      "actitudinal": "Interés por la importancia biológica de la fotosíntesis.\nReconocimiento de la importancia de la fotosíntesis en la producción de oxígeno y glucosa para la vida en la biósfera, utilizando evidencia científica.\nValoración de la argumentación científica basada en evidencias como mecanismo para fortalecer las habilidades y prácticas científicas.\nDesarrollo del pensamiento crítico frente a la evidencia científica versus la no científica que circula en redes sobre el calentamiento global.\nDisposición al diálogo respetuoso, crítico y colaborativo en foros y debates sobre la relación entre fotosíntesis y cambio climático.\nValora críticamente el impacto humano sobre los ciclos biogeoquímicos y compromiso ético hacia la reducción de la huella de carbono personal y colectiva.",
+      "indicadores": "Interpreta críticamente el mecanismo de la fotosíntesis, mediante el análisis de experimentos propios y de científicos a lo largo de la historia, contrastándolos con modelos teóricos.\nArgumenta científicamente cómo los organismos fotosintéticos transforman la energía luminosa en energía química, destacando sus fases e importancia vital.\nRealiza experimentos rigurosos para medir la tasa fotosintética en diferentes condiciones ambientales (intensidad de luz, concentración de CO₂ o temperatura).\nInterpreta con claridad la relación causal entre la fotosíntesis, como proceso biológico fundamental, y su impacto en la mitigación del cambio climático.\nCompara datos experimentales sobre el consumo de oxígeno y la producción de dióxido de carbono en organismos bajo distintas condiciones, relacionándolos con la problemática del cambio climático.\nDemuestra con propiedad cómo la deforestación y la pérdida de organismos fotosintéticos contribuyen al aumento de gases de efecto invernadero en la atmósfera.",
+      "actividades": "Narra un cuento utilizando una línea de tiempo con los aportes de científicos a la fotosíntesis, relacionándolos con las experiencias de laboratorio.\nDesarrolla un debate científico guiado para defender la fase luminosa y la fase oscura de la fotosíntesis.\nElabora un reporte minucioso de la observación microscópica de las estructuras y componentes fotosintéticos, mediante el uso de cortes frescos, preparaciones fijas o el apoyo en modelos didácticos como fotografías y simuladores.\nElabora reportes de experiencias de laboratorio sobre la producción de oxígeno y glucosa, como productos de la fotosíntesis, utilizando el informe V de Gowin y siguiendo los pasos del método científico y las normas APA.\nAnaliza datos experimentales, que muestren la tasa de consumo de oxígeno o la producción de dióxido de carbono en organismos, bajo diferentes condiciones.\nParticipa en foros, debates, mesas redondas sobre la relación entre fotosíntesis y cambio climático.",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Respiración celular",
+      "conceptual": "Respiración celular como mecanismo de liberación y flujo de energía de los productos de la fotosíntesis.\nEstructuras celulares (La Mitocondria).\nMoléculas transportadoras de electrones.\nGlucólisis y respiración celular como procesos de la descomposición y extracción de la energía de la glucosa.\nLa fermentación permite la glucólisis en condiciones anaerobias.\nFormación de ATP en las vías de fermentación.\nProductos y subproductos de la respiración celular.\nLa fermentación en la industria alimentaria.",
+      "procedimental": "Caracterización de los procesos que utiliza la célula para la obtención de energía metabólica que hace posible sus funciones vitales.\nExperimentación para investigar los componentes y productos de la respiración celular.\nComparación de la eficiencia energética en los procesos de respiración y fermentación celular mediante experimentos.\nDiseño de propuestas de mejora nutricional para deportistas, según el tipo de metabolismo predominante.\nAnálisis de casos, donde la respiración celular se ve comprometida (ej. hipoxia, enfermedades mitocondriales).\nElaboración de productos alimenticios derivados de distintos tipos de fermentación, mediante trabajo colaborativo e interdisciplinario.",
+      "actitudinal": "Valoración de la importancia que tiene la respiración celular en la industria de los alimentos.\nConcientización sobre cómo el conocimiento de las rutas metabólicas ha sido aprovechado por la industria alimentaria.\nInterés por desarrollar una propuesta de mejora en la nutrición del ser humano común y los deportista, basada en la respiración celular.\nReconocimiento de la importancia de la buena utilización de la fermentación para la producción de diversos productos alimenticios, tanto en el aspecto nutricional como económico.",
+      "indicadores": "Representa con precisión las etapas clave de la respiración celular (glucólisis, ciclo de Krebs y fosforilación oxidativa) en sus respectivos compartimentos celulares.\nExplica, mediante modelos, el flujo de energía y la función del oxígeno como aceptor final de electrones, la diferencia en la producción de ATP entre la respiración aeróbica y anaeróbica.\nDemuestra la importancia de la respiración celular para mejorar la nutrición de personas y deportistas, fundamentando su juicio en experimentos y evidencias científicas.\nAnaliza cómo los factores ambientales y fisiológicos modifican la eficiencia de la respiración celular, argumentando las consecuencias metabólicas que generan en el organismo.\nExplica los procesos de fermentación empleados en la industria alimentaria, destacando sus aplicaciones y efectos en la producción y conservación de alimentos.",
+      "actividades": "Desarrolla un reporte comparativo donde vincule la teoría (etapas y compartimentos) con la evidencia experimental (variaciones en consumo de O₂ y producción de CO₂).\nElabora un modelo gráfico que represente el flujo de energía en la respiración celular, así como la diferencia en la producción de ATP entre la respiración aeróbica y la anaeróbica.\nRealiza experimento comparativo de eficiencia energética celular.\nDesarrolla una propuesta nutricional basada en la respiración celular.\nRedacta un informe sobre los procesos de fermentación aplicados en la industria alimentaria, integrando sus usos y efectos en la producción y conservación de alimentos.\nElabora productos fermentados en el laboratorio y sustenta teóricamente sus resultados, ponderando los beneficios para la salud y la industria.",
+      "obj": [
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Continuidad de la vida: genética",
+    "objetivos": "Analiza la estructura molecular de los ácidos nucleicos para argumentar cómo las mutaciones modifican la función y las características de un organismo y su relación con una enfermedad o fenotipo determinado.\nDiseña modelos para predecir los patrones de herencia de genes ligados al sexo y autosómicos, aplicando los principios de la teoría de Sutton y Boveri.\nEvalúa críticamente la segregación cromosómica durante la meiosis y las implicaciones de la manipulación genética en la medicina y la agricultura y sus dilemas éticos.",
+    "temas": [
+     {
+      "tema": "Biología molecular",
+      "conceptual": "Ácidos nucleicos: estructura y función (ADN y ARN).\nRelación entre cromosoma, gen, locus, ADN y mutación.",
+      "procedimental": "Análisis de modelos moleculares de ADN y ARN para interpretar la relación entre su estructura tridimensional y su función biológica.\nExplicación de la idea de gen, locus, cromosoma y ADN, utilizando modelos científicos.",
+      "actitudinal": "Valoración de la precisión en la construcción del modelo del ADN y ARN y la información genética que brindan para comprender la estructura y funcionamiento de la molécula.",
+      "indicadores": "Explica la diferencia estructural de la molécula del ADN y ARN utilizando un modelo 3D.\nDebate las similitudes y diferencias de distintos segmentos de la molécula del ADN y su etiquetado.",
+      "actividades": "Utiliza modelo de ADN y ARN de materiales reciclables o simuladores respetando las unidades para sustentar ideas.\nConstruye un cuadro comparativo para relacionar conceptos de ADN, gen, locus, cromosoma y mutación.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Bases cromosómicas de la genética",
+      "conceptual": "Teoría cromosómica.\nTrabajo de Walter Sutton y Theodor Boveri.\nAportes de Thomas Morgan.\nAutosomas.\nCromosomas sexuales y determinación del sexo.",
+      "procedimental": "Modelización de la herencia de rasgos ligados al sexo y la segregación cromosómica durante la meiosis, utilizando diagramas (cuadros de Punnett y pedigrí), simulaciones y/o experimentos con insectos como la Drosophila.\nResolución de problemas de genes ligados e influenciados por el sexo.",
+      "actitudinal": "Apreciación del rigor científico al reconocer la importancia de los trabajos de Sutton, Boveri y Morgan en el desarrollo de la teoría cromosómica.\nValoración, respeto y cuidado por la vida y libertad de las especies empleadas en los experimentos.\nInterés por tomar en cuenta los antecedentes genéticos familiares de la pareja a elegir para disminuir la trasmisión de condiciones genéticas comprometedoras.",
+      "indicadores": "Interpreta críticamente los trabajos de científicos genetistas que llevaron al establecimiento de la teoría cromosómica de la herencia mediante cuadros o gráficos.\nResuelve correctamente problemas de herencia de rasgos ligados al sexo, aplicando los principios de la segregación cromosómica en la meiosis con diagramas de Punnett y árboles genealógicos.\nUtiliza adecuadamente modelos científicos para explicar las diferencias entre los distintos tipos de mutaciones.",
+      "actividades": "Dibuja un mapa conceptual de los aportes de los genetistas que participaron en establecer la Teoría Cromosómica de la herencia.\nDesarrolla, en parejas, problemas de herencia de rasgos ligados al sexo, aplicando los principios de la segregación cromosómica en la meiosis.\nElabora diagramas de Punnett y árboles genealógicos sobre problemas genéticos que involucran distintos tipos de mutaciones.",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Mutaciones génicas y cromosómicas",
+      "conceptual": "Mutaciones génicas o puntuales.\nGenes ligados e influenciados por el sexo.\nMutaciones numéricas o no disyunción.\nMutaciones autosómicas y sexuales.\nMutaciones estructurales.\nCausas de mutaciones espontáneas (errores internos) e inducidas (agentes externos en el ADN).\nLa edición de genes.\nAlgunas herramientas para la edición de genes.\nBioética en la edición de genes.\nÉtica en la edición de células germinales y somáticas.\nÉtica en la utilización de terapias y mejoramiento genético.\n¿Quién decide qué es defecto y qué es mejora? Edición de genes y eugenesia.",
+      "procedimental": "Interpretación de cuadros de Punnett, pedigrís, y cariotipos para predecir los patrones de herencia de mutaciones puntuales y cromosómicas en poblaciones.\nInvestigación en torno a estudios de casos sobre diferentes situaciones que generan mutaciones en el ADN.\nConstrucción de esquemas sobre las herramientas y técnicas fundamentales de la modificación genética.\nAnaliza dilemas éticos de diferentes estudios de casos reales para debatir ideas.",
+      "actitudinal": "Conciencia crítica sobre el impacto de las mutaciones en la salud humana y la variabilidad biológica.\nResponsabilidad ética en el debate sobre los usos y las limitaciones de las tecnologías genéticas.\nReflexión crítica sobre las implicaciones sociales, económicas, éticas y ambientales de la manipulación genética en la producción de alimentos, el tratamiento de enfermedades y la biotecnología.\nInterés crítico, ético y reflexivo al explicar organismos transgénicos e identificar las técnicas fundamentales de modificación genética.",
+      "indicadores": "Utiliza adecuadamente modelos científicos para explicar las diferencias entre los distintos tipos de mutaciones.\nDebate las causas y las consecuencias de cada tipo de mutación, prestando especial atención a los patrones de herencia de los genes ligados e influenciados por el sexo, y a cómo estas alteraciones pueden impactar la salud y la variabilidad genética en las poblaciones.\nExplica los conceptos de organismo transgénico, describiendo los pasos clave de la tecnología del ADN recombinante para su creación.\nIdentifica las herramientas y técnicas fundamentales, como las enzimas de restricción, la PCR, TALEN, ZFN, CRISPR-Cas9, vectores, clonación molecular y la electroforesis, y justifica su rol específico en el proceso de modificación genética.",
+      "actividades": "Elabora diagramas de Punnett y árboles genealógicos sobre problemas genéticos que involucran distintos tipos de mutaciones.\nParticipa en debates o foros a partir del estudio de casos sobre diferentes situaciones que generan mutaciones en el ADN.\nElabora un esquema explicativo sobre las herramientas y técnicas fundamentales de la modificación genética, empleando esquemas, simulaciones y recursos visuales.\nDebate con argumentos científicos y criterios bioéticos su postura sobre el uso de biotecnología para el mejoramiento genético, considerando principios de equidad, seguridad biológica y el impacto en la biodiversidad humana.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Diversidad de la vida: biodiversidad",
+    "objetivos": "Analiza críticamente las teorías evolutivas para establecer su relación con el origen de las especies y los cambios evolutivos como procesos naturales, en el contexto de la biodiversidad panameña y con apoyo en fuentes científicas.\nClasifica de forma comparativa los seres vivos según categorías taxonómicas, en actividades de análisis que permitan comprender la biodiversidad biológica y su ordenamiento científico.\nValora críticamente la biodiversidad mediante el estudio de su clasificación y rasgos distintivos, en procesos de reflexión que argumenten su relevancia ecosocial y promuevan estrategias locales de preservación.",
+    "temas": [
+     {
+      "tema": "Teorías evolutivas",
+      "conceptual": "Evolución y biodiversidad.\nOrigen de la vida: fijismo, transformismo, lamarckismo, darwinismo, neodarwinismo y teoría sintética de la evolución.\nConceptos fundamentales de evolución: variabilidad, selección natural, mutación, deriva genética, flujo génico y adaptación.",
+      "procedimental": "Descripción de las ideas evolucionistas.\nLectura crítica y comparativa de textos científicos sobre teorías evolutivas.\nConstrucción de cuadros comparativos, mapas conceptuales y líneas de tiempo sobre conceptos fundamentales relacionados con la evolución de las especies.",
+      "actitudinal": "Reconocimiento de la importancia que tienen las teorías evolutivas para la biología.\nValoración de la diversidad biológica como patrimonio natural y cultural de Panamá.\nRespeto hacia la evidencia científica.\nPensamiento crítico frente a posturas evolutivas.",
+      "indicadores": "Explica con precisión los fundamentos de las principales teorías evolutivas, identificando semejanzas y diferencias entre ellas.\nRelaciona adecuadamente los conceptos de variabilidad, selección natural, mutación y adaptación con ejemplos de organismos actuales.",
+      "actividades": "Debate académicamente las principales teorías evolutivas, contrastando las semejanzas y diferencias entre ellas.\nSustenta información de un cuadro comparativo sobre los conceptos de variabilidad, selección natural, mutación y adaptación, utilizando casos concretos.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Evidencias evolutivas",
+      "conceptual": "Paleontológica.\nAnatomía comparada.\nGenética molecular.\nEmbriológica.",
+      "procedimental": "Interpretación de evidencias biológicas (fósiles, homologías, registros genéticos) como soporte de la evolución.\nComparación de embriones vertebrados.\nRedacción de ensayo sobre estudio de evolución de las especies, aplicando estilo de las Normas APA.",
+      "actitudinal": "Reconocimiento de la importancia del rigor académico en el uso de fuentes científicas.\nManifiesta respeto y apertura al debate científico sobre las teorías y evidencias biológicas, evitando posturas dogmáticas.",
+      "indicadores": "Interpreta con rigor evidencias biológicas (fósiles, anatomía comparada, biogeografía) como pruebas que sustentan la evolución.\nIdentifica con precisión y explica evidencias científicas (fósiles, homologías, genética molecular) que respaldan la evolución de las especies.",
+      "actividades": "Estudio de caso sobre la especiación en las islas Galápagos y reporte por medio de infografía grupal que ilustre el caso, identificando el tipo de caso.\nDibuja un mapa conceptual que muestre las homologías y explique su valor como evidencia de la evolución.\nRedacta informe grupal (oral y escrito) sobre las especies, la proximidad genética y cómo esto respalda la teoría evolutiva.\nTaller de síntesis visual sobre las teorías evolutivas. (Lamarckismo, Darwinismo, Neodarwinismo [Síntesis Moderna], y teorías actuales como Equilibrio Puntuado).\nRedacta ensayo argumentativo sobre el estudio de la evolución de especies, empleando citación al estilo de las Normas APA.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Biodiversidad y procesos de cambio evolutivo",
+      "conceptual": "Definición.\nNiveles: genético, específico, ecosistémico.\nImportancia ecológica.\nBiodiversidad en Panamá.\nEndemismo.\nEspecies emblemáticas.\nEcosistemas representativos.\nRol de la investigación científica y las fuentes académicas en el estudio de la evolución y la biodiversidad.\nManifestaciones de la biodiversidad panameña como resultado de procesos evolutivos (especies endémicas y ecosistemas representativos).\nProcesos naturales de cambio evolutivo.\nMutación.\nSelección natural.\nAdaptación.",
+      "procedimental": "Localización de las zonas biogeográficas.\nAnálisis de casos y ejemplos de biodiversidad panameña a la luz de teorías evolutivas.\nBúsqueda, selección y validación de fuentes científicas confiables (Scielo, Redalyc, Scopus, DOAJ) para fundamentar análisis.\nUso de recursos digitales (bases de datos, plataformas de biodiversidad panameña como STRI o Mi Ambiente) para recopilar y analizar información.\nVisita a sitios arqueológicos nacionales para observar las evidencias de diversos fósiles en el istmo de Panamá.",
+      "actitudinal": "Compromiso con la conservación de especies y ecosistemas locales.\nSensibilidad hacia la protección del medio ambiente y la responsabilidad ciudadana en la preservación de la biodiversidad panameña.\nValoración de la diversidad biológica como patrimonio natural y cultural de Panamá.\nRespeto hacia la evidencia científica frente a posturas no fundamentadas.",
+      "indicadores": "Evalúa críticamente textos científicos sobre evolución y biodiversidad, utilizando fuentes académicas confiables y pertinentes.\nInterpreta con claridad el proceso de especiación (alopátrica, simpátrica, peripátrica, parapátrica) relacionándolo con casos concretos de biodiversidad.\nSustenta con adecuación la relación entre evolución y biodiversidad panameña mediante el uso de fuentes académicas indexadas.\nUtiliza eficientemente los recursos digitales y bases de datos científicas para recopilar, organizar y analizar información sobre especies y ecosistemas nacionales.\nEmplea correctamente las fuentes, citas y referencias en trabajos escritos, evidenciando honestidad académica y respeto al derecho de autor.",
+      "actividades": "Elabora una presentación digital (PPT, Canva, Genially), fundamentada en literatura indexada para exponer la argumentación sobre el estudio de la evolución y biodiversidad de las especies.\nElabora presentación digital en la que sustenta la relación entre evolución y biodiversidad panameña mediante el uso de fuentes académicas indexadas, imágenes, videos, entre otros, y la socializa en clases.",
+      "obj": [
+       0,
+       2
+      ]
+     },
+     {
+      "tema": "Introducción a la taxonomía",
+      "conceptual": "Principios de la taxonomía biológica: categorías jerárquicas (reino, filo/división, clase, orden, familia, género, especie).\nPrincipales criterios de clasificación: morfológicos, anatómicos, genéticos y moleculares.\nImportancia de la taxonomía en la comprensión y conservación de la biodiversidad biológica.",
+      "procedimental": "Aplicación de criterios taxonómicos para identificar y clasificar a los seres vivos, utilizando correctamente las reglas de la nomenclatura binominal de Linneo.\nParticipación en debates sobre criterios de clasificación.\nElaboración de esquemas o diagramas que representen jerarquías taxonómicas de grupos de organismos.\nOrdenamiento de especímenes pertenecientes a diferentes categorías utilizando claves taxonómicas sencillas o confeccionadas por sí mismo.\nInvestigación documentada de los aspectos prácticos acerca de la función que realizan los organismos de los distintos reinos en la vida cotidiana del ser humano.",
+      "actitudinal": "Valoración del ordenamiento científico como base para comprender la biodiversidad.\nRespeto hacia la diversidad biológica y reconocimiento de su valor en los ecosistemas locales.\nDisposición al trabajo colaborativo y riguroso en actividades de clasificación y análisis.\nRespeto por las diversas especies de su entorno como parte integral de la naturaleza.\nValora la importancia económica, médica y social de los seres vivos.\nParticipa en iniciativas escolares relacionadas con la conservación de la biodiversidad.",
+      "indicadores": "Explica con claridad las categorías jerárquicas de la taxonomía, ejemplificando con organismos locales.\nArgumenta con seguridad las ventajas y limitaciones de los criterios morfológicos, anatómicos, genéticos y moleculares en la clasificación de seres vivos.\nAplica correctamente claves dicotómicas para clasificar organismos hasta el nivel de especie, justificando las decisiones tomadas.\nValora la importancia de la taxonomía como herramienta científica para la comprensión y conservación de la biodiversidad panameña.\nParticipa activamente y con respeto en proyectos colaborativos que integren clasificación taxonómica y propuestas -de conservación de ecosistemas locales.",
+      "actividades": "Construye una línea jerárquica interactiva sobre la clasificación de los seres vivos.\nParticipa en un debate guiado sobre criterios de clasificación.\nElabora un cuadro comparativo taxonómico con ejemplos de especies seleccionadas, destacando sus semejanzas y diferencias en cada nivel de clasificación.\nParticipa en un foro reflexivo titulado “Taxonomía y la conservación”, en el que discute la relevancia de la clasificación biológica para la biodiversidad panameña.\nConstruye una clave dicotómica con especies panameñas, utilizando características observables para facilitar su clasificación.\nDesarrolla un laboratorio de clasificación taxonómica, donde aplica claves dicotómicas para identificar organismos locales hasta el nivel de especie, empleando guías taxonómicas y registros de observación.",
+      "obj": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 4. Interacciones de la vida: ecología de población",
+    "objetivos": "Analiza los principios que rigen la ecología de poblaciones, con énfasis en la identificación de los factores determinantes, permitiendo la comprensión de las dinámicas ecológicas, dentro de una estructura social específica.\nEvalúa críticamente el tamaño poblacional en comunidades biológicas mediante estudios de campo y análisis de datos gráficos, integrando modelos ecológicos para proponer estrategias de manejo y conservación que favorezcan la sostenibilidad de los ecosistemas.",
+    "temas": [
+     {
+      "tema": "Introducción a la ecología de población",
+      "conceptual": "Ecología de población.\nConceptos de ecología poblacional.\nCaracterísticas de la población.\nDistribución geográfica.\nDensidad.\nTasa de crecimiento.\nEstructura social.\nCurvas de crecimiento.\nEstrategias reproductivas de la especie en una población.\nTamaño de las poblaciones.\nCompetencias (intraespecíficas e interespecíficas).",
+      "procedimental": "Representación e interpretación del crecimiento poblacional por medio de gráficas (natalidad, mortalidad, crecimiento).\nIntegración de elementos de demografía ecológica, competencia interespecífica, intraespecífica, migración y capacidad de carga.\nIdentificación de las competencias intraespecíficas, interespecíficas, excluyente y equitativa.\nInterpretación de las curvas de supervivencia.\nUtilización de tablas y gráficos para representar poblaciones.",
+      "actitudinal": "Reflexión del papel que juega el ser humano en el crecimiento de las poblaciones.\nRespeto por todas las formas de vida.\nDemuestra respeto por todas las formas de vida al reconocer la importancia de cada organismo en las dinámicas poblacionales.\nAprecio por la diversidad de las especies y su rol en la estabilidad de los ecosistemas locales y globales.\nParticipa con interés en actividades de observación y registro de poblaciones en el campo, cuidando de no alterar el ecosistema.\nCoopera con sus compañeros durante la recolección y análisis de información sobre poblaciones biológicas.",
+      "indicadores": "Analiza críticamente las características generales de las estructuras poblacionales.\nSeñala con precisión los factores que determinan el tamaño de una población.\nIdentifica con claridad el concepto de tamaño poblacional en ejemplos sencillos de comunidades biológicas.\nReconoce con exactitud elementos básicos (número de individuos, área o volumen) en tablas y gráficos de poblaciones.\nDescribe con rigor el tamaño poblacional, considerando su relación con factores ambientales.",
+      "actividades": "Con apoyo de Google Earth, construye un mapa digital que muestre el patrón de distribución de una especie seleccionada (local o global) y explica los factores que determinan su dispersión.\nRedacta informe ecológico breve sobre una especie local, por ejemplo: iguana verde, garza blanca, mangle rojo, donde describa los factores que regulan su población.\nDiseña una propuesta grupal de censo ecológico para una especie (aves urbanas, árboles en áreas verdes, polinizadores) de su comunidad.\nRealiza proyectos de simulación digital (PhET, NetLogo, GeoGebra) donde representa el crecimiento poblacional de alguna especie en distintos escenarios.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Educación ambiental",
+      "conceptual": "Efecto de las acciones humanas (antropogénicas) en el equilibrio ecológico.\nValoración de la biodiversidad.\nImportancia de conservar los ecosistemas y evitar su deterioro.",
+      "procedimental": "Aplicación de técnicas de observación en el entorno escolar y comunitario para identificar evidencias de contaminación, deforestación o pérdida de biodiversidad.\nElaboración de tablas y gráficas para representar cambios en la biodiversidad o en la calidad ambiental local.\nAnálisis de informes, artículos y noticias científicas sobre impactos de actividades humanas (urbanización, agricultura intensiva, sobrepesca, contaminación industrial).",
+      "actitudinal": "Asume una actitud responsable frente al impacto de las actividades humanas sobre los ecosistemas locales y globales.\nManifiesta disposición para reducir su huella ecológica mediante hábitos sostenibles (uso racional de agua energía y materiales).\nReconocimiento de la importancia de cada especie para el equilibrio ecológico y evita conductas que afecten su conservación.\nColaboración en iniciativas colectivas orientadas a la mitigación del impacto ambiental.",
+      "indicadores": "Argumenta con responsabilidad la importancia de la conservación de los ecosistemas a partir del análisis poblacional.",
+      "actividades": "Calcula su huella ecológica mediante una herramienta digital (Footprint Calculator o WWF Footprint Calculator) y reflexiona en un diario sobre los resultados obtenidos, conectando sus hábitos con el impacto ecológico.\nRepresenta, mediante tarjetas o diagramas, una acción humana (ej. vertido de agroquímicos) y traza su cadena de consecuencias ecológicas.\nDesarrolla un proyecto ambiental orientado a mitigar impactos locales: reciclaje en la escuela, compostaje, reforestación, campaña antiplástico o sensibilización sobre consumo responsable.\nOrganiza campaña (afiches, reels, podcast, infografías) para sensibilizar sobre cómo sus acciones afectan el equilibrio ecológico, utilizando mensajes persuasivos y datos científicos.",
+      "obj": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Contabilidad",
+  "grado": "11°",
+  "horas": "",
+  "bachiller": "Contabilidad",
+  "programa": "Contabilidad 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Razonamiento lógico-matemático",
+   "Tratamiento de la información y competencia digital",
+   "Autonomía e iniciativa personal"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Contabilidad básica",
+    "objetivos": "Reconoce la importancia de la normativa y los procedimientos que regulan la aplicación del ITBMS.\nEjecuta los procesos administrativos y contables en ámbitos personales y comerciales conforme a los principios del registro financiero.\nAplica transacciones comerciales con y sin ITBMS, utilizando de manera adecuada un software contable.\nElabora documentación y formularios contables para simular el ciclo contable avanzado mediante el uso de un software contable.",
+    "temas": [
+     {
+      "tema": "Impuesto de transferencia de bienes muebles y servicios (ITBMS)",
+      "conceptual": "Concepto e importancia.\nLeyes y decretos que lo reglamentan.\nRegistro contable del ITBMS.\nPresentación del ITBMS.",
+      "procedimental": "Aplicación de la normativa vigente para el cálculo del ITBMS en operaciones comerciales.\nConfiguración del ITBMS en una empresa comercial mediante software contable.\nRegistro de transacciones comerciales con y sin ITBMS utilizando software contable.",
+      "actitudinal": "Valoración de la importancia legal y fiscal del ITBMS en la actividad comercial.\nPrecisión en el análisis y registro del ITBMS en las operaciones contables.\nResponsabilidad en el manejo de la información tributaria registrada en software contable.",
+      "indicadores": "Identifica la normativa que regula el ITBMS y su aplicación en operaciones comerciales.\nConfigura correctamente la tasa del ITBMS en el software contable.\nRegistra adecuadamente las transacciones comerciales con y sin ITBMS en el software contable.\nReporta el ITBMS mediante la plataforma e-Tax 2.0 utilizando el formulario N.° 430.",
+      "actividades": "Investiga el concepto, importancia y normativa del ITBMS.\nConsulta información oficial en el sitio web de la Dirección General de Ingresos (DGI) y presenta los resultados.\nConfigura la tasa del ITBMS en un software contable para una empresa simulada.\nRegistra transacciones comerciales con y sin ITBMS en el software contable.\nElabora y presenta el reporte del ITBMS mediante e-Tax 2.0 (formulario N.° 430).",
+      "obj": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Caja menuda",
+      "conceptual": "Concepto e importancia.\nProcedimientos contables.",
+      "procedimental": "Constitución del fondo de caja menuda.\nRegistro de los desembolsos.\nReembolso y conciliación del fondo.",
+      "actitudinal": "Valoración del uso adecuado de la caja menuda como herramienta de control interno.",
+      "indicadores": "Maneja correctamente los procedimientos del fondo de caja menuda.\nAplica el proceso contable de la caja menuda en situaciones simuladas.",
+      "actividades": "Expresa sus ideas previas sobre caja menuda en una lluvia de ideas interactiva.\nAnaliza en pequeños grupos, un caso práctico basado en una situación realista de una empresa local, donde deba identificar errores en la gestión de la caja menuda y proponer soluciones.\nDesarrolla, en equipo, simulaciones prácticas del manejo de la caja menuda mediante registros manuales y digitales.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Diario combinado",
+      "conceptual": "Concepto e Importancia.\nVentajas y desventajas.\nLibros auxiliares.\nCuentas por cobrar.\nCuentas por pagar.\nVentas, compras, gastos, comprobante de diario.",
+      "procedimental": "Aplicación del diario combinado para el registro integral de las operaciones de un pequeño negocio, utilizando herramientas tecnológicas para su procesamiento y control.\nTraslado a los diferentes libros auxiliares para el registro de las operaciones del negocio en crecimiento y/o expansión.\nRegistro de los totales del diario combinado en un diario general.",
+      "actitudinal": "Apreciación de la conveniencia de realizar registros en el diario combinado.\nInterés en el uso de herramientas tecnológicas para preparar el diario combinado.\nDisposición en el registro de los totales del diario combinado.",
+      "indicadores": "Experimenta a través de simulaciones manuales y tecnológicas el registro y balance de un diario combinado.\nTraslada desde el diario combinado a los libros auxiliares y mayor general.\nDetermina la igualdad entre las cuentas por cobrar y por pagar con los registros en los mayores correspondientes.\nRealiza el registro de los totales del diario combinado en un diario general.",
+      "actividades": "Comenta acerca de las características del diario combinado y delibera sobre el uso de sus diferentes columnas especiales, analizando su función dentro del registro contable.\nResuelve talleres a través de simulaciones manuales y tecnológicas en el diario combinado, los libros auxiliares y mayor general.\nParticipa en el desarrollo de un proyecto que integra el ciclo completo de la contabilidad, registrando las operaciones en un diario combinado y en los libros auxiliares correspondientes, mediante el uso de herramientas tecnológicas.\nRegistra los totales del diario combinado en un diario general.",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Inventario de mercancía",
+      "conceptual": "Concepto y clasificación.\nSistema de control del inventario.\nPeriódico o físico.\nPermanente o perpetuo.\nMétodos para valorar el inventario.\nPEPS.\nCosto promedio.\nCódigo para inventario.\nRegistro del módulo de inventario en un software contable.",
+      "procedimental": "Reconocimiento de los sistemas de control de inventario.\nRealización de cálculos y registros de las tarjetas de control del inventario utilizando software contable.\nRegistro de los productos en el módulo de inventario dentro de un software contable.",
+      "actitudinal": "Interés por comparar la diferencia entre los métodos de inventarios.\nPreparación de tarjetas de inventario acorde al método utilizado.\nValorización en la preparación de las tarjetas de inventario de acuerdo con el método utilizado con herramientas tecnológicas.",
+      "indicadores": "Reconoce y explica la clasificación del inventario de mercancías de acuerdo con las actividades que realiza la empresa.\nDetermina los costos de inventarios según los diferentes métodos utilizados.\nCalcula los costos de ventas en los diferentes métodos de inventarios.\nEvalúa los controles internos aplicados a los inventarios.\nManeja el módulo de inventario de mercancía utilizando el software contable.",
+      "actividades": "Busca información en la web sobre los diferentes tipos de inventarios de mercancías y organiza los hallazgos en un mapa mental, digital o manual, destacando sus características, ventajas y desventajas.\nResuelve problemas sobre los cálculos de los costos sobre los diferentes tipos de inventarios de mercancía.\nParticipa en talleres sobre los sistemas de inventarios. Elabora registros contables de entradas y salidas de mercancía, simula auditorías de inventario y discute en grupo la importancia del control de inventarios para la toma de decisiones empresariales.\nUtiliza el software contable del módulo de inventario para determinar los costos de ventas y controles internos.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Contabilidad avanzada",
+    "objetivos": "Aplica los procedimientos para el tratamiento de la propiedad, planta y equipo, con el fin de calcular la depreciación de los activos fijos mediante distintos métodos y realizar su correspondiente contabilización.\nReconoce los diferentes métodos para la estimación de cuentas malas de acuerdo con la normativa vigente.\nRegistra las variaciones que experimentan los activos fijos durante su vida útil, empleando los distintos métodos de valoración y control.\nDemuestra habilidades y destrezas en el uso de software contable y plataformas gubernamentales relacionadas con la gestión financiera.",
+    "temas": [
+     {
+      "tema": "Propiedad, planta y equipo",
+      "conceptual": "Concepto.\nValoración.\nOperaciones relacionadas.\nGastos capitalizables.\nMejoras.\nGastos no capitalizables.\nMantenimiento.\nReparación.\nPor el uso.\nPor obsolescencia o agotamiento.",
+      "procedimental": "Análisis de las NIIF/NIC sobre propiedad, planta y equipo.\nClasificación de los gastos capitalizables y los que no son capitalizables.\nDeterminación de los procesos aplicados a la propiedad, planta y equipo por uso, obsolescencia y agotamiento.",
+      "actitudinal": "Actitud de reconocer los diferentes cambios que pueden sufrir la propiedad, planta y equipo.\nValora la importancia de diferenciar los activos capitalizables y los no capitalizables.",
+      "indicadores": "Reconoce los diferentes tipos de activos incluidos en propiedad, planta y equipo.\nIdentifica las operaciones que se determinan cuando es capitalizable y no capitalizable.\nRealiza todas las operaciones relacionadas con la propiedad, planta y equipo según la normativa que la regula.",
+      "actividades": "Participa en una lluvia de ideas para analizar el concepto y la importancia de la propiedad, planta y equipo.\nElabora un mapa conceptual que organice los elementos fundamentales de la propiedad, planta y equipo.\nResuelve ejercicios prácticos relacionados con la propiedad, planta y equipo, aplicando los procedimientos de cálculo y registro contable.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Depreciación de planta y equipo",
+      "conceptual": "Concepto.\nFactores de depreciación.\nCosto original.\nValor residual.\nVida útil.\nMétodos de depreciación.\nLínea recta.\nMétodos acelerados.\nDisposición de la propiedad, planta y equipo.\nBienes retirados de servicio.\nDescarte de activos depreciados.\nVenta de activos usados.\nContabilización.",
+      "procedimental": "Determinación de la depreciación anual de los activos no corrientes mediante los diferentes métodos.\nRegistro de la depreciación anual y la depreciación acumulada en los libros contables.\nContabilización de la disposición de los activos no corrientes y actualización de la tarjeta de control correspondiente.",
+      "actitudinal": "Disposición para realizar los cálculos y registros de la depreciación anual y acumulada de la planta y equipo.\nConstancia en el seguimiento de los cambios que sufren los activos durante su vida útil, mostrando responsabilidad en su transformación y cancelación.\nInterés por el registro correcto de los asientos contables relacionados con las variaciones de la vida útil de los activos.",
+      "indicadores": "Describe los conceptos fundamentales relacionados con la depreciación de los activos.\nAplica los métodos de depreciación sobre un activo clasificado en propiedad, planta y equipo.\nDiferencia los distintos métodos utilizados para calcular la depreciación de los activos.\nRegistra correctamente los asientos contables correspondientes a la depreciación.\nEjecuta los procedimientos para disponer de un activo clasificado en propiedad, planta y equipo.",
+      "actividades": "Participa en un conversatorio sobre el Decreto N.° 170 relacionado con las formas legales para la depreciación en Panamá.\nConfecciona tarjetas de control de activos fijos utilizando los diferentes métodos de depreciación mediante herramientas tecnológicas.\nDesarrolla talleres prácticos enfocados en el cálculo de los distintos métodos de depreciación.\nResuelve ejercicios prácticos que aplican los diferentes métodos de depreciación estudiados.",
+      "obj": [
+       0,
+       2
+      ]
+     },
+     {
+      "tema": "Transformación de la propiedad, planta y equipo y del bien arrendado",
+      "conceptual": "Adiciones y mejoras.",
+      "procedimental": "Identificación de las adiciones y mejoras realizadas a los activos clasificados como propiedad, planta y equipo, y su impacto en la contabilidad del bien.\nDeterminación del efecto de las adiciones y mejoras en la valorización y depreciación de los activos, incluyendo bienes arrendados.",
+      "actitudinal": "Responsabilidad en el seguimiento y registro de las adiciones y mejoras de los activos.\nDisposición para evaluar y documentar los cambios en los activos, promoviendo buenas prácticas en la gestión de propiedad, planta y equipo.",
+      "indicadores": "Argumenta las diferencias entre adiciones y mejoras realizadas a la propiedad, planta y equipo, así como a los bienes arrendados.\nRegistra los cambios efectuados en la propiedad, planta y equipo durante su vida útil debido a adiciones y mejoras.",
+      "actividades": "Participa en una lluvia de ideas para analizar la transformación de la propiedad, planta y equipo y de los bienes arrendados.\nRealiza talleres grupales e individuales sobre el tratamiento contable de la propiedad, planta y equipo y de los bienes arrendados.\nResuelve ejercicios prácticos relacionados con la transformación de la propiedad, planta y equipo y de los bienes arrendados, aplicando los procedimientos contables correspondientes.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Cuentas por cobrar",
+      "conceptual": "Concepto.\nRequisitos para computar las cuentas como incobrables.\nMétodos de tratamiento de cuentas incobrables.\nDirecto.\nEstablecimiento de la provisión.\nCancelación y recuperación de las cuentas incobrables.\nAuxiliares de cuentas por cobrar usando un software contable.",
+      "procedimental": "Establecimiento de los procedimientos contables para el manejo de cuentas incobrables.\nAplicación de los diferentes métodos para determinar y registrar las cuentas incobrables.\nCreación y manejo de auxiliares de cuentas por cobrar utilizando un software contable.",
+      "actitudinal": "Responsabilidad en la valorización de cuentas por cobrar como incobrables.\nInterés por registrar correctamente las cuentas incobrables según la normativa.\nValoración del uso de software contable para la gestión de auxiliares.",
+      "indicadores": "Compara los resultados obtenidos al aplicar los dos métodos de cuentas incobrables mediante simulaciones.\nAplica las condiciones establecidas para contabilizar cuentas por cobrar como incobrables.\nCrea los auxiliares de cuentas por cobrar utilizando un software contable.",
+      "actividades": "Investiga información en la web y en libros sobre la valoración de las cuentas por cobrar, y participa en la discusión en clase sobre el material analizado.\nDesarrolla talleres grupales e individuales sobre la aplicación del método directo y el establecimiento de provisiones para cuentas incobrables o cuentas malas.\nResuelve ejercicios teórico-prácticos relacionados con la valoración de las cuentas por cobrar, aplicando los métodos estudiados.",
+      "obj": [
+       0,
+       1,
+       3
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Gestión Empresarial",
+  "grado": "11°",
+  "horas": "4",
+  "bachiller": "Comercio",
+  "programa": "Gestión Empresarial 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Emprendimiento",
+   "Social y ciudadana",
+   "Tratamiento de la información y competencia digital"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Administración y productividad en la gestión empresarial",
+    "objetivos": "Analiza la relación entre administración y productividad en el contexto empresarial, reconociendo cómo la aplicación eficiente de los principios administrativos contribuye al logro de objetivos organizacionales, al uso óptimo de recursos y al fortalecimiento de la competitividad.",
+    "temas": [
+     {
+      "tema": "El proceso administrativo",
+      "conceptual": "Concepto.\nImportancia.\nEtapas.",
+      "procedimental": "Aplicación de las etapas del proceso administrativo.\nAnálisis de situaciones organizacionales.\nRepresentación de procesos administrativos.",
+      "actitudinal": "Valoración de la organización y la planificación.\nResponsabilidad en el trabajo en equipo.\nDisposición hacia la participación colaborativa.",
+      "indicadores": "Aplica las etapas del proceso administrativo al explicar su importancia en la gestión empresarial durante una dramatización grupal.",
+      "actividades": "Participa en una dramatización en la que representa y explica las etapas del proceso administrativo en contextos sociales, recreativos o académicos.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Descripción de los elementos del proceso administrativo",
+      "conceptual": "Concepto e importancia de la planeación.\nElementos de la planeación.\nOrganización: necesidades, principios y procesos.\nEstructura organizativa y comunicación.\nDirección: motivación, liderazgo, creatividad e innovación.\nControl: pasos, herramientas, técnicas y evaluación.",
+      "procedimental": "Aplicación de las etapas del proceso administrativo.\nDescripción de la estructura organizativa.\nAnálisis de situaciones administrativas.\nDiseño de organigramas funcionales.\nEvaluación de procesos de control.",
+      "actitudinal": "Compromiso con la aplicación del proceso administrativo.\nValoración de la planificación y la organización.\nResponsabilidad en el trabajo colaborativo.\nDisposición al análisis y mejora continua.",
+      "indicadores": "Aplica las etapas del proceso administrativo en situaciones empresariales simuladas.\nIdentifica los elementos de la estructura organizativa mediante la elaboración de un organigrama funcional.\nAnaliza errores de planificación, dirección o control a partir de estudios de caso empresarial.",
+      "actividades": "Analiza un caso empresarial e identifica fallas en alguna etapa del proceso administrativo.\nDiseña la estructura organizativa de una empresa ficticia mediante un organigrama funcional.\nDesarrolla un proyecto empresarial aplicando las etapas del proceso administrativo.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Enfoque humano en la organización",
+      "conceptual": "Principios y teorías motivacionales.\nGrupos de trabajo y liderazgo.\nInnovación y clima laboral.\nResistencia al cambio y burocracia.\nGestión y selección de personal.\nServicio y atención al cliente.",
+      "procedimental": "Aplicación del enfoque humano en la gestión.\nAnálisis de casos organizacionales.\nImplementación de estrategias motivacionales.\nSimulación de procesos de selección.\nRepresentación de situaciones de atención al cliente.",
+      "actitudinal": "Respeto en las relaciones interpersonales.\nCooperación en el trabajo en equipo.\nInterés por el desarrollo humano.\nDisposición al cambio y la innovación.\nEmpatía en la atención al cliente.",
+      "indicadores": "Reconoce la importancia del enfoque humano en la gestión empresarial.\nAplica estrategias de motivación y liderazgo en actividades grupales.\nEmplea principios del enfoque humano en situaciones de servicio y atención al cliente.",
+      "actividades": "Participa en juegos de roles relacionados con atención al cliente y resolución de conflictos.\nAplica un proceso simulado de reclutamiento y selección de personal.\nRealiza actividades lúdicas para evidenciar la motivación, el liderazgo y el trabajo en equipo.",
+      "obj": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. La empresa",
+    "objetivos": "Investiga el concepto, las características, la clasificación y la estructura de la empresa para comprender su funcionamiento en contextos empresariales reales o simulados.\nCompara diversas formas de iniciar un emprendimiento con la finalidad de identificar alternativas viables según las oportunidades del entorno.\nExplica los trámites y las obligaciones del empresario para realizar la apertura de una empresa conforme a la normativa vigente.\nSelecciona estrategias y aplicaciones técnicas para la obtención de recursos con el propósito de crear una empresa en función de competencias emprendedoras y necesidades del contexto.",
+    "temas": [
+     {
+      "tema": "La Empresa",
+      "conceptual": "Concepto, importancia y clasificación de la empresa (según actividad, tamaño y ventas).",
+      "procedimental": "Clasificación de la empresa según normativa legal.",
+      "actitudinal": "Apreciación del papel de la empresa en el desarrollo económico y social.",
+      "indicadores": "Explica el concepto, importancia y clasificación de la empresa según normativa legal.",
+      "actividades": "Elabora un mapa conceptual de los tipos de empresa, formas jurídicas y regímenes fiscales.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Constitución legal de la empresa",
+      "conceptual": "Persona natural.\nPersona jurídica.\nPasos legales para la apertura en Panamá.",
+      "procedimental": "Aplicación de los pasos legales para la apertura de una empresa.\nSelección de la forma jurídica y el tipo de actividad económica.",
+      "actitudinal": "Valorización del cumplimiento ético y legal en la constitución de empresas.\nCompromiso ético y respeto por la normativa vigente.",
+      "indicadores": "Aplica los pasos legales para la apertura de una empresa en Panamá.\nSelecciona correctamente la forma jurídica y tipo de actividad económica según la empresa.",
+      "actividades": "Simula la apertura de una empresa ficticia en la plataforma Panamá Emprende.\nResuelve casos de dilemas éticos o legales en la constitución de empresas.",
+      "obj": [
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Obtención de recursos para la empresa",
+      "conceptual": "Tipos y fuentes de financiamiento.",
+      "procedimental": "Diseño de estrategias para la obtención de recursos.",
+      "actitudinal": "Interés por la sostenibilidad y productividad de la empresa.",
+      "indicadores": "Diseña estrategias para obtener recursos financieros, humanos, materiales y tecnológicos.",
+      "actividades": "Analiza un caso de empresa que necesita financiamiento para expandirse y propone fuentes de recursos viables.",
+      "obj": [
+       3
+      ]
+     },
+     {
+      "tema": "Recursos humanos, materiales y tecnológicos",
+      "conceptual": "Recursos humanos, materiales y tecnológicos.",
+      "procedimental": "Aplicación de criterios éticos y legales en la gestión de recursos.\nEvaluación de sostenibilidad y productividad en decisiones de recursos.",
+      "actitudinal": "Responsabilidad en la toma de decisiones para la continuidad empresarial.",
+      "indicadores": "Aplica criterios éticos y legales en la gestión de recursos empresariales.\nEvalúa la sostenibilidad y productividad de las decisiones de obtención de recursos.",
+      "actividades": "Justifica la elección de recursos humanos, materiales y tecnológicos en un proyecto empresarial simulado.\nElabora un plan breve de gestión de recursos para una empresa ficticia, señalando implicaciones éticas y legales.",
+      "obj": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Impacto de la tecnología en la gestión empresarial",
+    "objetivos": "Analiza el impacto de las Tecnologías de la Información y la Comunicación en las formas de hacer negocios para comprender su influencia en el entorno empresarial actual.\nUtiliza procesos automatizados y herramientas tecnológicas confiables con la finalidad de mejorar la gestión empresarial en contextos organizacionales reales o simulados.\nDemuestra el impacto de las TIC en la productividad y la calidad mediante su aplicación en la gestión empresarial.\nEmplea de manera ética las nuevas tecnologías para fortalecer la toma de decisiones y la comunicación organizacional en las empresas.",
+    "temas": [
+     {
+      "tema": "Tecnología de la Información y Comunicación en la Gestión Empresarial",
+      "conceptual": "Tecnología de la Información y Comunicación en la Gestión Empresarial.",
+      "procedimental": "Análisis de escenarios empresariales con TIC.",
+      "actitudinal": "Valoración ética y responsable del uso de TIC en la empresa.",
+      "indicadores": "Reconoce cómo las TIC contribuyen a la mejora de procesos y la competitividad empresarial.",
+      "actividades": "Estudio de caso: analiza un escenario donde se implementan TIC, identifica riesgos éticos/legales y propone mejoras.",
+      "obj": [
+       0,
+       1,
+       3
+      ]
+     },
+     {
+      "tema": "Automatización de la información",
+      "conceptual": "Automatización de la información: software, internet, intranet, base de datos, página web, correo electrónico, redes sociales.",
+      "procedimental": "Aplicación de herramientas tecnológicas para automatizar procesos administrativos.",
+      "actitudinal": "Apreciación del uso responsable y estratégico de TIC en la gestión de la información.",
+      "indicadores": "Aplica herramientas tecnológicas para mejorar la eficiencia, colaboración y transparencia en procesos administrativos.",
+      "actividades": "Crea un mapa conceptual digital interactivo representando TIC en la empresa (MindMeister, Canva, Miro).",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Sistemas de información administrativa",
+      "conceptual": "Medios de comunicación: videoconferencias, redes, teleconferencias.",
+      "procedimental": "Implementación de sistemas de información en la gestión administrativa.",
+      "actitudinal": "Reconocimiento del uso ético y seguro de sistemas de información.",
+      "indicadores": "Utiliza sistemas de información para optimizar procesos administrativos y garantizar la seguridad y respaldo de la información.",
+      "actividades": "Simula la toma de decisiones con TIC usando plataformas digitales (Excel, Trello, etc.), aplicando datos generados por TIC.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Tecnología de punta en los negocios",
+      "conceptual": "Tecnología de punta en los negocios: comercio electrónico, firma digital.",
+      "procedimental": "Integración de tecnologías de punta en entornos empresariales.",
+      "actitudinal": "Compromiso profesional con la seguridad, integridad y respaldo de la información.",
+      "indicadores": "Implementa tecnologías de punta para fortalecer la eficiencia operativa y la seguridad de la información.",
+      "actividades": "Diseño de política interna de uso responsable de TIC en la empresa, garantizando aplicabilidad y ética.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Seguridad y respaldo de la información administrativa",
+      "conceptual": "Seguridad y respaldo de la información administrativa.",
+      "procedimental": "Desarrollo de protocolos de seguridad y respaldo de datos.",
+      "actitudinal": "Responsabilidad y compromiso profesional en la protección de la información.",
+      "indicadores": "Garantiza la seguridad, integridad y respaldo de la información en procesos administrativos.",
+      "actividades": "Crea un portafolio digital reflexivo donde recopila evidencias de uso de TIC, con análisis de impacto ético, legal y operativo.",
+      "obj": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 4. Cooperativismo",
+    "objetivos": "Explica el concepto de cooperativismo, sus principios fundamentales y su importancia para comprenderlo como modelo económico y social en contextos comunitarios y educativos.\nAnaliza casos reales de cooperativas en distintos sectores con la finalidad de identificar sus formas de organización, toma de decisiones y beneficios en contextos reales o simulados.\nJustifica el cooperativismo como una alternativa ética y sostenible para valorar su apoyo frente a modelos empresariales tradicionales en el análisis de situaciones socioeconómicas.",
+    "temas": [
+     {
+      "tema": "Concepto e importancia del cooperativismo",
+      "conceptual": "Concepto e importancia del cooperativismo.",
+      "procedimental": "Explicación del concepto e importancia del cooperativismo.",
+      "actitudinal": "Valoración del cooperativismo como alternativa ética y solidaria para la organización del trabajo y la economía.",
+      "indicadores": "Reconoce el concepto de cooperativismo y explica su importancia en contextos sociales, económicos y educativos.",
+      "actividades": "Elabora un mapa conceptual colaborativo: organiza y relaciona los conceptos clave del cooperativismo.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Antecedentes históricos del cooperativismo",
+      "conceptual": "Antecedentes históricos del cooperativismo.",
+      "procedimental": "Descripción de antecedentes históricos e hitos clave del cooperativismo.",
+      "actitudinal": "Respeto por los principios cooperativos como base para la democracia y la justicia social.",
+      "indicadores": "Describe los antecedentes históricos del cooperativismo, identificando hitos clave y su evolución.",
+      "actividades": "Crea una línea de tiempo que presente los momentos clave del cooperativismo.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Valores y principios cooperativos; ventajas y tipos de cooperativas",
+      "conceptual": "Valores y principios cooperativos; ventajas y tipos de cooperativas.",
+      "procedimental": "Clasificación y análisis de los valores, principios y tipos de cooperativas.",
+      "actitudinal": "Desarrollo de actitud crítica frente a modelos económicos excluyentes y valoración del potencial transformador del cooperativismo.",
+      "indicadores": "Clasifica y analiza los valores y principios cooperativos, relacionándolos con situaciones reales o simuladas.",
+      "actividades": "Elabora un cuadro comparativo de los tipos de cooperativas en Panamá, relacionando ventajas, principios y ejemplos prácticos.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Base legal y ente regulador de la actividad cooperativa en Panamá",
+      "conceptual": "Base legal y ente regulador de la actividad cooperativa en Panamá.",
+      "procedimental": "Investigación de la normativa legal y regulación de cooperativas en Panamá.",
+      "actitudinal": "Fomento del respeto por la normativa y principios cooperativos.",
+      "indicadores": "Investiga y describe la base legal del cooperativismo en Panamá y el rol del ente regulador.",
+      "actividades": "Realiza una presentación grupal sobre la legislación cooperativa y su importancia para la actividad económica y social. Se apoya con presentaciones en PPT o Canva.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Tecnología Comercial",
+  "grado": "11°",
+  "horas": "3",
+  "bachiller": "Comercio, Contabilidad y Turismo",
+  "programa": "Tecnología Comercial 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Tratamiento de la información y competencia digital",
+   "Emprendimiento",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Tecnología comercial",
+    "objetivos": "Reconoce el concepto de tecnología comercial, su importancia y evolución en el mundo de los negocios.\nIdentifica las herramientas y equipos que forman parte de los avances tecnológicos que permiten desarrollar la actividad comercial de manera eficiente y eficaz.\nEvalúa la tecnología comercial y su uso correcto en las actividades del Comercio Internacional.\nConoce la importancia de la documentación electrónica para facilitar la comunicación y transacciones comerciales en la empresa.",
+    "temas": [
+     {
+      "tema": "Concepto, importancia y evolución de la tecnología comercial",
+      "conceptual": "Concepto e Importancia.\nEvolución.",
+      "procedimental": "Definición de concepto de la tecnología comercial.\nClasificación de los avances tecnológicos en la forma de hacer negocios.",
+      "actitudinal": "Valoración de la importancia de la tecnología comercial en la optimización de los procesos empresariales.",
+      "indicadores": "Explica el proceso evolutivo de la tecnología comercial en Panamá y el mundo.",
+      "actividades": "Ensayo reflexivo: el estudiante redactará un ensayo breve (1 a 2 páginas) donde explique cómo la tecnología comercial ha transformado los procesos de compra y venta en la actualidad.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Avances, herramientas y equipos tecnológicos",
+      "conceptual": "Avances Tecnológicos.\nHerramientas y equipos tecnológicos.",
+      "procedimental": "Identificación de las herramientas y equipos tecnológicos.\nUtilización de herramientas y equipos tecnológicos.\nIdentificación de las principales herramientas tecnológicas utilizadas en el comercio digital, tales como plataformas de e-commerce, sistemas de gestión empresarial (ERP), y herramientas de CRM (Customer Relationship Management).\nInvestigación e interpretación de casos reales de empresas que han implementado herramientas tecnológicas para optimizar sus procesos comerciales, evaluando los beneficios obtenidos en términos de productividad, competitividad y atención al cliente.",
+      "actitudinal": "Responsabilidad en el uso de herramientas tecnológicas aplicadas a la gestión comercial.",
+      "indicadores": "Domina las aplicaciones de la tecnología comercial a partir de casos prácticos de empresas locales, explicando con claridad al menos tres beneficios en la gestión de procesos.\nImplementa herramientas digitales de apoyo comercial en la elaboración de un documento de gestión empresarial, cumpliendo con los criterios de precisión, formato adecuado y uso correcto de la herramienta.",
+      "actividades": "Estudio de caso: se presenta al estudiante un caso práctico de una empresa que implementa herramientas tecnológicas (punto de venta, comercio electrónico o CRM). El estudiante deberá identificar ventajas, desventajas y proponer mejoras.\nPresentación grupal: los estudiantes, en equipos, elaborarán una presentación en diapositivas sobre una herramienta de tecnología comercial (ejemplo: sistemas POS, plataformas de e-commerce, facturación electrónica).\nDeberán explicar su funcionamiento, importancia y casos de uso.",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Transformación digital en la empresa",
+      "conceptual": "Herramientas tecnológicas en el comercio.",
+      "procedimental": "Comparación de diferentes plataformas tecnológicas disponibles para la gestión de ventas, logística y atención al cliente, estableciendo ventajas y desventajas según el tipo y tamaño de empresa.",
+      "actitudinal": "Aceptación de los cambios que implica la transformación digital en los procesos de la empresa.\nCompromiso con la innovación en el uso de tecnologías aplicadas al ámbito empresarial.",
+      "indicadores": "Compara las principales herramientas de la transformación digital a partir del análisis de lecturas y recursos asignados en clase.\nReconoce el impacto de la transformación digital en los procesos empresariales.",
+      "actividades": "Análisis de caso empresarial: el estudiante analizará un caso real o simulado de una empresa que implementó procesos de transformación digital (ejemplo: adopción de e-commerce, uso de big data, automatización).\nDeberá identificar los cambios realizados, beneficios obtenidos y desafíos enfrentados.\nProyecto de propuesta digital: en equipos, los estudiantes diseñarán una propuesta para digitalizar un proceso de una empresa tradicional (ejemplo: gestión de clientes, ventas, comunicación interna).\nDeberán presentar la propuesta en un informe acompañado de una breve exposición.",
+      "obj": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Ambientes virtuales",
+    "objetivos": "Reconoce el concepto e importancia de los ambientes virtuales para mejorar los procesos de aprendizaje en un mundo tecnológico.\nIdentifica las aplicaciones disponibles en los ambientes virtuales para el desempeño de actividades comerciales.\nUtiliza los ambientes virtuales para las transferencias de la información y la comunicación en las nuevas formas de gestionar negocios.\nCrea el hábito de utilizar ambientes virtuales para facilitar la comunicación en su vida personal y profesional.",
+    "temas": [
+     {
+      "tema": "Ambientes virtuales",
+      "conceptual": "Concepto.\nImportancia.\nTipos y usos de los ambientes virtuales.\nVentajas y desventajas de los ambientes virtuales.",
+      "procedimental": "Identificación del concepto e importancia de los ambientes virtuales.\nDescripción de los tipos y usos de ambientes virtuales.\nEvaluación de las ventajas y desventajas de los ambientes virtuales.",
+      "actitudinal": "Colaboración en el desarrollo de actividades dentro de los ambientes virtuales de aprendizaje.\nRespeto de las normas de convivencia y uso adecuado en los entornos virtuales.",
+      "indicadores": "Distingue las características de los ambientes virtuales mediante la navegación en plataformas educativas en línea, identificando correctamente al menos tres herramientas interactivas disponibles.",
+      "actividades": "Mapa conceptual digital: elabora un mapa conceptual en una herramienta digital (CmapTools, Canva, PowerPoint, etc.) donde organice los elementos principales de un ambiente virtual de aprendizaje (definición, características, ventajas, limitaciones).\nDebate académico: en grupos, los estudiantes participarán en un debate sobre el impacto de los ambientes virtuales en la educación tradicional.\nUnos defenderán sus ventajas y otros sus desafíos.",
+      "obj": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Aplicaciones y usos de los ambientes virtuales",
+      "conceptual": "Aula virtual.\nSocialización.\nPortales Colaborativos.\nVentajas y limitaciones de la comunicación con apoyos virtuales.\nTipos de comunicación.\nMedios de un sistema de información gerencial y su importancia para las actividades.",
+      "procedimental": "Utilización de las aplicaciones y los diferentes usos de los equipos utilizados en los ambientes virtuales.\nDeterminación de las ventajas, desventajas y limitaciones de los tipos de comunicación con el apoyo virtual.\nSeñalamiento de los medios de sistema de información gerencial y su importancia.",
+      "actitudinal": "Valoración de la utilidad de los ambientes virtuales en los procesos de aprendizaje y comunicación.\nResponsabilidad en el manejo de las aplicaciones virtuales para fines académicos y profesionales.",
+      "indicadores": "Diseña una actividad colaborativa en un ambiente virtual utilizando una plataforma digital asignada en clase, aplicando criterios de organización, claridad y funcionalidad en la presentación.",
+      "actividades": "Investigación aplicada: investiga una plataforma de ambiente virtual (ejemplo: Moodle, Google Classroom, Edmodo) y elabora un informe donde explique su funcionamiento, aplicaciones educativas y ventajas de uso.\nDiseño de una clase virtual: en parejas, diseñan un esquema de clase corta utilizando un ambiente virtual (puede ser simulado con capturas de pantalla), indicando cómo integrarían recursos (videos, foros, cuestionarios).",
+      "obj": [
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Comercio electrónico y sus plataformas",
+    "objetivos": "Reconoce la importancia del comercio electrónico para facilitar los negocios en un mundo globalizado.\nIdentifica las ventajas que ofrece el comercio electrónico para la toma de decisiones en los negocios.\nFomenta el uso de diferentes plataformas tecnológicas para adaptarse a un mundo más competitivo.\nDomina el uso de las tecnologías emergentes para desarrollar mejores formas de hacer negocios.",
+    "temas": [
+     {
+      "tema": "Comercio electrónico y sus plataformas",
+      "conceptual": "Tecnologías móviles y su comercio.\nTendencia emergente.",
+      "procedimental": "Identificación de las características y funcionalidades de diferentes plataformas de comercio electrónico, mediante la exploración de casos reales, para comprender sus ventajas y limitaciones en el entorno comercial digital.\nElaboración de una presentación comparativa de, al menos, tres plataformas de comercio electrónico (como Shopify, Amazon y Mercado Libre), identificando su estructura, herramientas de gestión y servicios que ofrecen a los vendedores.",
+      "actitudinal": "Responsabilidad en el uso de las plataformas de comercio electrónico para transacciones comerciales.\nValoración de la seguridad en la gestión de datos y operaciones dentro del comercio electrónico.",
+      "indicadores": "Compara las características de las distintas plataformas de comercio electrónico mediante la revisión de casos prácticos en línea, identificando correctamente al menos tres funciones principales y su aplicación en transacciones comerciales.\nAplica herramientas digitales de comercio electrónico en la elaboración de un ejercicio práctico de compra-venta simulado, cumpliendo con los criterios de seguridad, precisión y funcionalidad en cada transacción.",
+      "actividades": "Cuadro comparativo de plataformas: elabora un cuadro comparativo entre diferentes plataformas de comercio electrónico (ejemplo: Amazon, eBay, Mercado Libre, Shopify), analizando aspectos como: tipo de productos/servicios, alcance, costos, ventajas y limitaciones.\nSimulación de compra en línea: realiza una simulación guiada de compra en línea (buscar producto, comparar precios, agregar al carrito y describir el proceso hasta el pago). No es necesario concretar la compra, solo documentar los pasos.\nPresentación grupal de casos de éxito: en equipos, los estudiantes investigarán un caso de éxito de comercio electrónico (ejemplo: Amazon, Alibaba, una tienda local digitalizada) y presentarán los factores que lo llevaron al éxito.",
+      "obj": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Mercadotecnia y Publicidad",
+  "grado": "11°",
+  "horas": "4",
+  "bachiller": "Comercio, Contabilidad y Turismo",
+  "programa": "Mercadotecnia y Publicidad 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Emprendimiento",
+   "Comunicativa",
+   "Tratamiento de la información y competencia digital"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. La mercadotecnia y su administración",
+    "objetivos": "Comprende las orientaciones de la mercadotecnia, para la comercialización de bienes y servicios, a partir del análisis de casos reales y situaciones propias del entorno empresarial.\nAplica los conceptos de la mercadotecnia, para apoyar el desarrollo empresarial a nivel local e internacional, mediante la resolución de ejercicios prácticos y el estudio de contextos comerciales diversos.\nAnaliza de manera eficiente la mercadotecnia y sus aplicaciones, con claridad de los conocimientos en el mercado laboral, utilizando información actualizada y ejemplos del ámbito profesional.\nEvalúa la relación de los elementos de la mezcla de mercadotecnia, para elaborar propuestas de mercadeo, considerando tendencias actuales del mercado, a través del diseño de propuestas fundamentadas en datos y escenarios reales.",
+    "temas": [
+     {
+      "tema": "Mercadotecnia",
+      "conceptual": "Concepto.\nNaturaleza e importancia.\nEvolución: masiva, de segmentos, de nichos, personal y global.\nOrientación de la mercadotecnia: a la producción, hacia el producto, hacia las ventas, hacia el consumidor y hacia el ambiente y la responsabilidad social.\nMisión, objetivos, ética y metas de la mercadotecnia.\nFunciones generales de la mercadotecnia.\nAmbiente de mercadotecnia.\nClasificación de la mercadotecnia.",
+      "procedimental": "Aplicación de los objetivos, funciones y metas de la mercadotecnia en situaciones simuladas.\nPráctica de estrategias de mercadotecnia aplicando conceptos de segmentación y mezcla de marketing.\nManejo de los conceptos de mercadotecnia en situaciones hipotéticas de negocios escolares o emprendimiento estudiantil.",
+      "actitudinal": "Valoración del conocimiento sobre la mercadotecnia y su ética.\nDemostración de responsabilidad en el cumplimiento de funciones de mercadotecnia.\nCompromiso con el respeto a las normas éticas y principios de la mercadotecnia.",
+      "indicadores": "Aplica las orientaciones de la mercadotecnia mediante análisis de casos, estableciendo relaciones claras entre teoría y práctica.\nAnaliza con precisión la importancia de la mercadotecnia en un plan de simulación empresarial, evidenciando creatividad, viabilidad y relación con las necesidades del mercado objetivo.\nReconoce y aplica la misión, objetivos y principios éticos en actividades académicas y de simulación empresarial.",
+      "actividades": "Construye una línea de tiempo cronológica que relacione las etapas de la mercadotecnia (masiva, segmentos, nichos y global) con sus distintas orientaciones, desde la producción hasta la responsabilidad social.\nRealiza un análisis situacional de una empresa local o emprendimiento estudiantil para identificar las fuerzas del entorno que afectan su misión, objetivos y metas comerciales.\nResuelve casos prácticos donde se aplican las funciones generales de la mercadotecnia bajo un marco ético, diseñando soluciones creativas que equilibren la rentabilidad con el bienestar social.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Mezcla de la mercadotecnia",
+      "conceptual": "Plaza.\nProducto.\nPromoción.\nPrecio.",
+      "procedimental": "Elaboración de una propuesta de mezcla de mercadotecnia para un producto o servicio, considerando el mercado objetivo.\nPlanteamiento de un plan de mercadeo básico integrando las 4P y tendencias de mercado.\nAplicación de análisis de mercado para ajustar las 4P según las necesidades del consumidor.",
+      "actitudinal": "Disposición positiva hacia el análisis de las 4P, fomentando el pensamiento crítico y creativo.\nActitud creativa frente a la mezcla de mercadotecnia, fomentando el pensamiento estratégico y colaborativo.\nCompromiso con el trabajo colaborativo y la responsabilidad en la construcción de propuestas de mercadeo.",
+      "indicadores": "Aplica correctamente los elementos de la mezcla de mercadotecnia en la elaboración de propuestas de mercadeo, considerando las tendencias actuales del mercado.\nPlantea un plan de mercadeo coherente y claro, integrando los elementos de la mezcla de mercadotecnia con tendencias de mercado.",
+      "actividades": "Lee textos sobre orientaciones de la mercadotecnia y conceptos básicos.\nPresenta un resumen escrito de lo comprendido.\nElabora, en equipo, una propuesta de mercadeo para un producto o servicio. Presentan y defienden ante la clase.",
+      "obj": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Mercado y segmentación de mercado",
+    "objetivos": "Analiza el concepto y tipos de mercado para su aplicación en los procesos de investigación de mercado laboral mediante el estudio de casos y el uso de información estadística actualizada.\nComprende los segmentos de mercado para su correcta clasificación, identificando su importancia dentro de las estrategias empresariales y comerciales, a partir del análisis de ejemplos reales y simulaciones de mercado.\nEstablece habilidades críticas para interpretar la información demográfica, psicográfica y conductual de los consumidores utilizando instrumentos de análisis y datos provenientes de estudios de mercado.\nEvalúa la aplicación práctica de herramientas de segmentación de mercado y promueve el emprendimiento en el entorno local, nacional e internacional, mediante el desarrollo de propuestas basadas en contextos empresariales reales.\nAnaliza las principales plataformas y herramientas digitales, utilizadas en la promoción de productos y servicios en el manejo del mercado electrónico, a través de la exploración guiada de entornos digitales y recursos tecnológicos actuales.",
+    "temas": [
+     {
+      "tema": "Mercado",
+      "conceptual": "Concepto de mercado.\nTipos de mercado.\nTipos de mercado dependiendo del producto.\nTipos de mercados en base al comprador.\nTipos de mercado dependiendo de la competencia.\nTipos de mercado según el área geográfica.\nTipos de mercados financieros.",
+      "procedimental": "Identificación del concepto de mercado mediante el análisis de situaciones comerciales reales.\nClasificación de los tipos de mercado a partir de estudios de caso y ejemplos empresariales.\nAnálisis de la segmentación y características de los mercados según producto, comprador, competencia y ubicación geográfica.",
+      "actitudinal": "Disposición positiva para analizar críticamente los distintos tipos de mercado.\nInterés por el trabajo colaborativo en el desarrollo de propuestas de mercado.",
+      "indicadores": "Explica con precisión el concepto de mercado, diferenciando sus elementos esenciales.\nClasifica correctamente los distintos tipos de mercado según criterios establecidos.",
+      "actividades": "Participa en un diálogo guiado sobre el concepto y tipos de mercado.\nLluvia de ideas y mesa redonda.\nElabora colaborativamente un mapa conceptual que integre los elementos esenciales del mercado y su interrelación con el entorno económico global y local.\nIdentifica y compara modelos de mercado mediante el estudio de sectores industriales y financieros específicos.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Segmentación de mercados",
+      "conceptual": "Razones de la segmentación de mercado.\nEstrategias de segmentación de mercados.\nCriterios para segmentar mercados.\nNichos.",
+      "procedimental": "Aplicación de técnicas de segmentación de mercado para identificar grupos de consumidores según características demográficas, psicográficas, geográficas y conductuales.\nIdentificación de estrategias de segmentación mediante el análisis de estudios de mercado.\nAnálisis de información primaria y secundaria para evaluar la viabilidad y rentabilidad de nichos de mercado.",
+      "actitudinal": "Valoración de la diversidad de los segmentos de mercado para fomentar la inclusión y la comprensión de sus necesidades.\nCompromiso y reflexión crítica durante las actividades prácticas de análisis de mercado.",
+      "indicadores": "Analiza un producto o servicio e identifica el mercado objetivo aplicando el concepto, razones, estrategias y criterios de segmentación.\nElabora perfiles de segmentos de mercado, reconociendo al menos tres características distintivas de cada uno.\nIdentifica con precisión nichos de mercado viables, justificando su potencial de crecimiento y rentabilidad.",
+      "actividades": "Analiza un producto o servicio (real o simulado) e identifica el mercado objetivo, aplicando el concepto de segmentación, las razones para segmentar, las estrategias, los criterios de segmentación y la identificación de nichos.\nElabora perfiles de segmentos de mercado (demográfico, psicográfico, geográfico o conductual) a partir de un caso asignado, justificando la selección del nicho de mercado más viable.",
+      "obj": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "tema": "Marketing digital (e-commerce)",
+      "conceptual": "Comercio digital electrónico (e-commerce).\nConcepto de comercio electrónico.\nAntecedentes del comercio electrónico.\nTipos de comercio electrónico.\nPlataformas y herramientas del comercio electrónico.\nVentajas del comercio electrónico.\nDesventajas o retos del comercio electrónico.\nEstrategias clave del comercio electrónico.\nAspectos legales del comercio electrónico.\nTendencias actuales del comercio electrónico.",
+      "procedimental": "Identificación de las herramientas digitales básicas (redes sociales, blogs, sitios web y correo electrónico) para la promoción de productos y servicios.\nDiseño de un perfil comercial en una red social, integrando elementos de branding y uniformidad gráfica.\nAplicación de principios éticos, legales y de seguridad digital en la creación y difusión de contenidos comerciales en línea.",
+      "actitudinal": "Valoración del marketing digital como herramienta estratégica para el posicionamiento empresarial.\nCompromiso con la ética y la seguridad de la información en entornos digitales.\nDisposición al aprendizaje continuo sobre plataformas y tendencias del comercio electrónico.",
+      "indicadores": "Explica de manera clara y fundamentada el concepto, antecedentes, tipos, ventajas, desventajas, estrategias, aspectos legales y tendencias del comercio electrónico.\nAnaliza la importancia del marketing digital para mejorar la presencia online de una empresa en entornos de comercio electrónico.\nAplica principios éticos y de seguridad digital en el manejo de información y datos de clientes.",
+      "actividades": "Analiza los fundamentos del comercio electrónico a partir de material teórico (textos, artículos académicos o recursos digitales), abordando su concepto, antecedentes, tipos, ventajas, desventajas, estrategias clave, aspectos legales y tendencias actuales.\nElabora un mapa conceptual o infografía que represente de manera organizada los elementos del comercio electrónico, incluyendo plataformas y herramientas, estrategias clave, aspectos legales y tendencias del mercado digital.",
+      "obj": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Comportamiento del consumidor e investigación de mercado",
+    "objetivos": "Aplica los conocimientos del comportamiento del consumidor, fomentando la toma de decisiones informada y la mejora continua de las experiencias del consumidor, a través del uso de ejemplos prácticos y escenarios comerciales simulados.\nAnaliza los métodos básicos de investigación de mercado para recolectar, organizar información relevante sobre consumidores y tendencias del mercado, utilizando instrumentos básicos de recolección de datos y fuentes de información confiables.\nValora la actitud de empatía, respeto y responsabilidad para desempeñar una buena atención al cliente, mediante la reflexión guiada y el análisis de situaciones reales de atención al consumidor.\nExplica los fundamentos del neuromarketing y su relación con el estudio del comportamiento del consumidor, para identificar cómo las emociones y procesos cerebrales influyen en la toma de decisiones de compra, a través del análisis de ejemplos, recursos audiovisuales y lecturas especializadas.",
+    "temas": [
+     {
+      "tema": "Comportamiento del consumidor",
+      "conceptual": "Concepto.\nFactores que influyen en el comportamiento del consumidor.\nMotivación y necesidades del consumidor.\nProceso de compra.\nModelos del comportamiento del consumidor.\nProtección al consumidor.",
+      "procedimental": "Análisis de los factores internos y externos que influyen en el comportamiento del consumidor mediante esquemas comparativos.\nIdentificación de los factores psicológicos, sociales y culturales a partir de estudios de caso.\nDescripción de los pasos y fases del proceso de compras, siguiendo normas y pasos definidos.",
+      "actitudinal": "Disposición para comprender la diversidad de comportamientos de consumo.\nCompromiso ético con la protección y el bienestar del consumidor.\nRespeto por las decisiones del consumidor y su derecho a elegir.",
+      "indicadores": "Explica el concepto de comportamiento del consumidor y reconoce sus elementos esenciales.\nIdentifica correctamente los factores que influyen en la motivación del consumidor.\nReconoce y ordena las fases del proceso de compra del consumidor.",
+      "actividades": "Análisis comparativo de factores: Elabora en equipo cuadros comparativos y mapas mentales para distinguir la influencia de los factores internos (psicológicos) y externos (sociales y culturales) en la conducta del consumidor. Se apoyan en herramientas virtuales (Canva).\nSimulación del proceso de decisión: representa casos prácticos que permitan identificar y ordenar cronológicamente las fases del proceso de compra, desde el reconocimiento de la necesidad hasta el comportamiento post-compra.\nTaller de ética y derechos del consumidor: Debate y resolución de estudios de caso sobre protección al consumidor, orientados a fortalecer el compromiso ético, el respeto a la libre elección y el cumplimiento normativo.\nAnaliza textos, artículos o material académico sobre el comportamiento del consumidor, abordando su concepto, factores que influyen, motivaciones y necesidades, proceso de compra, modelos del comportamiento del consumidor y la protección al consumidor.\nElabora un mapa conceptual o esquema comparativo que represente de forma organizada los elementos del comportamiento del consumidor, incluyendo factores, motivación, proceso de compra, modelos teóricos y aspectos de protección al consumidor.",
+      "obj": [
+       0,
+       3
+      ]
+     },
+     {
+      "tema": "Investigación de mercados",
+      "conceptual": "Concepto.\nImportancia.\nLimitaciones.\nTipos de investigación de mercados.\nPasos para diseñar o planificar una investigación de mercados.\nPlaneación y diseño de la investigación.",
+      "procedimental": "Identificación de los conceptos fundamentales de la investigación de mercados a partir de lecturas y ejemplos empresariales.\nDefinición de los pasos de la planeación y el diseño de una investigación de mercados.\nElaboración de un plan de investigación de mercados integrando conceptos teóricos y pasos metodológicos.",
+      "actitudinal": "Interés por comprender la investigación de mercados como apoyo a la toma de decisiones.\nResponsabilidad en el seguimiento ordenado de los pasos metodológicos.\nCompromiso con la planificación rigurosa y ética del proceso investigativo.",
+      "indicadores": "Explica el concepto de investigación de mercados y su utilidad en el ámbito empresarial.\nDescribe secuencialmente los pasos para diseñar una investigación de mercados.\nElabora un plan de investigación de mercados claro, coherente y bien estructurado.",
+      "actividades": "Elabora un cuadro comparativo de los tipos de investigación de mercados, con su importancia y limitaciones.\nDiseña, en equipo, una encuesta sencilla para conocer las preferencias de los consumidores de su comunidad.\nPresenta un plan de investigación de mercados para un producto o servicio, siguiendo los pasos estudiados.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Neuromarketing y comportamiento del consumidor",
+      "conceptual": "Principios de la psicología aplicada al marketing.\nPercepción, motivación y fidelización del cliente.\nUso de colores, sonidos y emociones en la publicidad.",
+      "procedimental": "Análisis de los principios psicológicos aplicados al marketing a partir de material teórico y casos reales.\nInterpretación de los resultados de estudios de comportamiento del consumidor utilizando herramientas básicas de neuromarketing.\nEvaluación de campañas publicitarias actuales para determinar la efectividad de estrategias basadas en neuromarketing.",
+      "actitudinal": "Interés por comprender la relación entre psicología y decisiones de consumo.\nSensibilidad y respeto hacia las emociones y necesidades del consumidor.\nActitud crítica y ética frente al uso de estímulos emocionales en la publicidad.",
+      "indicadores": "Explica los fundamentos del neuromarketing y su relación con el comportamiento del consumidor.\nInterpreta patrones de decisión de compra a partir de la percepción y la motivación del consumidor.\nEvalúa campañas de marketing considerando criterios de efectividad, relevancia y ética.\nDiseña materiales publicitarios aplicando principios básicos del neuromarketing.",
+      "actividades": "Analiza material teórico (lecturas, artículos o recursos audiovisuales) sobre los principios de la psicología aplicada al marketing, la percepción, la motivación, la fidelización del cliente y el uso de colores, sonidos y emociones en la publicidad.\nElabora un mapa conceptual o infografía que represente los fundamentos del neuromarketing y su relación con el comportamiento del consumidor, integrando los elementos psicológicos y sensoriales utilizados en estrategias publicitarias.",
+      "obj": [
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 4. Publicidad y la tecnología como herramientas de la mercadotecnia",
+    "objetivos": "Reconoce la naturaleza de la publicidad como variable de la comunicación comercial, su origen y evolución comprendiendo su impacto en el posicionamiento de productos y servicios a nivel local, nacional e internacional, con el fin de valorar su influencia en los mercados actuales, a partir del estudio de ejemplos reales y el análisis de contextos publicitarios.\nAplica el pensamiento crítico y creativo en el diseño de campañas publicitarias, integrando conceptos tecnológicos innovadores que correspondan a las tendencias del mercado, con el fin de proponer soluciones comunicativas efectivas, mediante actividades prácticas y proyectos creativos contextualizados.\nEvalúa los conceptos, técnicas y plataformas utilizadas en la publicidad en línea, sustentando una visión crítica sobre su uso ético y responsable, con el fin de promover prácticas publicitarias responsables, mediante el análisis de casos digitales y normativas vigentes.\nAplica los conocimientos teórico-prácticos en el diseño de propuestas publicitarias creativas que incorporen herramientas digitales y la IA, alineados a la tendencia del mercado global, con el fin de fortalecer la innovación en la comunicación comercial, a través del desarrollo de proyectos publicitarios apoyados en recursos tecnológicos.",
+    "temas": [
+     {
+      "tema": "Publicidad: Naturaleza e importancia",
+      "conceptual": "Objetivos.\nTipos de publicidad.\nPresupuesto.\nAgencias de publicidad.\nMedios publicitarios.\nProducción de anuncios.\nAspectos legales y éticos de la publicidad.\nCampaña publicitaria.",
+      "procedimental": "Análisis de la función de la publicidad en el contexto empresarial a partir de material teórico y casos reales.\nClasificación de los diferentes tipos de publicidad según su naturaleza e impacto.\nReconocimiento de los medios más adecuados para una campaña publicitaria considerando el público objetivo, alcance y presupuesto disponible.",
+      "actitudinal": "Interés por analizar la función de la publicidad en el contexto empresarial.\nValoración del uso adecuado de los medios publicitarios según público objetivo y presupuesto.",
+      "indicadores": "Explica la naturaleza, importancia y objetivos de la publicidad en el ámbito empresarial.\nClasifica los tipos de publicidad y selecciona medios publicitarios pertinentes según criterios establecidos.\nUtiliza, creativamente, los medios más adecuados para una campaña publicitaria considerando el público objetivo, alcance y presupuesto disponible.",
+      "actividades": "Diseño de plan de medios y presupuesto: selecciona y justifica los medios publicitarios para un producto específico, considerando el público objetivo, el alcance deseado y la optimización del presupuesto asignado.\nClasificación y análisis de piezas publicitarias: identifica los tipos de publicidad y sus objetivos mediante el análisis de campañas reales, evaluando su naturaleza, impacto en el mercado y cumplimiento de aspectos éticos y legales.\nProyecto de campaña publicitaria integral: crea una propuesta de campaña que incluya desde la definición de objetivos y la producción de anuncios hasta la estructuración de la estrategia creativa bajo principios de responsabilidad empresarial.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Publicidad en línea",
+      "conceptual": "Concepto.\nNaturaleza e importancia.\nElementos de la publicidad en línea.\nHerramientas o instrumentos de la publicidad en línea.\nUsos y aplicación de la publicidad en línea.\nPublicidad de anuncios.\nVentajas y desventajas de la publicidad en línea.",
+      "procedimental": "Comprensión del concepto, naturaleza e importancia de la publicidad en línea.\nIdentificación de los elementos y herramientas de la publicidad en línea.\nAplicación de los usos, tipos de anuncios, ventajas y desventajas de la publicidad en línea.",
+      "actitudinal": "Interés por aplicar estrategias de publicidad digital.\nCreatividad en el diseño de anuncios digitales para captar la atención del usuario.\nValoración de los beneficios y limitaciones de la publicidad digital en distintas plataformas.",
+      "indicadores": "Explica el concepto, naturaleza e importancia de la publicidad en línea y su relevancia en campañas digitales.\nReconoce y selecciona los elementos y herramientas de publicidad digital pertinentes según el tipo de campaña.\nEvalúa las ventajas, desventajas y tipos de anuncios, seleccionando el espacio virtual adecuado para cada campaña.",
+      "actividades": "Identifica y clasifica las principales herramientas de publicidad en línea mediante una matriz que detalle sus elementos, usos específicos y pertinencia según el público.\nCrea anuncios digitales creativos para diversas plataformas, seleccionando formatos específicos y evaluando los espacios virtuales más adecuados para maximizar el impacto de la campaña.\nEvalúa campañas reales mediante cuadros comparativos que expongan las ventajas, desventajas y limitaciones de la publicidad digital frente a los objetivos comerciales y el retorno de inversión.",
+      "obj": [
+       0,
+       2
+      ]
+     },
+     {
+      "tema": "Programas de diseño",
+      "conceptual": "Programas de diseño.",
+      "procedimental": "Comprensión de los programas de diseño gráfico, audiovisual y digital (Photoshop, Illustrator, Canva u otros).\nAplicación de herramientas básicas y avanzadas para la creación de composiciones visuales.\nElaboración de proyectos gráficos aplicando conceptos de diseño, como tipografía, color, composición y jerarquía visual, integración de la IA como apoyo creativo.",
+      "actitudinal": "Compromiso con el uso responsable de los programas de diseño para cumplir estándares de calidad.\nDisposición positiva hacia el aprendizaje de los programas de diseño.\nCreatividad en el desarrollo de propuestas gráficas y publicitarias.",
+      "indicadores": "Explica las funciones, características y aplicaciones de los programas de diseño, justificando su elección según las necesidades del proyecto.\nAplica correctamente herramientas de los programas de diseño para elaborar composiciones visuales con coherencia en tipografía, color, composición y graduación visual.\nElabora propuestas gráficas innovadoras que integran herramientas digitales y conceptos de diseño, adecuados al contexto de la campaña.",
+      "actividades": "Investiga y analiza los principales programas de diseño utilizados en el ámbito publicitario y digital (por ejemplo, diseño gráfico, audiovisual o digital), abordando su concepto, funciones principales, características y campos de aplicación.\nAnaliza una situación real o simulada (por ejemplo, la promoción de un producto, servicio o evento) y selecciona el programa de diseño más adecuado, justificando su elección con base en sus funciones, características y campo de aplicación.\nParticipa en un proyecto de campaña publicitaria simulada, diseño de piezas visuales con IA, presentación de portafolio digital.",
+      "obj": [
+       1,
+       3
+      ]
+     },
+     {
+      "tema": "Uso de la IA y la tecnología",
+      "conceptual": "Uso de la IA y la tecnología.",
+      "procedimental": "Planificación del uso de herramientas de IA para optimizar procesos académicos y de investigación.\nIntegración de IA en la resolución de problemas y propuestas creativas.\nAplicación de IA en presentaciones y comunicación de ideas.",
+      "actitudinal": "Manifestación de actitud crítica frente al uso de la IA.\nDisposición hacia la innovación y creatividad en la aplicación de herramientas digitales.\nResponsabilidad en el uso ético y académico de la IA.",
+      "indicadores": "Diseña estrategias de búsqueda de información académica utilizando IA, asegurando precisión, pertinencia y ética en los resultados.\nElabora propuestas publicitarias o proyectos escolares incorporando IA de manera innovadora y coherente.\nPresenta exposiciones claras, creativas y coherentes utilizando herramientas de IA para apoyar la comunicación de ideas.",
+      "actividades": "Explora una herramienta de Inteligencia Artificial o tecnología digital (por ejemplo, generadores de texto, imagen, análisis de datos o asistentes virtuales) y analiza su uso en contextos educativos, comerciales o publicitarios.\nResuelve un caso práctico (por ejemplo, creación de un mensaje publicitario, apoyo al diseño de un producto o mejora de un proceso) utilizando una herramienta de IA o recurso tecnológico, justificando su uso según el objetivo planteado.",
+      "obj": [
+       1,
+       3
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Introducción al Turismo y Cultura Turística II",
+  "grado": "11°",
+  "horas": "3",
+  "bachiller": "Turismo",
+  "programa": "Introducción al Turismo y Cultura Turística II 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Social y ciudadana",
+   "Cultural y artística",
+   "Emprendimiento"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. La identidad nacional como patrimonio turístico",
+    "objetivos": "Explica las generalidades de Panamá como recurso turístico fomentando el conocimiento geográfico, histórico y cultural del país.\nAnaliza los componentes del patrimonio turístico reconociendo su importancia en la preservación cultural.\nDestaca el patrimonio de la humanidad como atractivo turístico, resaltando su relevancia cultural y económica.",
+    "temas": [
+     {
+      "tema": "Generalidades de Panamá como recurso turístico",
+      "conceptual": "Aspectos geográficos.\nAspecto económico.\nAspecto sociocultural.\nAportes de los pueblos originarios.\nAporte de la cultura criolla.\nAportes de los afrodescendientes.\nOtras etnias.",
+      "procedimental": "Identificación de los aspectos generales de Panamá como recursos turísticos.",
+      "actitudinal": "Valoración del recurso turístico de Panamá.",
+      "indicadores": "Organiza actividades culturales que integren el folclor y gastronomía de Panamá.\nPromueve con empatía las costumbres y tradiciones de los diferentes grupos étnicos de Panamá.",
+      "actividades": "Desarrolla un sociodrama cultural, mediante la representación de un baile, canto, leyenda o relato tradicional, para valorar la identidad cultural y las expresiones artísticas de la comunidad.\nOrganiza una feria cultural escolar, que incluya pasaporte gastronómico, mesa de exposiciones y vereda turística.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Componentes del patrimonio turístico",
+      "conceptual": "Recurso turístico.\nAtractivo turístico.",
+      "procedimental": "Clasificación del patrimonio turístico panameño.",
+      "actitudinal": "Interés por el patrimonio turístico.",
+      "indicadores": "Describe correctamente los componentes del patrimonio en contextos turísticos panameños.",
+      "actividades": "Analiza un video documental, donde identifique los elementos del patrimonio turístico.\nCreación de un reel educativo sobre el patrimonio turístico de la comunidad o del país.",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Patrimonio de la humanidad como atractivo turístico",
+      "conceptual": "Concepto.\nClasificaciones.\nPor su origen.\nNatural.\nCultural.\nTangible.\nIntangible.\nMixto.\nPor su ubicación.\nNacional.\nInternacionales.\nConservación del patrimonio de la humanidad.",
+      "procedimental": "Investigación del significado de patrimonio de la humanidad.",
+      "actitudinal": "Respeto por las normas de conservación del patrimonio de la humanidad de Panamá.",
+      "indicadores": "Identifica el patrimonio de la humanidad como atractivo turístico, para la conservación y respeto cultural.",
+      "actividades": "Participa en juegos interactivos o trivias.\nElabora un cómic fotográfico que represente el patrimonio de la humanidad.\nParticipa en una gira pedagógica.\nCrea un pódcast sobre el valor turístico y cultural del lugar visitado.\nConfecciona de murales fotográficos que destaquen elementos patrimoniales observados durante la gira.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Guianza turística y el promotor turístico",
+    "objetivos": "Describe el servicio del guía de turismo analizando su desempeño en distintos tipos de viaje y su aporte a la experiencia del visitante.\nAnaliza el servicio de animación turística y su importancia en la construcción de experiencias significativas para el visitante.\nExamina el servicio del promotor turístico y su función en la difusión de destinos y productos turísticos a nivel local y nacional.",
+    "temas": [
+     {
+      "tema": "Servicios del guía de turismo",
+      "conceptual": "Origen y evolución.\nClasificación y funciones.\nPerfil del guía.\nRequisitos para la certificación.\nTipos de viaje.\nTraslado.\nTour.\nExcursión.\nCircuito.",
+      "procedimental": "Explicación de las funciones principales del guía de turismo.\nClasificación de los tipos de viajes.",
+      "actitudinal": "Actitud de entusiasmo y vocación de servicio por representar la riqueza turística de Panamá.",
+      "indicadores": "Clasifica los servicios del guía de turismo, reconociendo sus funciones, requisitos y tipos de viajes.",
+      "actividades": "Investiga las funciones del guía de turismo, los requisitos de certificación.\nRealiza una simulación como guía de turismo.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Logística de una gira",
+      "conceptual": "Planificación de ruta e itinerarios.\nServicios contratados.\nDocumentación y permisos.",
+      "procedimental": "Identificación de elementos de una gira.",
+      "actitudinal": "Concienciación en la organización de la gira.",
+      "indicadores": "Organiza una gira turística considerando los servicios turísticos y permisos en su región.",
+      "actividades": "Planifica una gira de campo.",
+      "obj": [
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Servicio de animación turística",
+      "conceptual": "Definición.\nClasificación.\nPerfil del animador turístico.",
+      "procedimental": "Clasificación de los tipos de animación turística.\nExplicación del perfil profesional de animación turística.",
+      "actitudinal": "Concienciación por la animación turística como una herramienta clave para enriquecer la experiencia del visitante.",
+      "indicadores": "Diseña una animación turística adaptada a distintos contextos para mejorar la experiencia del visitante.",
+      "actividades": "Crea un portafolio de actividades de animación turística.\nParticipa en actividades de animación turística.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Servicio del promotor turístico",
+      "conceptual": "Definición.\nTipos de promotores turísticos.\nPerfil del promotor turístico.",
+      "procedimental": "Explicación del perfil profesional del promotor turístico.",
+      "actitudinal": "Valoración del papel del promotor turístico como agente de cambio.",
+      "indicadores": "Diseña proyectos innovadores para la promoción turística de su comunidad con pertinencia.",
+      "actividades": "Presenta una campaña de promotores turísticos.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Importancia de la cultura y conciencia turística en una comunidad",
+    "objetivos": "Interpreta la cultura turística apropiadamente con el fin de fomentar actitudes responsables y sostenibles en las comunidades receptoras.\nDemuestra la conciencia turística para fortalecer el compromiso ético y social hacia el desarrollo responsable del turismo.\nExplica la importancia del turismo accesible en el servicio correcto de inclusión de viajeros con necesidades especiales en entornos accesibles.",
+    "temas": [
+     {
+      "tema": "Cultura turística",
+      "conceptual": "Definición.\nOrigen.\nElementos.\nPersonal de contacto.\nConocimiento.\nValores.\nActitudes.",
+      "procedimental": "Demostración de los elementos de la cultura turística.\nClasificación del personal de contacto.",
+      "actitudinal": "Sensibilización por el respeto a los visitantes y las comunidades receptoras.\nValoración de la función del personal de contacto de la comunidad anfitriona.",
+      "indicadores": "Explica la cultura turística de su entorno valorando sus costumbres.",
+      "actividades": "Elabora contenido para redes sociales que promuevan la cultura turística local.\nReflexiona y comparte ideas sobre cómo debe ser la atención adecuada a un turista.\nAnaliza situaciones reales o simuladas relacionadas con el personal de contacto turístico.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Conciencia turística",
+      "conceptual": "Definición.\nPrincipios.",
+      "procedimental": "Identificación de los principios fundamentales de la conciencia turística.",
+      "actitudinal": "Practica los valores de la conciencia turística.",
+      "indicadores": "Reconoce los principios fundamentales de la conciencia turística y valores de respeto cultural.",
+      "actividades": "Representa, mediante juegos de roles, actitudes positivas y negativas en la atención al turista.\nElabora un breve decálogo de conciencia turística que resuma las buenas prácticas para visitantes y anfitriones.",
+      "obj": [
+       1
+      ]
+     },
+     {
+      "tema": "Principios de turismo accesible",
+      "conceptual": "Concepto.\nSimbología de accesibilidad universal.\nEntornos accesibles.\nBuenas prácticas en el trato a clientes con necesidades especiales.",
+      "procedimental": "Identificación de los principios del turismo accesible.",
+      "actitudinal": "Valoración de la importancia de los entornos accesibles para los viajeros con necesidades especiales.",
+      "indicadores": "Promueve el turismo accesible con buenas prácticas de trato al viajero con necesidades especiales.",
+      "actividades": "Simulación de atención inclusiva en un entorno turístico.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Servicios Turísticos I",
+  "grado": "11°",
+  "horas": "3",
+  "bachiller": "Turismo",
+  "programa": "Servicios Turísticos I 11° · Actualización 2026 (fase de validación)",
+  "competencias": [
+   "Social y ciudadana",
+   "Tratamiento de la información y competencia digital",
+   "Emprendimiento"
+  ],
+  "areas": [
+   {
+    "area": "Área 1. Desarrollo de los servicios turísticos y su clasificación",
+    "objetivos": "Clasifica los tipos de surgimiento de los servicios turísticos y su impacto en la experiencia del visitante.\nDemuestra la función de los servicios turísticos generales en la atención del turista y la gestión de destinos turísticos.\nAnaliza el funcionamiento de los servicios turísticos específicos mediante entornos digitales para optimizar la experiencia del visitante.",
+    "temas": [
+     {
+      "tema": "Fundamentos de los servicios turísticos",
+      "conceptual": "Concepto y origen.\nEtapas de desarrollo del servicio turístico.\nEspontáneos.\nPlanificados.",
+      "procedimental": "Interpretación del concepto servicio turístico.\nCaracterización de las etapas de desarrollo de los servicios turísticos.",
+      "actitudinal": "Concientización de actitud crítica y responsable frente al desarrollo de servicios turísticos.",
+      "indicadores": "Diferencia los tipos de surgimiento de los servicios turísticos mediante ejemplos observables en su entorno turístico.",
+      "actividades": "Participa en estudio de casos sobre los tipos de servicios turísticos en Panamá.\nDiferencia los servicios turísticos espontáneos y planificados a partir del análisis de casos locales o regionales.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Clasificación de los servicios turísticos",
+      "conceptual": "Definición de los servicios turísticos generales.\nSeguridad turística.\nSistema aduanero y servicio migratorio.\nSistemas diplomáticos.\nInformación y señalización turística en entornos digitales.\nServicio de salud y seguros médicos.\nAeropuertos y servicios portuarios.\nEventos y espectáculos.\nDefinición de los servicios turísticos específicos.\nAlojamiento.\nAlimentos y bebidas.\nTransporte turístico.\nGuía turística.\nAgencias de viajes.\nOperadores turísticos.\nEmpresas de recreación y animación turística.",
+      "procedimental": "Explicación de los servicios turísticos generales.\nInvestigación de servicios turísticos específicos de su región.",
+      "actitudinal": "Valoración de la función e importancia de los servicios turísticos generales en la satisfacción del visitante.\nParticipación respetuosa y entusiasta en la investigación de los servicios turísticos de su región.",
+      "indicadores": "Demuestra la función de los servicios turísticos en la atención integral del visitante mediante escenarios turísticos diversos.",
+      "actividades": "Expone de forma visual los servicios turísticos generales en Panamá y el mundo mediante el uso de recursos tecnológicos.\nIdentifica tipos de servicios turísticos de su región.\nAnaliza similitudes y diferencias entre servicios de alojamiento, transporte y restauración.",
+      "obj": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "tema": "Los servicios turísticos y sus recursos digitales",
+      "conceptual": "Plataformas de reservas online.\nAplicaciones móviles.\nRealidad virtual y aumentada.\nBig data e inteligencia artificial.\nPagos digitales y billeteras electrónicas.",
+      "procedimental": "Aplicación de recursos digitales en el proceso de reserva de servicios turísticos.",
+      "actitudinal": "Disposición para el uso responsable de plataformas digitales de reservas.\nResponsabilidad en el uso de medios de pago digitales en contextos turísticos.",
+      "indicadores": "Utiliza con autonomía básica herramientas digitales de servicios turísticos.",
+      "actividades": "Elabora un cuadro comparativo de las herramientas digitales aplicadas al turismo mediante recursos tecnológicos.\nParticipa en taller práctico de búsqueda de servicios turísticos de reservas en línea.\nDiseña con herramientas tecnológicas una presentación o póster digital sobre servicios turísticos.",
+      "obj": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 2. Características de la transportación turística y el rol de los organizadores de viajes",
+    "objetivos": "Explica las características de los tipos de transporte turístico para la comprensión de su uso adecuado en diversas rutas turísticas.\nCompara los tipos de agencias de viajes según su función y modelo operativo para desarrollar habilidades de atención al cliente en el mercado local e internacional.",
+    "temas": [
+     {
+      "tema": "Servicios de transporte turístico",
+      "conceptual": "Concepto y evolución.\nClasificación.\nSegún el medio de transporte.\nSegún la función turística.\nSegún el alcance geográfico.\nSegún su modalidad de la operación.\nAdecuación existente en el transporte para personas con movilidad reducida.\nCaracterísticas del transporte turístico terrestre.\nPor carretera.\nFerroviario.\nNo motorizados.\nServicio de aviación comercial y su desarrollo.\nAntecedentes.\nTipos de aerolíneas.\nServicio e infraestructura.\nTransporte acuático en el turismo.\nModalidades.\nImportancia.\nRegulación.\nTransporte turístico espacial.\nTecnología emergente.",
+      "procedimental": "Investigación del origen y evolución del transporte turístico.\nClasificación de los medios de transporte según su función, alcance y modalidad de operación.\nDescripción de las características del transporte terrestre, aéreo, acuático y espacial.\nIdentificación de las adecuaciones para personas con movilidad reducida.",
+      "actitudinal": "Valoración de la seguridad y la eficiencia en los servicios de transporte turístico.\nRespeto por las necesidades de los pasajeros con movilidad reducida.",
+      "indicadores": "Explica las características de los tipos de transporte turístico y su uso adecuado en diversas rutas.\nClasifica los medios de transporte turístico según su función, alcance geográfico y modalidad de operación.",
+      "actividades": "Elabora una línea de tiempo sobre la evolución del transporte turístico.\nPresenta un cuadro comparativo digital de los medios de transporte terrestre, aéreo y acuático.\nDiseña una ruta turística de Panamá e indica el transporte adecuado para cada tramo.\nExpone en equipo un caso de transporte turístico accesible.",
+      "obj": [
+       0
+      ]
+     },
+     {
+      "tema": "Servicios de agencias de viaje",
+      "conceptual": "Definición y evolución.\nClasificación y regulación de agencias de viaje en Panamá.\nMinorista-detallista.\nTour operadora.\nMayorista.\nEstructura organizativa de las agencias de viaje.\nOrganigrama.\nPrestación de servicios turísticos en las agencias de viaje.\nReserva.\nVenta de paquetes turísticos, excursiones, tiquete de viaje.\nAsesoramiento.",
+      "procedimental": "Investigación del origen y evolución de las agencias de viaje.\nDiferenciación del funcionamiento de las agencias de viaje.\nDescripción de la estructura organizativa de las agencias de viaje.\nInterpretación de los procesos de prestación de servicios turísticos de una agencia de viajes.",
+      "actitudinal": "Apreciación de la ética y la eficiencia en la prestación de servicios de una agencia de viaje.\nDemostración de interés por la diversidad de agencias de viaje.",
+      "indicadores": "Describe los servicios de una agencia de viajes según su tipo y función y según el modelo operativo en el mercado panameño.",
+      "actividades": "Elabora presentación sobre el proceso histórico y actual de las agencias de viaje.\nPresenta un cuadro comparativo digital de los tipos de agencia de viaje.\nPresenta en equipo un estudio de caso de una agencia de viaje en Panamá.\nParticipa en una dramatización sobre los servicios que ofrece una agencia de viajes.",
+      "obj": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Área 3. Gestión y clasificación de los servicios de alojamiento y alimentación",
+    "objetivos": "Interpreta la evolución del servicio de alojamiento para establecer su influencia en los estándares de calidad hotelera.\nCompara los diferentes tipos de establecimientos de alojamiento tradicionales y alternativos según el destino para desarrollar habilidades turísticas de atención al cliente.\nIdentifica la estructura administrativa de un establecimiento gastronómico y sus funciones operativas para desarrollar habilidades turísticas de atención al cliente.\nDramatiza los procedimientos básicos del servicio a la mesa según estándares del servicio para desarrollar habilidades turísticas de atención al cliente.",
+    "temas": [
+     {
+      "tema": "Servicio de alojamiento",
+      "conceptual": "Evolución de hotelería.\nTipos de establecimientos de alojamiento.\nAlojamiento tradicional.\nHotel.\nMotel.\nPensión.\nResort.\nHostal.\nAlbergues.\nApartahotel.\nBoutique.\nTiempos compartidos.\nCabañas y bungalows.\nCamping.\nAlojamiento alternativo o emergente.\nGlamping.\nAirbnb.\nPop-up hotel.\nEco hotel.\nHoteles temáticos.\nClasificación y categorías de empresas hoteleras.\nCategoría por calidad de servicio.\nUbicación geográfica.\nTamaño.\nEstacionalidad.\nTipos de clientes.\nGestión y operación hotelera.\nMétodos de propiedad hotelera.\nPlataformas digitales.\nFunciones departamentales.\nTipos de habitación y tarifas.",
+      "procedimental": "Investigación del origen y evolución de los servicios de alojamiento.\nDiferenciación de los tipos de alojamiento tradicionales y alternativos.\nClasificación de los hoteles según su categoría.\nAplicación de plataformas digitales en procesos de gestión hotelera.\nClasificación de los tipos de habitación y tarifas hoteleras.",
+      "actitudinal": "Demostración de interés por conocer la historia del servicio de alojamiento en Panamá.\nValoración de las tendencias emergentes en servicios de alojamiento.\nApreciación del cumplimiento de funciones operativas y administrativas dentro de la estructura hotelera.\nValoración de las herramientas tecnológicas y modelos de gestión en la operación hotelera.",
+      "indicadores": "Diferencia apropiadamente los servicios de alojamiento según su clasificación.",
+      "actividades": "Elabora línea de tiempo ilustrada (imágenes o íconos digitales) sobre la evolución del servicio de alojamiento.\nEn equipo, presenta y expone el origen y evolución de un servicio de alojamiento con base en un ejemplo local o internacional.",
+      "obj": [
+       0,
+       1
+      ]
+     },
+     {
+      "tema": "Desarrollo de servicios de alimentos y bebidas",
+      "conceptual": "Historia de los restaurantes y de su precursor Augusto Escoffier.\nDefinición y clasificación.\nRestaurantes temáticos.\nCafeterías y sus variantes.\nFranquicias.\nNuevas tendencias.\nFood truck.\nBares.\nBares rooftop.\nKaraoke.\nLobby bar.\nPool bar.\nSports bar.\nEstructura administrativa y operacional.\nOperaciones básicas del servicio a la mesa.\nReglas del servicio de etiqueta en la mesa.",
+      "procedimental": "Clasificación de los tipos de servicios de alimentos y bebidas.\nAplicación de reglas de servicio de etiqueta en la mesa.",
+      "actitudinal": "Interiorización de los principios de cortesía, respeto y protocolo para la promoción de servicios y consumo de alimentos y bebidas.",
+      "indicadores": "Describe la gastronomía como atractivo turístico.\nDemuestra compromiso en prácticas de atención al cliente.",
+      "actividades": "Realiza una demostración práctica de montaje de mesa o servicio.\nPresenta un platillo típico de una región y su respectiva explicación cultural.",
+      "obj": [
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "materia": "Inglés",
+  "grado": "11°",
+  "horas": "",
+  "bachiller": "",
+  "programa": "English 11° · Pre-Intermediate B1.2",
+  "competencias": [
+   "Comunicativa",
+   "Social y ciudadana",
+   "Aprender a aprender"
+  ],
+  "areas": [
+   {
+    "area": "Scenario 1. Our Town Council",
+    "objetivos": "Listening – Receptive: Identify a speaker's point of view in a simple presentation or lecture.\nListening – Interactive: Discuss information from audiovisual presentations like videos or movies.\nReading: Take basic notes on a text about a familiar topic.\nReading: Summarize arguments from general and academic articles.\nSpeaking – Productive: Present an analysis of a current issue, local or global.\nSpeaking – Interactive: Engage in discussions of general or academic interests.\nWriting – Productive: Compose essays on general life experiences.\nWriting – Interactive: Participate in text-based discussions like messages, email discussions, chats, or online forums.\nMediation – Text: Paraphrase articles and texts for clearer understanding.\nMediation – Communication: Facilitate peer discussions on various topics.",
+    "temas": [
+     {
+      "tema": "How Our Town Operates",
+      "conceptual": "Grammar – Passive voice (e.g., \"Decisions are made based on community feedback.\").\nGrammar – Reported speech (e.g., \"The mayor said that new policies would be implemented soon.\").\nVocabulary – Nouns: town council, community, voice, feedback, decisions, council, public services, municipal government, surveys, elections, authorities, responsibilities, projects, sustainability, involvement, citizens, participation, voting, committee, civil duties, rights.\nVocabulary – Verbs: operate, provide, participate, vote, report, attend, prioritize, contribute, collect, involve, share, decide, express, inform, recommend, serve, lead, engage, elect.\nPronunciation – Practice the pronunciation of the short vowel sound /ɪ/ in words spelled with \"i\" (e.g., public, civic) and \"y\" (e.g., pretty, community, sustainability).",
+      "procedimental": "Asking for opinions on civic responsibilities (e.g., \"What do you think are important duties for citizens?\").",
+      "actitudinal": "Using formal language in civic discussions (e.g., \"Thank you for sharing your thoughts on our community.\").\nCritical Thinking: Evaluating community issues and prioritizing solutions through logical reasoning.",
+      "indicadores": "Listening: Can identify the speaker's perspective and intentions in presentations on local issues, such as public work projects or environmental initiatives.\nListening: Can interpret and discuss details from audiovisual presentations on community topics.\nReading: Can take notes on town council meeting texts, recording key points on decisions and civic duties.\nSpeaking: Can present an analysis of civic responsibilities, prompting classmates to share their views on community engagement.\nSpeaking: Can engage in role-play discussions simulating town council meetings to present key points and respond to community suggestions.\nWriting: Can compose essays on civic engagement, using examples from the Town Council scenario.\nMediation: Can paraphrase articles about local government projects using simple language and relevant visuals.\nMediation: Can facilitate discussions on civic duties by encouraging classmates to express their opinions, using gestures to prompt responses.",
+      "actividades": "Project 1 – Civic Responsibility Campaign: Students develop a civic responsibility campaign, using the passive voice to describe decision-making processes in local government (e.g., \"Decisions are made by the town council.\").\nCreate a digital campaign using an online graphic design platform that allows students to design visually engaging materials.",
+      "obj": [
+       0,
+       2,
+       4,
+       6,
+       8
+      ]
+     },
+     {
+      "tema": "How We Share Our Voice in the Community",
+      "conceptual": "Grammar – Modals \"can,\" \"should,\" \"must,\" \"may,\" \"might\" (e.g., \"Citizens must vote to have a say in community decisions.\").\nVocabulary – Adjectives: civic, responsible, sustainable, essential, community-based, informed, local, participatory, public, involved.\nPronunciation – Practice the pronunciation of words with the /eə/ sound followed by \"r\" (e.g., share, serve).\nPronunciation – Continue practicing word stress in multisyllabic words and compound terms, such as \"decision,\" \"participation,\" \"responsibility,\" \"authority,\" \"feedback,\" and \"public service\".",
+      "procedimental": "Sharing viewpoints on community involvement (e.g., \"Citizens should vote to make their voices heard.\").",
+      "actitudinal": "Showing respect in public dialogue (e.g., \"Could you tell us more about your ideas?\").\nCivic Responsibility: Participating in initiatives that enhance social well-being, such as volunteering or advocating for a cause.\nCommunication: Expressing opinions in group discussions about community issues.",
+      "indicadores": "Listening: Can ask and answer questions about main ideas in video presentations.\nReading: Can summarize arguments in articles about local governance, focusing on community involvement.\nReading: Can outline civic responsibilities presented in articles, preparing for class discussions.\nSpeaking: Can summarize classmates' ideas during discussions on local governance, keeping the conversation focused.\nWriting: Can participate in online discussions about civic responsibilities, posting comments about local issues.\nWriting: Can respond to classmates' posts in a discussion forum, adding perspectives on community involvement.\nMediation: Can clarify complex information from civic articles by breaking down details and using key visuals for better understanding.",
+      "actividades": "Project 2 – Town Council Podcast: Students create a podcast explaining the town council's functions, using modals to express civic responsibilities (e.g., \"Council members should listen to citizen feedback.\").\nProject 3 – Town Council Simulation: Students simulate a town council meeting, using reported speech to share citizen opinions (e.g., \"The mayor said...\").\nRecord and edit podcasts with an audio recording and editing tool that enables students to capture, edit, and enhance audio content.\nSimulate a town council meeting through a virtual conferencing platform that supports real-time video, audio, and interactive discussions.",
+      "obj": [
+       1,
+       3,
+       5,
+       7,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Scenario 2. Our Changing Forests",
+    "objetivos": "Listening – Receptive: Follow the linear structure of a short formal talk.\nListening – Interactive: Respond to questions and arguments in debates.\nReading: Summarize arguments from general and academic articles.\nReading: Analyze authentic non-fiction texts.\nSpeaking – Productive: Give a speech on an academic topic.\nSpeaking – Interactive: Engage in negotiations on various topics.\nWriting – Productive: Create informative articles on common interests.\nWriting – Interactive: Produce a collaborative story on local or global interest topics.\nMediation – Concept: Interpret non-verbal cues in communication.\nMediation – Communication: Facilitate peer discussions on various topics.",
+    "temas": [
+     {
+      "tema": "I Explored the Ecological History Of…",
+      "conceptual": "Grammar – Present perfect (e.g., \"Deforestation has significantly affected biodiversity in our area.\").\nGrammar – First and second conditional (e.g., \"If we preserve our forests, we will help reduce deforestation.\" \"If people planted more trees, forests would recover faster.\").\nVocabulary – Nouns: deforestation, biodiversity, pollution, rivers, marine life, ecosystems, plastic waste, trees, air quality, climate change, forest, conservation, landfills, recycling, forest health, logging, species.\nVocabulary – Verbs: explore, change, impact, reduce, plant, improve, fight, protect, recycle, accumulate, affect, contribute, maintain, recover.\nPronunciation – Pronunciation of the long vowel sound /aɪ/ in words spelled with \"i\" (e.g., \"life,\" \"bio,\" and \"diversity\") and \"y\" (e.g., \"try\" and \"type\").",
+      "procedimental": "Asking about environmental impact (e.g., \"How has deforestation affected our area?\").",
+      "actitudinal": "Expressing environmental concerns politely (e.g., \"Protecting our forests benefits everyone.\").\nCritical thinking: Analyzing and comparing past and present actions affecting biodiversity, evaluating their consequences, and proposing sustainable alternatives.",
+      "indicadores": "Listening: Can follow the linear sequence of points on a short history of local ecology.\nListening: Can respond to questions in arguments or debates on forest change.\nReading: Can summarize and evaluate arguments in articles about local governance and civic engagement, focusing on diverse viewpoints.\nSpeaking: Can give a speech about deforestation and its impact on local ecology.\nSpeaking: Can engage in role-play discussions about ecological changes in the local area and propose environmentally responsible actions.\nWriting: Can create informative articles explaining local ecological changes and their impact on the community.\nMediation: Can interpret classmates' non-verbal cues, like nodding or frowning, in discussions about environmental issues and adjust responses accordingly.\nMediation: Can facilitate discussions on ecological topics by prompting classmates to contribute ideas about conservation, using visuals like a deforestation map to spark conversation.",
+      "actividades": "Project 1 – Forest Conservation Report: Students create a report on local forest health, using the present perfect to discuss environmental changes and conditionals to predict future consequences (e.g., \"The forest has lost many native species over the past decade.\" \"If we reduce deforestation, the forest will recover faster.\" \"If more people planted trees, the forest would be healthier.\").\nCollaboratively write a report using a cloud-based document editor that allows multiple users to write, edit, and comment in real time.",
+      "obj": [
+       0,
+       2,
+       4,
+       6,
+       8
+      ]
+     },
+     {
+      "tema": "How Our Ecology Is Changing",
+      "conceptual": "Grammar – Comparatives (e.g., \"Urban ecosystems have less biodiversity compared to rural or natural habitats.\").\nVocabulary – Adjectives: healthier, increased, significant, dramatic, local, sustainable, environmental, comparative, ecological, plastic-free, illegal, approximate, accurate, dramatic, native.\nPronunciation – Nouns and adjectives ending in -ate often have the ending reduced to /ɪt/ (e.g., \"climate,\" \"approximate,\" and \"accurate\").\nPronunciation – Word stress in multisyllabic words and compound terms, such as \"dramatic,\" \"ecological,\" and \"plastic-free\".",
+      "procedimental": "Discussing conservation ideas (e.g., \"If we plant more trees, we can improve air quality.\").",
+      "actitudinal": "Using community-focused language (e.g., \"Together, we can make a difference in conservation.\").\nProblem-solving: Identifying challenges such as deforestation and brainstorming actionable solutions, both individually and collaboratively.\nCommunication: Expressing ideas clearly and confidently about environmental issues and discussing changes in biodiversity with peers and community members.",
+      "indicadores": "Listening: Can identify and discuss key points in a structured talk on ecological issues.\nReading: Can analyze authentic texts about environmental restoration activities, evaluating their impact on the environment.\nReading: Can extract main points from articles on forest health and share them in reviews, noting environmental improvements.\nSpeaking: Can participate in negotiations about environmental changes and ask follow-up questions to encourage detailed answers.\nWriting: Can create informative articles about environmental conservation guidelines, listing actions to protect local forests.\nWriting: Can work with peers to produce a story about ecological changes, incorporating community conservation efforts.\nMediation: Can interpret reactions, such as looking puzzled, during discussions on deforestation, using simpler language and drawings to explain.",
+      "actividades": "Project 2 – Forest Health Infographic: Students design an infographic using comparatives to raise awareness about deforestation (e.g., \"Biodiversity is greater...\").\nProject 3 – Environmental Documentary: Students create a documentary about local forests, using the present perfect and conditionals to discuss conservation efforts.\nDesign infographics with a visual design tool that supports the creation of charts, images, and text for data representation.\nEdit videos using video editing software that allows students to cut, merge, and enhance clips with transitions and effects.",
+      "obj": [
+       1,
+       3,
+       5,
+       7,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Scenario 3. Managing Stress in Changing Times",
+    "objetivos": "Listening – Receptive: Infer opinions in a simple presentation or lecture.\nListening – Interactive: Participate in group discussions on various topics, including local and global interests.\nReading: Analyze authentic non-fiction texts.\nReading: Understand the relationship between main points and examples in various texts.\nSpeaking – Productive: Describe a personal achievement.\nSpeaking – Interactive: Engage in storytelling sessions using personal experiences.\nWriting – Productive: Write reviews on general products or services.\nWriting – Interactive: Revise classmates' essays on general topics.\nMediation – Communication: Resolve misunderstandings in group projects.\nMediation – Communication: Aid in negotiating group roles.",
+    "temas": [
+     {
+      "tema": "Breathing to Relax",
+      "conceptual": "Grammar – Gerunds (e.g., \"Practicing mindfulness has helped many people improve their focus and reduce stress.\").\nGrammar – Modals for advice (e.g., \"You should try mindfulness.\").\nVocabulary – Nouns: breathing, relaxation, forest bathing, biohack, mindfulness, meditation, stress, wellness, nature, focus, music, exercise, retreats, techniques, practices, mind, body, balance, relief, habits, spot.\nVocabulary – Verbs: practice, relax, meditate, calm, reduce, improve, benefit, promote, connect, focus, exercise, listen, try, suggest, encourage, relieve, manage, gain, practice, participate.\nPronunciation – Practice the pronunciation of the long vowel sound /u:/ in most often words spelled with \"oo\" (e.g., \"soothing,\" and \"smooth\").",
+      "procedimental": "Giving advice on stress management (e.g., \"You should try spending 10 minutes meditating in a quiet spot, such as your backyard or a park bench at Parque Omar.\").",
+      "actitudinal": "Offering suggestions for stress management politely (e.g., \"You could try relaxation techniques like deep breathing.\").\nCommunication: Discussing the latest wellness trends with peers.",
+      "indicadores": "Listening: Can infer and discuss opinions expressed in simple lectures on environmental topics.\nListening: Can participate in group discussions on global topics by sharing opinions.\nReading: Can compare examples from two wellness articles, evaluating how different stress-management techniques impact mental health.\nSpeaking: Can describe personal achievements related to managing stress.\nSpeaking: Can engage in storytelling by sharing personal experiences in managing stress and describing techniques like mindfulness.\nWriting: Can write a comparative review of two wellness strategies, integrating real-life examples from local surroundings or meditation apps.\nMediation: Can resolve misunderstandings in group discussions about wellness practices by rephrasing statements and using gestures to guide focus.\nMediation: Can assist in assigning roles in wellness projects, ensuring that each classmate understands their responsibilities through visuals or examples.",
+      "actividades": "Project 1 – Wellness Blog: Students create a wellness blog discussing stress-relief techniques, using gerunds to describe activities (e.g., \"Practicing mindfulness...\").\nCreate a wellness blog using an online blogging platform where students can write and share articles on stress-relief techniques, integrating images and multimedia.",
+      "obj": [
+       0,
+       2,
+       4,
+       6,
+       8
+      ]
+     },
+     {
+      "tema": "Forest Bathing and Other Biohacks",
+      "conceptual": "Grammar – Present continuous for trends (e.g., \"People are practicing mindfulness to stay calm during stressful times.\").\nVocabulary – Adjectives: relaxing, mindful, deep, soothing, popular, beneficial, calming, traditional, outdoors, natural, helpful, wellness-focused, effective, stress-free, peaceful, serene, stressful, sensory, overwhelmed.\nPronunciation – Practicing alternation of full vowels and reduced vowels in multisyllabic words (e.g., mindfulness / ˈmaɪnd.fʊl.nəs/, beneficial /ˌbɛnɪˈfɪʃəl/).",
+      "procedimental": "Sharing relaxation techniques (e.g., \"Listening to music helps me relax.\" \"When I attend Zumba classes at the community center, I feel more energized and focused afterward.\").",
+      "actitudinal": "Sharing personal wellness strategies, using appropriate language for social interaction, including personal experiences, and respectful tone (e.g., \"In my experience, exercise helps with focus.\").\nCreativity: Designing apps and planning devices to help people relax.\nCollaboration: Sharing ideas and designing projects.",
+      "indicadores": "Listening: Can actively participate in group discussions on local and global topics related to managing stress and mindfulness by asking clarifying questions to understand better others' opinions.\nReading: Can understand the connections between the main points of an article on stress-relief methods and examples of their impact on mental health.\nReading: Can recognize examples that illustrate wellness practices in informational texts, using these to support personal wellness plans.\nSpeaking: Can answer questions about personal stress management practices, using examples to illustrate their effectiveness.\nWriting: Can edit classmates' essays on wellness practices, suggesting improvements and clarifying points.\nWriting: Can revise essays by adding suggestions of stress management techniques.\nMediation: Can clarify group goals for wellness projects by using bilingual support and local examples.",
+      "actividades": "Project 2 – Stress Management Video Tutorial: Students create a video tutorial on stress management techniques, using the present continuous to discuss wellness trends (e.g., \"People are practicing...\").\nProject 3 – Wellness App Prototype: Students design a wellness app prototype to help manage stress. They use modals to give advice (e.g., \"You should try...\").\nRecord and edit video tutorials with an audio-visual editing tool that enables students to demonstrate stress management techniques, such as breathing exercises or mindfulness practices.\nDesign a wellness app prototype using a digital design platform that allows students to create wireframes and mockups for an app focused on promoting mental health and relaxation strategies.",
+      "obj": [
+       1,
+       3,
+       5,
+       7,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Scenario 4. Preserving Our Heritage",
+    "objetivos": "Listening – Receptive: Summarize detailed explanations in academic lectures.\nListening – Interactive: Participate in group discussions on literature.\nReading: Recognize the writer's point of view in various texts.\nReading: Analyze authentic non-fiction texts.\nSpeaking – Productive: Narrate a story about personal experiences.\nSpeaking – Interactive: Engage in storytelling sessions using personal experiences.\nWriting – Productive: Write personal letters or emails to express opinions.\nWriting – Interactive: Engage in writing exchanges about future aspirations.\nMediation – Concept: Explain general concepts in simple terms.\nMediation – Text: Summarize information from instructions or announcements.",
+    "temas": [
+     {
+      "tema": "Learning How We Take Care of Our Past",
+      "conceptual": "Grammar – Relative clauses like \"which\" and \"where\" (e.g., \"Casco Viejo, which is a UNESCO World Heritage Site, attracts tourists from around the world.\" \"The museum where the history of the Canal Zone is explained provides a great learning experience.\").\nGrammar – Past simple vs. present perfect (e.g., \"The Panama Canal opened in 1914.\" \"The Panama Canal has attracted many tourists.\").\nVocabulary – Nouns: heritage, history, sites, tourists, culture, restoration, villages, trade routes, weaving, landmark, legacy, identity, efforts.\nVocabulary – Verbs: preserve, attract, live, offer, opened, became, transformed, continue, restore, play.\nPronunciation – Practice the pronunciation of the long vowel sound /eɪ/ in most words spelled with \"a\" + CV and \"ai\" or \"ay\" (e.g., \"trade,\" \"became,\" \"great,\" \"say\").",
+      "procedimental": "Asking about cultural significance: \"Why is preserving historic landmarks like Casco Viejo or the Panama Viejo ruins important?\".",
+      "actitudinal": "Discussing heritage respectfully: \"I learned so much about the Emberá community when I visited their village, and it made me realize the importance of their traditions in preserving our national identity.\".\nCritical Thinking: Evaluate the importance of cultural traditions and identity.",
+      "indicadores": "Listening: Can summarize the main ideas in a lecture about a historical Panamanian figure.\nListening: Can participate in discussions on literature, sharing insights from a story.\nReading: Can recognize a writer's point of view in texts on heritage preservation and explain their reasoning with textual evidence.\nSpeaking: Can narrate a story about personal experiences with cultural traditions, illustrating their importance for heritage preservation.\nSpeaking: Can engage in storytelling to describe the personal importance of heritage.\nWriting: Can write emails to peers about the importance of preserving cultural heritage, sharing personal perspectives.\nMediation: Can explain the importance of heritage sites to classmates, using simple language and a map or image of a heritage site to emphasize cultural value.\nMediation: Can summarize instructions for a field trip to a historical site, ensuring classmates understand the objectives by using visual aids.",
+      "actividades": "Project 1 – Cultural Heritage Website: Students design a website about Panama's historical sites, using relative clauses to describe essential locations (e.g., \"The Panama Canal, which opened in 1914...\").\nCreate a website to showcase Panama's heritage using images, maps, and other elements.",
+      "obj": [
+       0,
+       2,
+       4,
+       6,
+       8
+      ]
+     },
+     {
+      "tema": "What Should We Preserve in the Future?",
+      "conceptual": "Grammar – Future simple for predictions (e.g., \"We will continue to preserve our cultural and historical heritage.\").\nVocabulary – Adjectives: relevant, historical, traditional, global, critical, cultural, significant, completed, interesting, restored, colonial, pre-hispanic.\nPronunciation – Practice the alternation of full vowels and reduced vowels in multisyllabic words (e.g., \"important\": /ɪmˈpɔːtənt/, \"heritage\": /ˈhɛrɪtɪdʒ/).",
+      "procedimental": "Describing historical sites: \"The Panama Canal opened in 1914, becoming a pivotal part of Panama's global identity and transforming global trade.\".",
+      "actitudinal": "Showing interest in cultural diversity: Hearing about traditional festivals from the Ngäbe-Buglé region made me want to participate and understand their cultural roots.\nCommunication: Share ideas and experiences about heritage clearly.\nCollaboration: Work together to explore and present historical sites.",
+      "indicadores": "Listening: Can respond constructively to classmates' views on cultural heritage by sharing examples and asking questions to deepen the discussion.\nReading: Can analyze articles on cultural heritage, identifying examples that highlight preservation efforts.\nReading: Can summarize main points and viewpoints in articles about heritage, preparing for classroom presentations.\nSpeaking: Can explain the cultural significance of Indigenous heritage by describing traditional practices.\nWriting: Can participate in writing exchanges discussing the significance of Panama's historical landmarks.\nWriting: Can compose letters to local officials, expressing opinions on cultural preservation efforts.\nMediation: Can clarify the purpose of cultural preservation by using bilingual explanations and visuals in peer discussions.",
+      "actividades": "Project 2 – Heritage Virtual Exhibition: Students create a virtual exhibition showcasing Panama's cultural heritage. They use the present perfect to describe ongoing preservation efforts (e.g., \"They have preserved...\").\nProject 3 – Heritage Preservation Documentary: Students create a documentary about the importance of preserving historical sites.\nBuild a virtual exhibition with artifacts and stories to highlight preservation efforts.\nMake a short documentary combining visuals and interviews to show the value of protecting historical sites.",
+      "obj": [
+       1,
+       3,
+       5,
+       7,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Scenario 5. Panama's Role in the World",
+    "objetivos": "Listening – Receptive: Evaluate spoken information from radio or television.\nListening – Interactive: Engage in role-play scenarios to resolve everyday conflicts.\nReading: Evaluate texts for bias.\nReading: Understand the relationship between main points and examples in various texts.\nSpeaking – Productive: Present an analysis of a current issue, local or global.\nSpeaking – Interactive: Conduct interviews on various topics, including current events, academic topics, and past experiences.\nWriting – Productive: Write analytical reports on current topics like social trends or global events.\nWriting – Interactive: Produce a collaborative story on local or global interest topics.\nMediation – Text: Paraphrase articles and texts for clearer understanding.\nMediation – Communication: Aid in negotiating group roles.",
+    "temas": [
+     {
+      "tema": "The Importance of Panama in Global Trade",
+      "conceptual": "Grammar – Passive voice (e.g., \"The Canal has been managed by the Panama Canal Authority since 1999.\").\nGrammar – Second and third conditionals (e.g., \"If Panama had not built the Canal, global trade would have faced significant challenges in the early 20th century.\").\nVocabulary – Nouns: Panama Canal, operation, traffic, congestion, routes, shipping, trade, infrastructure, efficiency, costs, delays, government, investments, environmental groups, ecosystems, authority, global relationships, influence, construction, future.\nVocabulary – Verbs: operate, manage, monitor, prevent, invest, enhance, raise concerns, affect, complete, speculate, improve, face, delay, impact, influence, navigate, control, oversee, transport, adjust.\nPronunciation – Practice the pronunciation of the long vowel sound /oʊ/, which is spelled \"o\" alone or \"oa\" + consonant or \"ow\" (e.g., \"global,\" \"local,\" \"boat,\" and \"show\").",
+      "procedimental": "Discussing the canal's impact (e.g., \"How has the Panama Canal been impacting global trade over the past few decades?\").",
+      "actitudinal": "Talking about Panama's impact on trade respectfully (e.g., \"The Canal supports global commerce.\").\nCritical Thinking: Analyzing the pros and cons of the Panama Canal as the heart of Panama's trade.",
+      "indicadores": "Listening: Can comprehend and evaluate information from a news broadcast on a local issue.\nListening: Can role-play resolving a disagreement over environmental concerns vs. economic growth.\nReading: Can evaluate bias in texts about the Canal expansion, identifying whether the text emphasizes economic gains but downplays the impact on biodiversity.\nSpeaking: Can present an analysis of the Panama Canal's impact during the 2023 drought to explain decisions.\nSpeaking: Can conduct interviews on global trade topics, asking about the Canal's effects on trade.\nWriting: Can write analytical reports on the Panama Canal's effects, comparing revenue statistics and environmental findings.\nMediation: Can paraphrase articles on the Panama Canal's impact on international trade, using visuals like a map comparing shipping routes through the Canal vs. around Cape Horn.\nMediation: Can help negotiate roles in group projects on global trade, using gestures and encouraging eye contact to keep focus.",
+      "actividades": "Project 1 – Global Trade Infographic: Students design an infographic explaining the role of the Panama Canal in global trade. They use the passive voice to describe operations (e.g., \"The canal is operated by...\").\nCreate an infographic on the Panama Canal's role in global trade using a visual design tool that allows students to integrate data, images, and text, using passive voice to describe canal operations.",
+      "obj": [
+       0,
+       2,
+       4,
+       6,
+       8
+      ]
+     },
+     {
+      "tema": "How the Canal Impacts Panama's Future",
+      "conceptual": "Grammar – Present Perfect Continuous (e.g., \"The Canal has been improving global trade, but it has also been causing environmental concerns.\").\nVocabulary – Adjectives: global, expensive, efficient, long-term, environmental, local, impactful, sustainable, monitored, influential, completed, significant, costly, delayed, congested, speculative.\nPronunciation – Practice the alternation of full vowels and reduced vowels in multisyllabic words (e.g., \"environmental\" /ɪnˌvaɪrənˈmɛntəl/ and \"impactful\" /ɪmˈpæktfʊl/).",
+      "procedimental": "Expressing hypothetical ideas (e.g., \"If Panama had not built the Canal, global trade would have faced significant challenges in the early 20th century.\").",
+      "actitudinal": "Using specific trade-related terms appropriately according to the social or academic context (e.g., \"The Panama Canal is vital for international shipping.\").\nCreativity: Designing a global trade simulation to understand the Canal's impact.\nCollaboration: Providing constructive feedback to peers in a respectful manner.",
+      "indicadores": "Listening: Can use questions to confirm understanding of key ideas in media broadcasts.\nReading: Can understand relationships between trade benefits and environmental concerns in Canal texts.\nReading: Can identify examples that support or contradict the argument that the Canal's expansion has increased national revenue at the expense of water conservation.\nSpeaking: Can summarize responses from interviews, focusing on the economic impact of the Canal.\nWriting: Can collaborate on writing a story about Panama's global impact, discussing its role in trade.\nWriting: Can work with classmates to outline a report on Panama's trade role, discussing key aspects like economic growth.\nMediation: Can clarify main ideas in trade-related texts for group work, using visuals like pie charts to illustrate key concepts.",
+      "actividades": "Project 2 – Global Trade Simulation: Students participate in a global trade simulation, using second conditionals to predict outcomes (e.g., \"If the Panama Canal closed...\").\nProject 3 – Canal History Documentary: Students create a documentary on the history of the Panama Canal, using the present perfect continuous to discuss its ongoing impact.\nConduct a global trade simulation using a data visualization or spreadsheet platform where students model shipping routes and apply second conditionals to predict trade outcomes.\nProduce a documentary on the history and impact of the Panama Canal using a video editing tool, incorporating narration and visuals.",
+      "obj": [
+       1,
+       3,
+       5,
+       7,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Scenario 6. Entrepreneurial Spirit",
+    "objetivos": "Listening – Receptive: Interpret instructions for more complex technology like using an application or a computer program.\nListening – Interactive: Respond to questions and arguments in debates.\nReading: Comprehend detailed technical instructions.\nReading: Evaluate texts for bias.\nSpeaking – Productive: Give a speech on an academic topic.\nSpeaking – Interactive: Collaborate in developing plans for group activities.\nWriting – Productive: Write reviews on general products or services.\nWriting – Interactive: Collaborate on creating guidelines for group work.\nMediation – Concept: Simplify explanations of common phenomena.\nMediation – Communication: Resolve misunderstandings in group projects.",
+    "temas": [
+     {
+      "tema": "My Genius Innovations",
+      "conceptual": "Grammar – First conditional (e.g., \"If we advertise on social media, we might reach more customers.\").\nGrammar – Present perfect for innovations (e.g., \"Local shops have begun using social media to tell more people about their products.\").\nVocabulary – Nouns: innovation, business, strategy, marketing, customer base, automation, efficiency, costs, advances, technology, app, engagement, demand, product line, promotional events, visibility, success, collaboration, entrepreneur, target, vision, mission, objective.\nVocabulary – Verbs: implement, increase, improve, reduce, develop, enhance, streamline, launch, collaborate, host, promote, establish, automate, innovate, create, invest, engage, market, advertise, succeed.\nPronunciation – Practice the pronunciation of the long vowel sound /ɔː/, which is usually spelled \"o\" + consonant, \"al\" + consonant, or \"au\"/\"aw\" (e.g., \"cost,\" \"talk,\" \"launch,\" and \"law\").",
+      "procedimental": "Asking about business strategies (e.g., \"What strategies have increased customer engagement?\").",
+      "actitudinal": "Using professional language for business ideas (e.g., \"This strategy could attract more customers to our project.\").\nCollaboration: Working together across teams, ensuring effective communication and mutual support to achieve project goals.",
+      "indicadores": "Listening: Can interpret instructions on using a computer program to present an original innovation.\nListening: Can respond to classmates' questions during a debate on whether Panamanian businesses should rely on automated customer service.\nReading: Can comprehend detailed instructions on launching a business, identifying key steps in planning.\nSpeaking: Can give a speech on innovations, providing examples to support ideas.\nSpeaking: Can collaborate on planning a business idea to discuss potential outcomes.\nWriting: Can write reviews of business innovations and ideas, evaluating their benefits for efficiency.\nMediation: Can simplify explanations of business concepts for classmates using hand gestures or examples.\nMediation: Can resolve misunderstandings in group discussions on business plans by rephrasing ideas and using simple visual examples.",
+      "actividades": "Project 1 – Business Plan Presentation: Students develop and present a business plan to the class, using first conditionals to express potential success (e.g., \"If we implement this strategy...\").\nCreate a business plan presentation using a presentation tool that allows students to design slides highlighting their business ideas, using the first conditional to express potential success.",
+      "obj": [
+       0,
+       2,
+       4,
+       6,
+       8
+      ]
+     },
+     {
+      "tema": "How to Market a Business Idea",
+      "conceptual": "Grammar – Future continuous (e.g., \"I'll be analyzing the market trends.\").\nVocabulary – Adjectives: innovative, automated, efficient, unique, great, renewable, successful, strategic, potential, visible, entrepreneurial, collaborative, advanced, streamlined, customer-focused, competitive, impactful.\nPronunciation – Practice the alternation of full vowels and reduced vowels in multisyllabic words (e.g., \"renewable\" /rɪˈnuːəbl/, \"successful\" /səkˈsɛsfəl/).",
+      "procedimental": "Sharing ideas for innovation (e.g., \"If we use social media, we can reach a larger audience.\").",
+      "actitudinal": "Showing respect for innovative suggestions (e.g., \"Your idea adds an interesting approach.\").\nInnovation: Developing new ideas, methods, or products that are unique in the market.\nProblem-solving: Identifying challenges or obstacles in the project and applying creative and efficient solutions.",
+      "indicadores": "Listening: Can ask for clarification when debating complex topics, like technology's impact on privacy.\nReading: Can evaluate bias and perspectives in articles about marketing strategies and use this information to respond to classmates' questions during a debate on how Panamanian entrepreneurs should promote their business ideas.\nReading: Can summarize steps in technical instructions, preparing an outline for classmates.\nSpeaking: Can lead discussions to share plans for ideas and evaluate others' ideas.\nWriting: Can collaborate on creating business guidelines identifying product marketing strategies.\nWriting: Can develop a collaborative guide for planning a business, assigning sections to each team member.\nMediation: Can clarify tasks in group projects on entrepreneurship by using a checklist to make sure everyone understands their part.",
+      "actividades": "Project 2 – Entrepreneurial Interview Series: Students interview local entrepreneurs about their business experiences, using the present perfect to discuss innovations (e.g., \"We have increased...\").\nProject 3 – Marketing Campaign Design: Students design a marketing campaign for a business, using the future continuous to outline business growth (e.g., \"We will be launching...\").\nRecord interviews with local entrepreneurs using a video conferencing or recording platform, where students can discuss innovations and use the present perfect to talk about business achievements.\nDesign a marketing campaign using a visual design platform that enables students to create promotional materials and use the future continuous to outline future business plans.",
+      "obj": [
+       1,
+       3,
+       5,
+       7,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Scenario 7. Intelligent Robots (optional)",
+    "objetivos": "Listening – Receptive: Interpret instructions for more complex technology like using an application or a computer program.\nListening – Interactive: Facilitate discussions on future career paths.\nReading: Recognize the writer's point of view in various texts.\nReading: Comprehend detailed technical instructions.\nSpeaking – Productive: Give a simple, prepared presentation on current events or past experiences.\nSpeaking – Interactive: Participate in debates on issues of general interest, current or historical.\nWriting – Productive: Develop instructions for everyday tasks.\nWriting – Interactive: Revise classmates' essays on general topics.\nMediation – Communication: Resolve misunderstandings in group projects.\nMediation – Communication: Aid in negotiating group roles.",
+    "temas": [
+     {
+      "tema": "What Is Artificial Intelligence?",
+      "conceptual": "Grammar – Conditional forms (e.g., \"If AI continues to evolve, it might change the job market significantly.\").\nGrammar – Future simple (e.g., \"AI will create new employment opportunities.\").\nVocabulary – Nouns: artificial intelligence, robots, technology, society, opportunities, challenges, job markets, employment, algorithms, data, software, functionality, systems, updates, improvements, careers, customer service, experiences, programming languages, guidelines.\nVocabulary – Verbs: advance, evolve, revolutionize, adapt, create, enhance, personalize, integrate, prepare, learn, apply, improve, program, control, update, predict, enable, develop, establish, shift.\nPronunciation – Practice the pronunciation of the long vowel sound /ɑː/, which is usually spelled \"o\" + consonant and, in some common words, \"a\" (e.g., \"robot,\" \"job,\" \"adopt,\" and \"start\").",
+      "procedimental": "Asking about AI's future impact (e.g., \"How will AI change the job market?\").",
+      "actitudinal": "Asking about technology thoughtfully (e.g., \"How might AI change jobs in Panama?\").\nProblem-solving: Applying logical and creative thinking to identify challenges posed by AI and technology and finding practical solutions to mitigate potential risks or enhance their benefits using the future tense and conditional sentences.",
+      "indicadores": "Listening: Can interpret and explain instructions on using a professional networking site.\nListening: Can facilitate and lead a group discussion on career interests, guiding classmates to share their goals.\nReading: Can recognize a writer's viewpoint on AI in articles, noting positive or cautious perspectives.\nSpeaking: Can give a simple presentation about the future impact of artificial intelligence by expressing hypothetical outcomes.\nSpeaking: Can participate in debates, responding to arguments and agreeing or disagreeing with respect and clarity.\nWriting: Can develop step-by-step instructions for using AI tools in everyday life, using simple language for clarity.\nMediation: Can resolve misunderstandings about AI's impact on society by using simple terms and gestures to explain.\nMediation: Can help assign roles in group projects on AI, using visuals or quick sketches to illustrate roles based on classmates' interests.",
+      "actividades": "Project 1 – AI Future Predictions Report: Students write a report on the potential future impacts of AI, using conditional forms to speculate about societal changes (e.g., \"If AI continues to evolve...\").\nWrite a report on AI's future impact using a collaborative document editing platform, allowing students to use conditional forms to speculate on societal changes while collaborating in real time.",
+      "obj": [
+       0,
+       2,
+       4,
+       6,
+       8
+      ]
+     },
+     {
+      "tema": "How Technology Changes Society",
+      "conceptual": "Grammar – Passive voice (e.g., \"AI systems are programmed to learn from data and perform tasks.\").\nVocabulary – Adjectives: intelligent, artificial, responsible, complex, societal, drastic, significant, evolving, future, revolutionary, personalized, controlled, passive, functional, enhanced, innovative, technological.\nPronunciation – Practice the alternation of full vowels and reduced vowels in multisyllabic words (e.g., \"innovative\" /ˈɪnəvətɪv/, \"technological\" /ˌtɛknəˈlɒdʒɪkəl/).",
+      "procedimental": "Sharing predictions about technology (e.g., \"AI could improve efficiency in many fields.\").",
+      "actitudinal": "Discussing AI's societal role sensitively (e.g., \"AI brings new possibilities but also some challenges for the future.\").\nCreativity: Developing new, creative tools aiming to improve processes, products, and services.\nCritical thinking: Analyzing the advantages and disadvantages of AI and technology in a structured way, questioning assumptions, and evaluating evidence.",
+      "indicadores": "Listening: Can interpret classmates' career-related feedback during discussions on job skills.\nReading: Can comprehend technical instructions for AI software, explaining steps to peers.\nReading: Can summarize technical details for classmates, ensuring understanding of AI concepts.\nSpeaking: Can conduct interviews about AI and technology, asking open questions.\nWriting: Can edit and revise essays on AI, ensuring clarity in descriptions of technology.\nWriting: Can provide feedback on classmates' writing about AI, suggesting examples to clarify abstract ideas.\nMediation: Can clarify the group's goals for projects on AI's societal impacts, ensuring each role is understood with visual aids.",
+      "actividades": "Project 2 – AI Debate: Students participate in a debate on AI's impact on jobs, using the future simple and continuous to discuss AI's role (e.g., \"AI will create...\").\nProject 3 – AI Ethics Podcast: Students create a podcast discussing the ethical implications of AI. They use the passive voice to describe how AI systems are controlled (e.g., \"AI is programmed using...\").\nParticipate in a structured debate about AI's effect on jobs and society using an interactive video discussion tool, where students can present arguments using future simple and continuous tenses.\nRecord a podcast discussing AI ethics using an audio recording and editing tool, where students explore how AI systems are programmed and controlled using the passive voice.",
+      "obj": [
+       1,
+       3,
+       5,
+       7,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "area": "Scenario 8. International English (optional)",
+    "objetivos": "Listening – Receptive: Follow the linear structure of a short formal talk.\nListening – Interactive: Facilitate discussions on future career paths.\nReading: Take basic notes on a text about a familiar topic.\nReading: Recognize the writer's point of view in various texts.\nSpeaking – Productive: Share future career plans and aspirations.\nSpeaking – Interactive: Lead a discussion on various areas including academic topics or past experiences.\nWriting – Productive: Create narratives based on hypothetical scenarios.\nWriting – Interactive: Engage in writing exchanges about future aspirations.\nMediation – Concept: Explain general concepts in simple terms.\nMediation – Text: Summarize information from instructions or announcements.",
+    "temas": [
+     {
+      "tema": "How English Is Used in Workplaces Globally",
+      "conceptual": "Grammar – Present perfect (e.g., \"English has become an international language, widely used in business to help people communicate.\").\nGrammar – Modals for necessity \"must,\" \"could,\" \"should,\" and \"can\" (e.g., \"It could be a good idea to gain experience through internships.\").\nVocabulary – Nouns: English, workplaces, communication, skills, fluency, resources, business, diplomacy, lingua franca, backgrounds, students, employees, courses, access, contexts, cross-cultural communication, online platforms, academic resources, global, interactions.\nVocabulary – Verbs: spread, learn, practice, connect, recognize, become, access, explain, communicate, express, wonder, tell, use, enhance, explain, engage, explore, employ.\nPronunciation – Practice the pronunciation of the long vowel sound /ɛ/, which is usually spelled \"e\" + consonant and sometimes \"ea\" (e.g., \"relevant,\" \"necessary,\" with one exception: \"says,\" \"said\").",
+      "procedimental": "Asking about English's global role (e.g., \"Why has English become such an important language for international business?\").",
+      "actitudinal": "Using formal language in workplace contexts (e.g., \"Effective communication skills help us succeed globally.\").\nCommunication: Using clear and articulated ideas to express their career plans.",
+      "indicadores": "Listening: Can follow key points in a structured talk about career planning.\nListening: Can facilitate discussions on career options, prompting classmates to share ideas on communication-related skills.\nReading: Can take introductory notes on articles about English as a global language, recording main ideas.\nSpeaking: Can share future career aspirations, explaining the role English will play.\nSpeaking: Can lead discussions about the role of English in global workplaces, prompting classmates to share perspectives.\nWriting: Can create narratives imagining future careers, highlighting the importance of English in global settings.\nMediation: Can explain the concept of English as a global language to classmates, using relatable visuals like a world map to show countries where English is spoken.\nMediation: Can summarize instructions for an English language workshop, using gestures to highlight key session goals.",
+      "actividades": "Project 1 – Global English Blog: Students write blog posts about how English is used globally, using the present perfect to discuss its spread (e.g., \"English has become the dominant language...\").\nWrite a global English blog using an online blogging platform where students can share posts about how English is used worldwide, using the present perfect to discuss its spread.",
+      "obj": [
+       0,
+       2,
+       4,
+       6,
+       8
+      ]
+     },
+     {
+      "tema": "What Communication Skills Are Important in the Workplace?",
+      "conceptual": "Grammar – Indirect questions (e.g., \"Can you explain which skills can help you advance your career?\").\nVocabulary – Adjectives: global, international, dominant, relevant, necessary, important, formal, fluent, communicative, cross-cultural, recognized, linguistic, wide-ranging, accessible, vital, proficient, interactive.\nPronunciation – Practice the alternation of full vowels and reduced vowels in multisyllabic words (e.g., \"communication\" /kəˌmjuːnɪˈkeɪʃən/, \"accessible\" /əkˈsɛsɪbəl/).",
+      "procedimental": "Discussing communication skills (e.g., \"Practicing English helps in cross-cultural workplaces.\").",
+      "actitudinal": "Recognizing cross-cultural communication needs (e.g., \"It's important to adapt language for different audiences.\").\nProblem-solving: Evaluating evidence, getting reliable information, and making informed decisions for career planning.\nSelf-reflection: Recognizing personal strengths and weaknesses and adjusting their approach accordingly.",
+      "indicadores": "Listening: Can ask follow-up questions to encourage classmates to elaborate on career choices.\nReading: Can recognize a writer's viewpoint on the spread of English, noting arguments about its importance in international business.\nReading: Can summarize points from texts on English in the workplace, preparing for discussions on language learning.\nSpeaking: Can clarify classmates' points in discussions on global English, ensuring understanding.\nWriting: Can participate in writing exchanges about future career goals, describing how English will be beneficial and including relevant workplace contexts and detailed examples.\nWriting: Can write letters to classmates describing aspirations, mentioning English as a key skill.\nMediation: Can clarify the importance of English in international communication, using bilingual support and visuals as needed to convey the message.",
+      "actividades": "Project 2 – Workplace Communication Role-Play: Students role-play workplace communication scenarios, using modals to express necessity and the future to express their career plans (e.g., \"Employees must communicate clearly...\").\nProject 3 – Cross-Cultural Interview Series: Students interview professionals who use English in international workplaces, using indirect questions to gather information (e.g., \"Can you explain...?\").\nConduct role-play workplace communication scenarios using a virtual collaboration or video conferencing tool, allowing students to practice using modals to express necessity and formal workplace communication skills.\nRecord a cross-cultural interview series using an audio or video recording tool, where students interview professionals who use English in international workplaces, applying indirect questions to gather insights.",
+      "obj": [
+       1,
+       3,
+       5,
+       7,
+       9
+      ]
+     }
+    ]
+   }
+  ]
  }
 ];

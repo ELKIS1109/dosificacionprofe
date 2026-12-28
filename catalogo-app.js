@@ -49,6 +49,17 @@ function trimestralDe(m, temas) {
 // Semanal o quincenal: contenidos del programa + pasos de la metodología elegida.
 const semanalDe = (fila, { area, objetivos, competencias, ...datos }) => ({ ...generarSemanal({ ...datos, fila }), area, objetivos, competencias });
 
+// Semanas de clase y primer día de cada trimestre. Calendario escolar 2027 (Decreto Ejecutivo N.° 43 de 2026); el docente puede cambiarlos.
+const CALENDARIO = { I: [13, "2027-03-01"], II: [12, "2027-06-07"], III: [14, "2027-09-06"] };
+const calendarioDe = (trimestre, anio) => { const [n, dia] = CALENDARIO[trimestre] || [13, ""]; return { semanas: n, inicio: String(anio) === dia.slice(0, 4) ? dia : "" }; };
+// Lunes de la semana número i (0 es la primera).
+function masSemanas(inicio, i) {
+  if (!inicio || !i) return inicio;
+  const a = new Date(inicio + "T12:00"), dia = a.getDay();
+  a.setDate(a.getDate() + (dia === 6 ? 2 : 1 - dia) + 7 * i);
+  return `${a.getFullYear()}-${String(a.getMonth() + 1).padStart(2, "0")}-${String(a.getDate()).padStart(2, "0")}`;
+}
+
 // Dosificación anual: reparte los temas, en el orden del programa, entre los tres trimestres.
 function anualDe(temas) {
   return { trimestre: "anual", filas: temas.map((t, i) => ({ trimestre: ["I", "II", "III"][Math.floor(i * 3 / temas.length)],
