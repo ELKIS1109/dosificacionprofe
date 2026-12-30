@@ -86,6 +86,10 @@ body{display:flex;flex-direction:column}main{width:100%;flex:1 0 auto}
 
 @media print{body{display:block}}
 
+/* Generador de Rúbricas */
+#btnRub.activa{outline:2px solid var(--text);outline-offset:2px}
+.niveles{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:8px}.niveles label.f,.niveles label.f+label.f{margin-top:0}
+
 /* Generador de Actividades */
 .tools{flex-wrap:wrap;align-items:center}#btnAct.activa{outline:2px solid var(--text);outline-offset:2px}
 .opciones{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:18px 0}
@@ -99,5 +103,5 @@ body{display:flex;flex-direction:column}main{width:100%;flex:1 0 auto}
 #hoja .cur{font-style:italic}#hoja .neg{font-weight:bold}#hoja .cen{text-align:center}#hoja .rec{border:1px solid #000;padding:8px}#hoja .jun{break-after:avoid;margin:10px 0 2px}
 #hoja .reng{break-inside:avoid}#hoja .reng i{display:block;height:.78cm;border-bottom:1px solid #888}#hoja .caja{border:1px solid #888;break-inside:avoid;margin-bottom:8px}
 #hoja .sopa{width:auto;margin:8px auto 12px}#hoja .sopa td{width:.86cm;height:.86cm;padding:0;text-align:center;vertical-align:middle;border-color:#aaa}
-@media(max-width:560px){.tools{margin-left:0;width:100%}#btnAct{flex:1 1 100%;text-align:center}}
+@media(max-width:560px){.tools{margin-left:0;width:100%}#btnAct,#btnRub{flex:1 1 100%;text-align:center}}
 #hoja tr.une{break-after:avoid}

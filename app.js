@@ -103,7 +103,7 @@ function plan(p) {
   <h2>// Dosificación anual</h2><div class="grid">${p.secuencias.filter(s => s.tipo === "anual").map(s => `<a class="card" href="#/plan/${esc(p.id)}/${esc(s.id)}"><span class="tag">${esc(s.estado)}</span><h3>Dosificación anual</h3></a>`).join("") || '<p class="mute">Sin documentos.</p>'}</div>
   ${TRIMESTRES.map(t => `<h2>// Trimestre ${t}</h2><div class="grid">${
     p.secuencias.filter(s => s.d.trimestre === t).map(s => `<a class="card" href="#/plan/${esc(p.id)}/${esc(s.id)}">
-      <span class="tag">${esc(TIPOS[s.tipo])}</span> <span class="tag">${esc(s.estado)}</span><h3>${esc(nombreDe(s))}</h3></a>`).join("") || '<p class="mute">Sin documentos.</p>'
+      <span class="tag">${esc(TIPOS[s.tipo])}</span> <span class="tag">${esc(s.estado)}</span><h3>${esc(nombreDe(s))}</h3><span class="mute">${esc(s.tipo === "semanal" ? textoSemana(s.d) : s.tipo === "trimestral" ? fechaDoc(s.d, p) : "")}</span></a>`).join("") || '<p class="mute">Sin documentos.</p>'
   }</div>`).join("")}
   <div class="row"><button class="danger" id="del">Eliminar plan</button></div>`;
   app.querySelectorAll("[data-plan]").forEach(i => i.oninput = () => { p[i.dataset.plan] = i.value; save(); });
@@ -122,14 +122,15 @@ function plan(p) {
     tipo = k;
     app.querySelectorAll("[data-tipo]").forEach(b => b.classList.toggle("primary", b.dataset.tipo === k));
     const metodo = field("Metodología", `<select name="metodo">${opciones(Object.keys(METODOS))}</select>`);
-    if (m) { gen.innerHTML = formularioCatalogo(k, m, p); conectarCatalogo(k, gen, m); return; }
+    if (m) { gen.innerHTML = formularioCatalogo(k, m, p); conectarCatalogo(k, gen, m); conectarSemana(gen, p.anio); return; }
     if (k === "anual") { gen.innerHTML = field("Área", '<input name="area" required>') + field("Temas del año (uno por línea)", '<textarea name="tema" required></textarea>') + '<button class="primary">⚡ Generar</button>'; return; }
     gen.innerHTML = field("Trimestre", `<select name="trimestre">${opciones(TRIMESTRES)}</select>`) + {
-      semanal: field("Área", '<input name="area">') + field("Tema", '<input name="tema" required>') + metodo + campoDias(p.horas),
+      semanal: field("Área", '<input name="area">') + field("Tema", '<input name="tema" required>') + campoSemana() + metodo + campoDias(p.horas),
       trimestral: field("Área (según el programa)", '<input name="area" required>') + field("Temas del trimestre (uno por línea)", '<textarea name="tema" required></textarea>')
         + `<fieldset><legend>Competencias</legend>${COMPETENCIAS.map(c => `<label><input type="checkbox" name="competencia" value="${c}"> ${c}</label>`).join("")}</fieldset>`,
       proyecto: field("Título del proyecto", '<input name="tema" required>') + field("Segunda asignatura", '<input name="asig2" required>')
     }[k] + '<button class="primary">⚡ Generar</button>';
+    conectarSemana(gen, p.anio);
   };
   app.querySelectorAll("[data-tipo]").forEach(b => b.onclick = () => formulario(b.dataset.tipo));
   formulario("trimestral");
@@ -145,7 +146,7 @@ function plan(p) {
     if (!f.tema.trim()) return;
     if (tipo === "anual") return agregar({ tema: "Dosificación anual", d: anualDe(lineasDe(f.tema).map(t => ({ tema: t, area: f.area, objetivos: `Aplica ${t} en situaciones de su contexto para resolver problemas.`, indicadores: `Explica ${t} con sus palabras.\nAplica ${t} en una situación concreta.` }))) });
     const competencias = new FormData(gen).getAll("competencia").join("\n");
-    const d = tipo === "semanal" ? { ...generarSemanal({ ...f, dias: leerDias(f.dias, p.horas) }), area: f.area }
+    const d = tipo === "semanal" ? { ...generarSemanal({ ...f, dias: leerDias(f.dias, p.horas) }), area: f.area, ...fechas(f.inicio || f.semana) }
       : tipo === "trimestral" ? generarTrimestral({ ...f, competencias }) : generarProyecto(f, p);
     const s = { id: uid(), tipo, tema: f.tema.trim(), estado: "Borrador", d: { ...d, trimestre: f.trimestre } };
     p.secuencias.push(s); save(); location.hash = `#/plan/${p.id}/${s.id}`;
@@ -190,6 +191,7 @@ function secuencia(p, s) {
       ${MOMENTOS.map(([k, rot]) => field(rot, `<textarea data-dia="${i}.${k}">${esc(x[k])}</textarea>`)).join("")}</div>`).join("") + "<h2>// Evaluación</h2>" + campos(l.slice(n + MOMENTOS.length));
   };
   let extra = "";
+  const quincena = !!dias?.some(x => /^Semana 2/.test(x.rotulo));
   // Semanas de cada tema del trimestral: las que puso el docente o, si no, el reparto automático.
   const cal = calendarioDe(d.trimestre, p.anio);
   const porFila = s.tipo !== "trimestral" ? [] : d.filas.every(f => f.sem > 0) ? d.filas.map(f => f.sem) : semanasPorFila(d.filas, Math.max(d.filas.length, cal.semanas));
@@ -237,7 +239,17 @@ function secuencia(p, s) {
     <button class="danger" id="del">Eliminar</button>
   </div>
   <div class="panel form">${[["region", "Región de educación"], ["centro", "Nombre del colegio"]].map(([k, l]) => field(l, k === "region" ? `<select data-plan="region">${opcionesRegion(p.region)}</select>` : `<input data-plan="${k}" value="${esc(p[k])}">`)).join("")}</div>
+  ${s.tipo === "trimestral" ? `<div class="panel form">${field("Fecha de dosificación", `<input data-k="fecha" value="${esc(fechaDoc(d, p))}" placeholder="del 1 de marzo al 28 de mayo de ${esc(p.anio)}">`)}
+    <button id="fechaAuto" type="button">↻ Usar la del calendario</button></div>` : ""}
+  ${s.tipo === "semanal" ? `<div class="panel form">${field("Fecha de dosificación: elige la semana", `<select id="semana"><option value="">${textoSemana(d) ? esc(textoSemana(d)) : "Elige una semana…"}</option>${semanasDe(d.trimestre, p.anio, quincena).map(x => `<option value="${x.lunes}">${esc(x.texto)}</option>`).join("")}</select>`)}
+    ${field("o elige un día en el calendario", '<input id="otraFecha" type="date">')}<p class="mute">También puedes escribirla abajo, en «Semana del (día)», «al (día)» y «Mes».</p></div>` : ""}
   ${s.tipo === "anual" ? "" : `<div class="panel">${dias ? camposSemana() : campos(CAMPOS[s.tipo])}</div>`}${extra}`;
+  app.querySelectorAll("#semana, #otraFecha").forEach(el => el.onchange = () => {
+    if (!el.value) return;
+    Object.assign(d, fechas(el.value, quincena)); redibujar();
+  });
+  const fechaAuto = document.getElementById("fechaAuto");
+  if (fechaAuto) fechaAuto.onclick = () => { delete d.fecha; redibujar(); };
   app.querySelectorAll("[data-dia]").forEach(el => el.oninput = () => {
     const [i, k] = el.dataset.dia.split(".");
     dias[i][k] = el.value; d[k] = deDias(dias, k); save();
@@ -279,7 +291,9 @@ function secuencia(p, s) {
   app.querySelectorAll("[data-semana]").forEach(b => b.onclick = () => {
     const f = d.filas[+b.dataset.semana];
     if (!temaFila(f)) return alert("Escribe el contenido conceptual de esta fila.");
-    const nuevaSec = nuevaSemana(f, { inicio: document.getElementById("inicio").value, quincenal: document.getElementById("semanas").value === "2" });
+    // La fecha es la de la semana que le toca a la fila, contando las de las filas anteriores.
+    const previas = semFilas.slice(0, +b.dataset.semana).reduce((a, x) => a + +x.value, 0);
+    const nuevaSec = nuevaSemana(f, { inicio: masSemanas(document.getElementById("inicio").value, previas), quincenal: document.getElementById("semanas").value === "2" });
     p.secuencias.push(nuevaSec); save(); location.hash = `#/plan/${p.id}/${nuevaSec.id}`;
   });
   const total = document.getElementById("total"), semFilas = [...app.querySelectorAll("[data-sem]")];
@@ -324,9 +338,10 @@ function secuencia(p, s) {
   };
   estado.onchange = () => { s.estado = estado.value; save(); };
   tri.onchange = () => { d.trimestre = tri.value; s.tipo === "trimestral" ? redibujar() : save(); };
-  pdf.onclick = () => imprimirPDF(s.tipo, { ...p, grado: gradoTexto(p) }, d, `${TIPOS[s.tipo]} ${nombreDe(s)}`.replace("/", "o"));
+  const paraImprimir = () => s.tipo === "trimestral" ? { ...d, fecha: fechaDoc(d, p) } : d;
+  pdf.onclick = () => imprimirPDF(s.tipo, { ...p, grado: gradoTexto(p) }, paraImprimir(),`${TIPOS[s.tipo]} ${nombreDe(s)}`.replace("/", "o"));
   if (s.tipo !== "anual") docx.onclick = async () => {
-    try { download(`${TIPOS[s.tipo]} ${nombreDe(s)}.docx`.replace("/", "o"), await generarWord(s.tipo, { ...p, grado: gradoTexto(p) }, d)); }
+    try { download(`${TIPOS[s.tipo]} ${nombreDe(s)}.docx`.replace("/", "o"), await generarWord(s.tipo, { ...p, grado: gradoTexto(p) }, paraImprimir())); }
     catch (e) { console.error(e); alert("No se pudo crear el Word."); }
   };
   del.onclick = () => {
@@ -354,7 +369,8 @@ function respaldoValido(x) {
     proyecto: d => texto(d, ["titulo"]) && lista(d.fases, 4) && d.fases.every(f => lista(f, 4)) && lista(d.meses, 3) && lista(d.crono) && d.crono.every(a => obj(a) && lista(a.x, 12))
   };
   Object.assign(partes, { adecuacion: d => texto(d, ["area", "inicio", "desarrollo", "cierre"]), actividad: d => texto(d, ["area", "tema"]) && lista(d.actividades) && d.actividades.every(a => obj(a) && Object.hasOwn(ACTIVIDADES, a.clave) && texto(a, ["nombre", "pasos", "items"])) });
-  return obj(x) && lista(x.planes) && (x.actividades === undefined || lista(x.actividades)) && [...x.planes, ...(x.actividades || []).map(p => lista(p?.secuencias, 1) && p)].every(p => obj(p) && p.id && lista(p.secuencias)
+  const rubrica = r => obj(r) && r.id && texto(r, ["titulo", "tema", "materia", "grado"]) && lista(r.criterios) && r.criterios.every(c => obj(c) && typeof c.nombre === "string" && lista(c.niveles, 4));
+  return obj(x) && (x.rubricas === undefined || lista(x.rubricas) && x.rubricas.every(rubrica)) && lista(x.planes) &&(x.actividades === undefined || lista(x.actividades)) && [...x.planes, ...(x.actividades || []).map(p => lista(p?.secuencias, 1) && p)].every(p => obj(p) && p.id && lista(p.secuencias)
     && p.secuencias.every(s => obj(s) && s.id && typeof s.tema === "string" && Object.hasOwn(partes, s.tipo) && obj(s.d) && partes[s.tipo](s.d)));
 }
 
@@ -400,6 +416,12 @@ addEventListener("pageshow", sincronizar);
 function route() {
   const [, seccion, pid, sid] = location.hash.split("/");
   document.getElementById("btnAct").classList.toggle("activa", seccion === "actividades");
+  document.getElementById("btnRub").classList.toggle("activa", seccion === "rubricas");
+  if (seccion === "rubricas") {
+    const r = listaRub().find(x => x.id === pid);
+    r ? editorRubrica(r) : generadorRubricas();
+    return scrollTo(0, 0);
+  }
   if (seccion === "actividades") {
     const a = listaAct().find(x => x.id === pid);
     !a ? generadorActividades() : a.secuencias[0].tipo === "proyecto" ? secuencia(a, a.secuencias[0]) : editorActividad(a, a.secuencias[0]);

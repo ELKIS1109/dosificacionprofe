@@ -60,6 +60,43 @@ function masSemanas(inicio, i) {
   return `${a.getFullYear()}-${String(a.getMonth() + 1).padStart(2, "0")}-${String(a.getDate()).padStart(2, "0")}`;
 }
 
+const diaYMes = f => `${f.getDate()} de ${f.toLocaleDateString("es", { month: "long" })}`;
+// "del 1 de marzo al 28 de mayo de 2027": del primer lunes al último viernes del trimestre, según el calendario escolar.
+function fechaTrimestre(trimestre, anio) {
+  const { inicio, semanas } = calendarioDe(trimestre, anio);
+  if (!inicio) return "";
+  const a = new Date(inicio + "T12:00"), b = new Date(a);
+  b.setDate(a.getDate() + 7 * (semanas - 1) + 4);
+  return `del ${diaYMes(a)} al ${diaYMes(b)} de ${b.getFullYear()}`;
+}
+// Fecha que lleva el documento: la que escribió el docente (aunque la haya borrado) o la del calendario.
+const fechaDoc = (d, p) => d.fecha ?? fechaTrimestre(d.trimestre, p.anio);
+const textoSemana = d => d.del ? `del ${d.del} al ${d.al} de ${d.mes}` : "";
+// Las semanas de un trimestre, para elegirlas en una lista.
+function semanasDe(trimestre, anio, quincenal) {
+  const { inicio, semanas } = calendarioDe(trimestre, anio);
+  return inicio ? Array.from({ length: semanas }, (_, i) => {
+    const lunes = masSemanas(inicio, i), f = fechas(lunes, quincenal && i < semanas - 1);
+    return { lunes, texto: `Semana ${i + 1}: ${textoSemana(f)}` };
+  }) : [];
+}
+// Lista de semanas + calendario para escribir otra fecha. "conectarSemana" la llena y la mantiene al día.
+const campoSemana = () => field("Fecha: semana del trimestre", '<select name="semana"></select>') + field("u otra fecha (opcional)", '<input name="inicio" type="date">');
+function conectarSemana(form, anio) {
+  const el = form.elements;
+  if (!el.semana) return;
+  const llenar = () => {
+    const l = semanasDe(el.trimestre.value, anio, el.semanas?.value === "2"), i = el.semana.selectedIndex;
+    el.semana.innerHTML = l.map(s => `<option value="${s.lunes}">${esc(s.texto)}</option>`).join("") + '<option value="">Sin fecha (la escribo después)</option>';
+    // La primera vez se propone la semana en curso; si aún no empiezan las clases, la primera.
+    const hoy = new Date().toLocaleDateString("sv"), actual = l.findLastIndex(s => s.lunes <= hoy);
+    el.semana.selectedIndex = i >= 0 ? i : Math.max(0, actual);
+  };
+  el.trimestre.addEventListener("change", () => { el.semana.innerHTML = ""; llenar(); });
+  el.semanas?.addEventListener("change", llenar);
+  llenar();
+}
+
 // Dosificación anual: reparte los temas, en el orden del programa, entre los tres trimestres.
 function anualDe(temas) {
   return { trimestre: "anual", filas: temas.map((t, i) => ({ trimestre: ["I", "II", "III"][Math.floor(i * 3 / temas.length)],
@@ -82,7 +119,7 @@ function formularioCatalogo(tipo, m, p) {
   return {
     anual: area(true) + '<p class="mute">Marca temas o déjalos sin marcar para incluir todos los del área elegida.</p>' + marcas,
     trimestral: tri + area(true) + marcas,
-    semanal: tri + area() + tema + field("Duración", '<select name="semanas"><option value="1">Semanal</option><option value="2">Quincenal</option></select>') + inicio
+    semanal: tri + area() + tema + field("Duración", '<select name="semanas"><option value="1">Semanal</option><option value="2">Quincenal</option></select>') + campoSemana()
       + field("Metodología", `<select name="metodo">${opciones(Object.keys(METODOS))}</select>`)
       + campoDias(p.horas),
     proyecto: tri + field("Título del proyecto", '<input name="titulo" required>') + inicio + area() + tema
@@ -121,7 +158,7 @@ function generarCatalogo(tipo, m, p, form) {
   if (tipo === "semanal") {
     const quincenal = f.semanas === "2";
     return { tema: t.tema, d: { ...semanalDe(trimestralDe(m, [t]).filas[0], { tema: t.tema, area: t.area, objetivos: t.objetivos, competencias: comp,
-      metodo: f.metodo, dias: leerDias(f.dias, p.horas), quincenal }), ...fechas(f.inicio, quincenal), trimestre: f.trimestre } };
+      metodo: f.metodo, dias: leerDias(f.dias, p.horas), quincenal }), ...fechas(f.inicio || f.semana, quincenal), trimestre: f.trimestre } };
   }
   const m2 = otrasMaterias(m)[f.materia2 === "" ? -1 : +f.materia2];
   const t2 = m2 && temasDe_(m2).find(x => x.tema === f.tema2 && x.area === f.area2);

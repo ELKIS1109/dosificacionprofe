@@ -156,6 +156,9 @@ async function generarWord(tipo, plan, d) {
     parrafos.slice(0, fin < 0 ? undefined : fin).concat(tablas.slice(0, 2).flatMap(t => all(t, "p"))).forEach(sinNumero);
     lineas(par("DIRECCIÓN REGIONAL"), [limpio(plan.region).toUpperCase()]);
     lineas(par("ASIGNATURA"), [plan.asignatura, plan.grado, plan.docentes, d.trimestre]);
+    const refFecha = par("ASIGNATURA"), fecha = refFecha.cloneNode(true);
+    all(fecha, "t").forEach((t, i) => t.textContent = i ? "" : `FECHA DE DOSIFICACIÓN: ${limpio(d.fecha) || "______________________"}`);
+    refFecha.after(fecha);
     const a = celdas(0);
     junto(a[0][0], d.area); bajo(a[1][0], d.objetivos); bajo(a[2][0], d.competencias);
     const base = kids(tablas[1], "tr")[2];

@@ -8,6 +8,8 @@ Planeación anual y secuencias didácticas para docentes. Sin servidor y sin API
 - Todas las semanas del trimestre de una vez, repartiendo los temas según las semanas de clase
 - Secuencia didáctica semanal o quincenal, planificación trimestral y proyecto interdisciplinario (formatos MEDUCA Panamá)
 - Generador de Actividades: proyecto interdisciplinario entre dos materias del mismo grado, adecuaciones y actividades de clase con hojas para el estudiante
+- Generador de Rúbricas: plantillas editables para distintas actividades, con descarga en Word y PDF
+- Fecha de dosificación en los documentos trimestrales, quincenales y semanales (automática según el calendario o escrita por el docente)
 - Borradores generados con plantillas locales (no IA)
 - PDF desde el navegador (Imprimir → Guardar como PDF) y descarga en Word
 - Respaldo e importación en JSON

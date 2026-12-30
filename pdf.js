@@ -1,5 +1,5 @@
 // Dibuja cada formato en HTML y abre la impresión del navegador ("Guardar como PDF").
-const PAPEL = { anual: "35.56cm 21.59cm", semanal: "35cm 21cm", trimestral: "35.56cm 21.59cm", proyecto: "21.59cm 35.56cm", adecuacion: "35cm 21cm", actividad: "35cm 21cm", hojas: "21.59cm 27.94cm" }; // tamaños de las plantillas
+const PAPEL = { anual: "35.56cm 21.59cm", semanal: "35cm 21cm", trimestral: "35.56cm 21.59cm", proyecto: "21.59cm 35.56cm", adecuacion: "35cm 21cm", actividad: "35cm 21cm", hojas: "21.59cm 27.94cm", rubrica: "27.94cm 21.59cm" }; // tamaños de las plantillas
 
 // Agrupa por trimestre y por área: cada uno se escribe una sola vez por página y su celda abarca todos sus temas.
 const ordenAnual = filas => TRIMESTRES.flatMap(t => filas.filter(f => f.trimestre === t));
@@ -118,6 +118,7 @@ function llenar(hoja, tabla, filas, util, arriba, ultimaTabla = true) {
 
 function hojaHTML(tipo, p, d) {
   if (tipo === "hojas") return hojasHTML(p, d);
+  if (tipo === "rubrica") return rubricaHTML(d);
   if (tipo === "adecuacion" || tipo === "actividad") return hojaAct(tipo, p, d);
   const v = s => esc(s);
   const linea = (s, w = 8) => `<span class="ln" style="min-width:${w}em">${v(s)}</span>`;
@@ -149,6 +150,7 @@ function hojaHTML(tipo, p, d) {
   if (tipo === "trimestral") return `${logo}
   <h3>MINISTERIO DE EDUCACIÓN<br>DIRECCIÓN REGIONAL DE ${v(region) || "______________"}<br>PLANIFICACIÓN DIDÁCTICA TRIMESTRAL DE EDUCACIÓN BÁSICA GENERAL Y EDUCACIÓN MEDIA<br>FORMATO N° 1<br>${colegio}</h3>
   <p><b>ASIGNATURA(S): ${linea(p.asignatura, 14)} GRADO(S) ${linea(p.grado, 5)} DOCENTE(S): ${linea(p.docentes, 18)} TRIMESTRE: ${linea(d.trimestre, 4)}</b></p>
+  <p><b>FECHA DE DOSIFICACIÓN: ${linea(d.fecha, 20)}</b></p>
   <table data-arriba><tbody></tbody></table>
   <table data-paginar><thead><tr><th colspan="3">CONTENIDOS</th><th rowspan="2">INDICADORES DE LOGRO</th><th rowspan="2">ACTIVIDADES DE EVALUACIÓN</th></tr>
     <tr><th>CONCEPTUALES</th><th>PROCEDIMENTALES</th><th>ACTITUDINALES</th></tr></thead><tbody></tbody></table>
@@ -206,7 +208,8 @@ async function imprimirPDF(tipo, p, d, nombre) {
   }
   // Si las firmas no caben por poco debajo de la última tabla, se reduce el espacio para que no salgan solas en otra hoja.
   const ultima = [...hoja.querySelectorAll("table")].pop(), previa = [...hoja.querySelectorAll("table.sigue")].pop();
-  if (tipo !== "proyecto" && tipo !== "hojas") {
+  const conMarco = tipo === "hojas" || tipo === "rubrica";   // ya traen sus márgenes y saltos de página
+  if (tipo !== "proyecto" && !conMarco) {
     const inicio = (previa || hoja).getBoundingClientRect().top;
     if (hoja.querySelector(".firmas").getBoundingClientRect().bottom - inicio > util && ultima.getBoundingClientRect().bottom - inicio <= util) hoja.classList.add("justa");
   }
@@ -216,7 +219,7 @@ async function imprimirPDF(tipo, p, d, nombre) {
     const marco = document.createElement("table"); marco.className = "marco";
     marco.innerHTML = "<thead><tr><td></td></tr></thead><tbody><tr><td></td></tr></tbody><tfoot><tr><td></td></tr></tfoot>";
     marco.tBodies[0].rows[0].cells[0].append(...[...hoja.children].filter(e => e.tagName !== "STYLE")); hoja.append(marco);
-  } else if (tipo !== "hojas") {
+  } else if (!conMarco) {
     let pag;
     [...hoja.children].forEach(e => {
       if (e.tagName === "STYLE") return;
